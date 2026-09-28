@@ -1,1 +1,1 @@
-{"cmd_id": 40, "res": "\nInterface: 192.168.100.7 --- 0x10\n  Internet Address      Physical Address      Type\n  192.168.100.1         8c-fa-dd-f9-fb-4b     dynamic   \n  192.168.100.255       ff-ff-ff-ff-ff-ff     static    \n  224.0.0.22            01-00-5e-00-00-16     static    \n  224.0.0.252           01-00-5e-00-00-fc     static    \n  255.255.255.255       ff-ff-ff-ff-ff-ff     static    \n", "success": true, "healed": false, "meta_mode": "BALANCED", "timestamp": "2026-09-28T19:15:09.166793"}
+{"cmd_id": 42, "res": "DESKTOP-LPJV09S\nUMBRA_NODE_ACTIVE\n"}
