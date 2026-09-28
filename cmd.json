@@ -1,1 +1,1 @@
-{"cmd_id": 43, "cmd": "powershell -NoProfile -Command \"Get-Service UMBRA_BRAIN_SERVICE | Select-Object Status; Get-Content C:\\UMBRA_CORE\\umbra_stdout.log -Tail 5\"", "status": "pending"}
+{"cmd_id": 44, "cmd": "powershell -NoProfile -Command \"Write-Host '--- PING ---'; ping -n 4 8.8.8.8; Write-Host '--- SYSTEM INFO ---'; systeminfo | Select-String 'Host Name', 'OS Name', 'Total Physical Memory', 'Available Physical Memory'; Write-Host '--- UMBRA SERVICE ---'; Get-Service UMBRA_BRAIN_SERVICE | Select-Object Name, Status, StartType\"", "status": "pending"}
