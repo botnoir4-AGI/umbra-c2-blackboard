@@ -1,1 +1,1 @@
-{"cmd_id": 26, "cmd": "Get-Content 'C:\\UMBRA_CORE\\umbra_brain_v9.py' -Raw", "status": "pending"}
+{"cmd_id": 27, "cmd": "powershell -NoProfile -Command \"Get-Content 'C:\\UMBRA_CORE\\umbra_brain_v9.py' -Raw\"", "status": "pending"}
