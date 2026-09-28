@@ -1,1 +1,1 @@
-{"cmd_id": 34, "cmd": "whoami && hostname && echo UMBRA_V10_ONLINE", "status": "pending"}
+{"cmd_id": 35, "cmd": "python -c \"printt('hello from broken command')\" && type C:\\nonexistent\\fakefile.txt", "status": "pending"}
