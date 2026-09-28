@@ -1,1 +1,1 @@
-{"cmd_id": 36, "cmd": "whoami && hostname && echo UMBRA_NODE_ACTIVE", "status": "pending"}
+{"cmd_id": 37, "cmd": "whoami && hostname && echo 'V10_STABLE'", "status": "pending"}
