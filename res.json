@@ -1,1 +1,1 @@
-{"cmd_id": 5, "res": "'Free:' is not recognized as an internal or external command,\noperable program or batch file.\n"}
+{"cmd_id": 9, "res": "POWERSHELL_KILLED\nERROR: The process \"powershell.exe\" with PID 12572 could not be terminated.\nReason: Access is denied.\n\n"}
