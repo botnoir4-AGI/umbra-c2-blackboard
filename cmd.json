@@ -1,1 +1,1 @@
-{"cmd_id": 15, "cmd": "UMBRA_SYSTEM_CHECK: ACTIVE. RootKey link established. Report NUC status.", "status": "pending"}
+{"cmd_id": 16, "cmd": "echo UMBRA_ACTIVE && whoami && hostname && date /T && time /T", "status": "pending"}
