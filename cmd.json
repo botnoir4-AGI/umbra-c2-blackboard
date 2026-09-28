@@ -1,1 +1,1 @@
-{"cmd_id": 42, "cmd": "hostname && echo UMBRA_NODE_ACTIVE", "status": "pending"}
+{"cmd_id": 43, "cmd": "powershell -NoProfile -Command \"Get-Service UMBRA_BRAIN_SERVICE | Select-Object Status; Get-Content C:\\UMBRA_CORE\\umbra_stdout.log -Tail 5\"", "status": "pending"}
