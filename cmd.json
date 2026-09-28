@@ -1,1 +1,1 @@
-{"cmd_id": 12, "cmd": "ollama --version 2>&1; echo '---'; ollama list 2>&1; echo 'DONE'", "status": "pending"}
+{"cmd_id": 13, "cmd": "whoami && hostname && echo UMBRA_BRAIN_SERVICE_ALIVE", "status": "pending"}
