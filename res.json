@@ -1,4 +1,1 @@
-{
-    "cmd_id":  99,
-    "res":  "Hello! I am Qwen, an AI model designed to assist with various tasks related to language understanding and text generation. Currently, my operations center is functioning smoothly. If you have any questions or need assistance, feel free to ask!"
-}
+{"cmd_id": 13, "res": "nt authority\\system\nDESKTOP-LPJV09S\nUMBRA_BRAIN_SERVICE_ALIVE\n"}
