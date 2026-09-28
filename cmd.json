@@ -1,1 +1,1 @@
-{"cmd_id": 31, "cmd": "powershell -NoProfile -Command \"Get-ChildItem -Path 'C:\\UMBRA_CORE' -Filter '*.py' -Recurse -ErrorAction SilentlyContinue | Select-String -Pattern 'CONSERVATIVE_SHIFT|mutation|WinRate|explore.*caution' | Select-Object -First 15 Path, LineNumber, Line | Format-Table -AutoSize -Wrap | Out-String\" ", "status": "pending"}
+{"cmd_id": 32, "cmd": "powershell -NoProfile -Command \"Get-Content 'C:\\UMBRA_CORE\\api_mutating.py' | Select-Object -Skip 350 -First 80 | Out-String\" ", "status": "pending"}
