@@ -1,1 +1,1 @@
-{"cmd_id": 41, "cmd": "python -c \"import subprocess, json, platform; r=lambda c: subprocess.run(c, capture_output=True, text=True, shell=True).stdout.strip()[:500]; print(json.dumps({'ping': r('ping -n 4 8.8.8.8'), 'cpu': r('wmic cpu get loadpercentage /value'), 'ram': r('wmic OS get FreePhysicalMemory,TotalVisibleMemorySize /value'), 'os': platform.platform()}))\"", "status": "pending"}
+{"cmd_id": 42, "cmd": "hostname && echo UMBRA_NODE_ACTIVE", "status": "pending"}
