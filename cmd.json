@@ -1,1 +1,1 @@
-{"cmd_id": 49, "cmd": "cmd.exe /c \"echo === SYSTEM INFO === && systeminfo | findstr /C:\"Host Name\" /C:\"OS Name\" /C:\"Total Physical Memory\" /C:\"Available Physical Memory\" && echo === CONNECTION === && ipconfig | findstr \"IPv4 Default Gateway\"\"", "status": "pending"}
+{"cmd_id": 50, "cmd": "echo UMBRA_ALIVE_CHECK_OK", "status": "pending"}
