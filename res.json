@@ -1,1 +1,1 @@
-{"cmd_id": 64, "res": "python.exe                    9912 Services                   0     19.148 K\npython.exe                    9892 Console                    3     21.304 K\n", "success": true, "healed": false, "meta_mode": "BALANCED", "timestamp": "2026-09-30T04:38:15.118721"}
+{"cmd_id": 64, "res": "python.exe                    9912 Services                   0     19.152 K\npython.exe                    9892 Console                    3     20.872 K\n"}
