@@ -1,1 +1,1 @@
-{"cmd_id": 57, "cmd": "python -c \"import os; print('NUC ALIVE'); print('SISF:', os.listdir('C:/UMBRA_CORE/SISF'))\"", "status": "pending"}
+{"cmd_id": 58, "cmd": "python -c \"import re; code=open('C:/UMBRA_CORE/umbra-sovereign/autarch/orchestrator.py',encoding='utf-8').read(); m=re.search(r'from nshe_morphogenesis.*?import.*', code); print('IMPORT:', m.group() if m else 'NOT FOUND')\"", "status": "pending"}
