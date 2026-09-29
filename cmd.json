@@ -1,1 +1,1 @@
-{"cmd_id": 63, "cmd": "type C:\\UMBRA_CORE\\SISF\\brain\\morpho_state_v2.json", "status": "pending"}
+{"cmd_id": 64, "cmd": "tasklist | findstr python", "status": "pending"}
