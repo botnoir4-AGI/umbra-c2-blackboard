@@ -1,1 +1,1 @@
-{"cmd_id": 64, "cmd": "tasklist | findstr python", "status": "pending"}
+{"cmd_id": 65, "cmd": "powershell -Command \"Get-Content C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.log -Tail 50\"", "status": "pending"}
