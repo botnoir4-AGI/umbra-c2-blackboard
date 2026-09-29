@@ -1,1 +1,1 @@
-{"cmd_id": 66, "cmd": "type C:\\UMBRA_CORE\\SISF\\brain\\reflection.json", "status": "pending"}
+{"cmd_id": 67, "cmd": "python -c \"import re; code=open('C:/UMBRA_CORE/umbra-sovereign/autarch/orchestrator.py',encoding='utf-8').read(); m=re.search(r'from nshe_morphogenesis.*?import.*', code); print(m.group() if m else 'NOT FOUND')\"", "status": "pending"}
