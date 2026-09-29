@@ -1,1 +1,1 @@
-{"cmd_id": 47, "res": "=== PING GOOGLE (8.8.8.8) ===\n\nAddress ResponseTime\n------- ------------\n8.8.8.8           19\n8.8.8.8           18\n8.8.8.8           19\n8.8.8.8           19\n=== PING CLOUDFLARE (1.1.1.1) ===\n1.1.1.1           20\n1.1.1.1           20\n1.1.1.1           20\n1.1.1.1           20\n\n\n"}
+{"cmd_id": 50, "res": "UMBRA_ALIVE_CHECK_OK\n"}
