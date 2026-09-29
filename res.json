@@ -1,1 +1,1 @@
-{"cmd_id": 56, "res": "'import' is not recognized as an internal or external command,\noperable program or batch file.\n", "success": false, "healed": true, "meta_mode": "CONSERVATIVE_SHIFT", "timestamp": "2026-09-30T04:35:34.413072"}
+{"cmd_id": 58, "res": "IMPORT: from nshe_morphogenesis_v2 import get_morphogenesis_v2 as get_morphogenesis\n"}
