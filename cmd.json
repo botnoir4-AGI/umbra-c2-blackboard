@@ -1,1 +1,1 @@
-{"cmd_id": 56, "cmd": "import os\nprint(\"NUC ALIVE\")\nprint(\"SISF contents:\", os.listdir(\"C:/UMBRA_CORE/SISF\"))", "status": "pending"}
+{"cmd_id": 57, "cmd": "python -c \"import os; print('NUC ALIVE'); print('SISF:', os.listdir('C:/UMBRA_CORE/SISF'))\"", "status": "pending"}
