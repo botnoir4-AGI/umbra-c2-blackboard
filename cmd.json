@@ -1,1 +1,1 @@
-{"cmd_id": 50, "cmd": "echo UMBRA_ALIVE_CHECK_OK", "status": "pending"}
+{"cmd_id": 51, "cmd": "echo UMBRA_NODE_VERIFIED && hostname && powershell -Command \"Get-Process | Sort-Object WorkingSet -Descending | Select-Object Name, @{Name='RAM_MB';Expression={[math]::Round($_.WorkingSet/1MB,2)}} -First 3\"", "status": "pending"}
