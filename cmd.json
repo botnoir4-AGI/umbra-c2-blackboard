@@ -1,1 +1,1 @@
-{"cmd_id": 60, "cmd": "python -m py_compile C:/UMBRA_CORE/SISF/nshe_morphogenesis_v2.py && echo \"SYNTAX_OK\"", "status": "pending"}
+{"cmd_id": 61, "cmd": "python -c \"import sys; sys.path.insert(0,'C:/UMBRA_CORE/SISF'); import nshe_morphogenesis_v2 as m; print('IMPORT OK'); print('has get_morphogenesis_v2:', hasattr(m, 'get_morphogenesis_v2'))\"", "status": "pending"}
