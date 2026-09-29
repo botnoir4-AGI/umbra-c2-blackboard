@@ -1,1 +1,1 @@
-{"cmd_id": 65, "cmd": "powershell -Command \"Get-Content C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.log -Tail 50\"", "status": "pending"}
+{"cmd_id": 66, "cmd": "type C:\\UMBRA_CORE\\SISF\\brain\\reflection.json", "status": "pending"}
