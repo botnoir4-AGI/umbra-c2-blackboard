@@ -1,1 +1,1 @@
-{"cmd_id": 79, "cmd": "python -m py_compile C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py && echo SYNTAX_OK", "status": "pending"}
+{"cmd_id": 80, "cmd": "wmic process where \"CommandLine like '%orchestrator.py%' and Name='python.exe'\" call terminate", "status": "pending"}
