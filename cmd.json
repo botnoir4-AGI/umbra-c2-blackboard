@@ -1,1 +1,1 @@
-{"cmd_id": 88, "cmd": "python -c \"import json; d=json.load(open(r'C:\\UMBRA_CORE\\SISF\\brain\\reflection.json',encoding='utf-8')); h=d.get('history',[]); print('CYCLE:', h[-1]['cycle'] if h else 'N/A')\" 2>&1", "status": "pending"}
+{"cmd_id": 89, "cmd": "python -c \"import os; p=r'C:\\UMBRA_CORE\\SISF\\brain\\self_rewriter_state.json'; print('EXISTS:', os.path.exists(p)); print(open(p,encoding='utf-8').read() if os.path.exists(p) else 'NOT_YET_CREATED')\" 2>&1", "status": "pending"}
