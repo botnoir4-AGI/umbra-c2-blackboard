@@ -1,1 +1,1 @@
-{"cmd_id": 76, "cmd": "python -m py_compile C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py && echo SYNTAX_OK", "status": "pending"}
+{"cmd_id": 77, "cmd": "python -c \"lines = open(r'C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py', encoding='utf-8').readlines(); print(''.join([f'{i+1}: {l}' for i, l in enumerate(lines[60:85])]))\"", "status": "pending"}
