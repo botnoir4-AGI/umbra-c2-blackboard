@@ -1,1 +1,1 @@
-{"cmd_id": 75, "res": "PATCHED_OK\n"}
+{"cmd_id": 76, "res": "  File \"C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py\", line 70\n    from nshe_meta_architect import get_meta_architect\n    ^^^^\nSyntaxError: expected 'except' or 'finally' block\n"}
