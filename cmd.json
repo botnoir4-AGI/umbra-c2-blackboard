@@ -1,1 +1,1 @@
-{"cmd_id": 87, "cmd": "type C:\\UMBRA_CORE\\SISF\\brain\\self_rewriter_state.json", "status": "pending"}
+{"cmd_id": 88, "cmd": "python -c \"import json; d=json.load(open(r'C:\\UMBRA_CORE\\SISF\\brain\\reflection.json',encoding='utf-8')); h=d.get('history',[]); print('CYCLE:', h[-1]['cycle'] if h else 'N/A')\" 2>&1", "status": "pending"}
