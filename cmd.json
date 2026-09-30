@@ -1,1 +1,1 @@
-{"cmd_id": 80, "cmd": "wmic process where \"CommandLine like '%orchestrator.py%' and Name='python.exe'\" call terminate", "status": "pending"}
+{"cmd_id": 81, "cmd": "start /b python C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py > C:\\UMBRA_CORE\\orchestrator_meta.log 2>&1", "status": "pending"}
