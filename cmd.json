@@ -1,1 +1,1 @@
-{"cmd_id": 102, "cmd": "Start-Process \"https://ptun-jambi.go.id/wp-content/uploads/\"", "status": "pending", "note": "Visual verification: Opening live abandoned/unmaintained directory on user screen."}
+{"cmd_id": 103, "cmd": "\nStart-Process \"https://makassarkota.go.id/wp-includes/SimplePie/library/SimplePie/Content/Type/\"\nStart-Sleep -Seconds 2\nStart-Process \"https://perkim.kukarkab.go.id/wp-includes/js/imgareaselect/\"\n", "status": "pending"}
