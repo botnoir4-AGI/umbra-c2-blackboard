@@ -1,1 +1,1 @@
-{"cmd_id": 93, "cmd": "echo NUC_ALIVE && dir C:\\UMBRA_CORE\\SISF\\nshe_emergence_actuator.py 2>&1", "status": "pending"}
+{"cmd_id": 94, "cmd": "echo NUC_ALIVE", "status": "pending"}
