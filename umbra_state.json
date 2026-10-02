@@ -1,0 +1,1 @@
+{"umbra_version": "ZENITH_v8.0", "operator": "Adiguna.Sopyan.RootKey", "status": "GUARDING_HOME", "last_security_audit": "2026-10-02T22:00:00Z", "active_threats": [], "infrastructure_status": {"ollama_bound": "localhost", "smb_blocked": "pending_admin", "blackboard_active": true, "nuc_health": "optimal"}, "mus_score": 0.625, "memory_bank": []}
