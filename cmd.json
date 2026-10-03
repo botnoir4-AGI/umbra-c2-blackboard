@@ -1,1 +1,1 @@
-{"cmd_id": 176, "cmd": "cmd /c \"echo === CHECKING MODEL PULL STATUS === & echo. & ollama list 2>&1\"\n", "status": "pending"}
+{"cmd_id": 177, "cmd": "cmd /c \"echo === OLLAMA MODEL STATUS CHECK === & echo. & ollama list 2>&1 & echo. & echo [PULL STATUS] Checking if gte-qwen2 or bge-m3 exist... & ollama show gte-qwen2:1.5b 2>&1 | findstr /i \"model\" & ollama show bge-m3 2>&1 | findstr /i \"model\"\"\n", "status": "pending"}
