@@ -1,1 +1,1 @@
-{"cmd_id": 175, "cmd": "cmd /c \"echo === PULLING EDGE AI MODELS === & echo. & echo [1/2] Pulling GTE-Qwen2-1.5B-Instruct (Hybrid Embed+Generate)... & ollama pull gte-qwen2:1.5b-instruct-q4_K_M & echo. & echo [2/2] Pulling BGE-M3 (Multi-lingual Dense+Sparse Retrieval)... & ollama pull bge-m3 & echo. & echo [VERIFY] Updated model list: & ollama list\"\n", "status": "pending"}
+{"cmd_id": 176, "cmd": "cmd /c \"echo === CHECKING MODEL PULL STATUS === & echo. & ollama list 2>&1\"\n", "status": "pending"}
