@@ -1,1 +1,1 @@
-{"cmd_id": 170, "res": "=== ROBLOX STATUS CHECK ===\n\n[STATUS] ROBLOX IS RUNNING\n- Process: RobloxCrashHandler | PID: 7528 | RAM: 14.19 MB\n- Process: RobloxPlayerBeta | PID: 1608 | RAM: 2875.57 MB\n\n[INSTALLED PATH CHECK]:\nRoblox (Web version) found at:  + C:\\Users\\Adiguna\\AppData\\Local\\Roblox\n"}
+{"cmd_id": 171, "res": "=== ROBLOX STATUS CHECK === \n \nRobloxPlayerBeta.exe          1608 Console                    2  2.570.212 K\nRobloxCrashHandler.exe        7528 Console                    2     14.532 K\n"}
