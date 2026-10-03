@@ -1,1 +1,1 @@
-{"cmd_id": 185, "cmd": "tasklist /FI \"IMAGENAME eq ollama.exe\" /FO CSV", "status": "pending"}
+{"cmd_id": 186, "cmd": "powershell -Command \"& 'C:\\Users\\Adiguna\\AppData\\Local\\Programs\\Ollama\\ollama.exe' list\"\n", "status": "pending"}
