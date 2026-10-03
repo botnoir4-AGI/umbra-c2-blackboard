@@ -1,1 +1,1 @@
-{"cmd_id": 223, "cmd": "cmd /c \"cd C:\\UMBRA_CORE\\UMBRA_HYBRID && python hybrid_core.py\"\n", "status": "pending"}
+{"cmd_id": 224, "cmd": "powershell -Command \"Get-Content 'C:\\UMBRA_CORE\\NSHE\\umbra_nshe_v3_tnn.py' | Select-Object -First 200\"\n", "status": "pending"}
