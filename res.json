@@ -1,1 +1,1 @@
-{"cmd_id": 222, "res": "[OK] hybrid_core.py written to NUC\n"}
+{"cmd_id": 223, "res": "=== UMBRA HYBRID ARCHITECTURE TEST ===\n[UMBRA_HYBRID] Initialized:\n  Adapter Bridge: 5,511,168 params (22.0 MB)\n  Decoder Head:   65,134,472 params (260.5 MB)\n  Total trainable: 70,645,640 params (282.6 MB)\n\n[TEST] Input: NSHE concept (1, 2048)\n[TEST] Output logits shape: torch.Size([1, 1, 5000])\n[TEST] Generated tokens: [1193]\n\n=== UMBRA_HYBRID READY ===\n"}
