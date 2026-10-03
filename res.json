@@ -1,1 +1,1 @@
-{"cmd_id": 171, "res": "=== ROBLOX STATUS CHECK === \n \nRobloxPlayerBeta.exe          1608 Console                    2  2.570.212 K\nRobloxCrashHandler.exe        7528 Console                    2     14.532 K\n"}
+{"cmd_id": 172, "res": "=== TERMINATING ROBLOX PROCESSES === \n \nSUCCESS: The process \"RobloxPlayerBeta.exe\" with PID 1608 has been terminated.\nSUCCESS: The process \"RobloxCrashHandler.exe\" with PID 7528 has been terminated.\n \n[VERIFICATION] \nRobloxPlayerBeta.exe          1608 Console                    2  2.061.072 K\n"}
