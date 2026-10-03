@@ -1,1 +1,1 @@
-{"cmd_id": 181, "cmd": "powershell -Command \"& 'C:\\Users\\Adiguna\\AppData\\Local\\Programs\\Ollama\\ollama.exe' list\"\n", "status": "pending"}
+{"cmd_id": 182, "cmd": "powershell -Command \"& 'C:\\Users\\Adiguna\\AppData\\Local\\Programs\\Ollama\\ollama.exe' pull bge-m3\"\n", "status": "pending"}
