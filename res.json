@@ -1,1 +1,1 @@
-{"cmd_id": 177, "res": "=== OLLAMA MODEL STATUS CHECK === \n \n'ollama' is not recognized as an internal or external command,\noperable program or batch file.\n \n[PULL STATUS] Checking if gte-qwen2 or bge-m3 exist... \n", "success": false, "healed": true, "meta_mode": "CONSERVATIVE_SHIFT", "timestamp": "2026-10-03T16:38:38.751273"}
+{"cmd_id": 178, "res": "'ollama' is not recognized as an internal or external command,\noperable program or batch file.\n", "success": false, "healed": true, "meta_mode": "CONSERVATIVE_SHIFT", "timestamp": "2026-10-03T16:39:07.165068"}
