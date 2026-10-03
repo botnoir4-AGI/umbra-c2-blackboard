@@ -1,1 +1,1 @@
-{"cmd_id": 201, "res": "MAGIC: b'GGUF' VER: 3 TENSORS: 389 KV: 33\n"}
+{"cmd_id": 201, "res": "MAGIC: b'GGUF' VER: 3 TENSORS: 389 KV: 33\n", "success": true, "healed": true, "meta_mode": "BALANCED", "timestamp": "2026-10-03T17:15:31.831268"}
