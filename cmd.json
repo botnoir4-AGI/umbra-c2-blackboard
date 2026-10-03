@@ -1,1 +1,1 @@
-{"cmd_id": 218, "cmd": "cmd /c \"echo === READING NSHE V3 TNN CORE === & type C:\\UMBRA_CORE\\NSHE\\umbra_nshe_v3_tnn.py\"\n", "status": "pending"}
+{"cmd_id": 219, "cmd": "cmd /c \"echo === NSHE V3 TNN CORE === & type C:\\UMBRA_CORE\\NSHE\\umbra_nshe_v3_tnn.py & echo. & echo === TNN WEIGHTS === & type C:\\UMBRA_CORE\\NSHE\\umbra_tnn_weights.json & echo. & echo === NSHE ANALYSIS === & type C:\\UMBRA_CORE\\nshe_analysis.txt\"\n", "status": "pending"}
