@@ -1,1 +1,1 @@
-{"cmd_id": 188, "res": "[EXCEPTION] can only concatenate str (not \"NoneType\") to str", "success": false, "healed": false, "meta_mode": "BALANCED", "timestamp": "2026-10-03T16:49:40.140649"}
+{"cmd_id": 188, "res": "[ERROR] Execution failed: can only concatenate str (not \"NoneType\") to str"}
