@@ -1,1 +1,1 @@
-{"cmd_id": 217, "cmd": "cmd /c \"echo === FULL DIRECTORY LISTING C:\\UMBRA_CORE === & echo. & dir /s /b C:\\UMBRA_CORE\\ 2>nul\"\n", "status": "pending"}
+{"cmd_id": 218, "cmd": "cmd /c \"echo === READING NSHE V3 TNN CORE === & type C:\\UMBRA_CORE\\NSHE\\umbra_nshe_v3_tnn.py\"\n", "status": "pending"}
