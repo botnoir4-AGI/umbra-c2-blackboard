@@ -1,1 +1,1 @@
-{"cmd_id": 219, "cmd": "cmd /c \"echo === NSHE V3 TNN CORE === & type C:\\UMBRA_CORE\\NSHE\\umbra_nshe_v3_tnn.py & echo. & echo === TNN WEIGHTS === & type C:\\UMBRA_CORE\\NSHE\\umbra_tnn_weights.json & echo. & echo === NSHE ANALYSIS === & type C:\\UMBRA_CORE\\nshe_analysis.txt\"\n", "status": "pending"}
+{"cmd_id": 220, "cmd": "cmd /c \"mkdir C:\\UMBRA_CORE\\UMBRA_HYBRID 2>nul & mkdir C:\\UMBRA_CORE\\UMBRA_HYBRID\\modules 2>nul & echo [OK] UMBRA_HYBRID directory created & dir C:\\UMBRA_CORE\\UMBRA_HYBRID\\ /b\"\n", "status": "pending"}
