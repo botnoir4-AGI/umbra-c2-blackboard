@@ -1,1 +1,1 @@
-{"cmd_id": 184, "cmd": "tasklist /FI \"IMAGENAME eq ollama.exe\" /FO CSV", "status": "pending"}
+{"cmd_id": 185, "cmd": "tasklist /FI \"IMAGENAME eq ollama.exe\" /FO CSV", "status": "pending"}
