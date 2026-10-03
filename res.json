@@ -1,1 +1,1 @@
-{"cmd_id": 185, "res": "\"Image Name\",\"PID\",\"Session Name\",\"Session#\",\"Mem Usage\"\n\"ollama.exe\",\"11200\",\"Console\",\"2\",\"23.380 K\"\n"}
+{"cmd_id": 185, "res": "\"Image Name\",\"PID\",\"Session Name\",\"Session#\",\"Mem Usage\"\n\"ollama.exe\",\"11200\",\"Console\",\"2\",\"23.380 K\"\n", "success": true, "healed": false, "meta_mode": "AGGRESSIVE_EXPLORE", "timestamp": "2026-10-03T16:46:02.123143"}
