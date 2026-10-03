@@ -1,1 +1,1 @@
-{"cmd_id": 186, "cmd": "powershell -Command \"& 'C:\\Users\\Adiguna\\AppData\\Local\\Programs\\Ollama\\ollama.exe' list\"\n", "status": "pending"}
+{"cmd_id": 187, "cmd": "powershell -Command \"$response = & 'C:\\Users\\Adiguna\\AppData\\Local\\Programs\\Ollama\\ollama.exe' run qwen2.5:1.5b 'Jelaskan konsep AGI dalam satu kalimat yang puitis namun teknis.'; Write-Host $response\"\n", "status": "pending"}
