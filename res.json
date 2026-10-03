@@ -1,1 +1,1 @@
-{"cmd_id": 229, "res": "[ERROR] Command timed out after 120 seconds."}
+{"cmd_id": 230, "res": "=== TRAINING STATUS === \n \n[RESULT] trained_weights.pt EXISTS - Training COMPLETED\n"}
