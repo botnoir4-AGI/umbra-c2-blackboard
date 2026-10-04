@@ -1,1 +1,1 @@
-{"cmd_id": 249, "cmd": "cmd", "params": {"command": "wmic OS get FreePhysicalMemory /Value"}, "status": "pending"}
+{"cmd_id": 250, "cmd": "python_inline", "params": {"inline": "\nimport psutil, json\nmem = psutil.virtual_memory()\nprint(json.dumps({\"free_gb\": round(mem.available/(1024**3),2), \"used_percent\": mem.percent, \"total_gb\": round(mem.total/(1024**3),2)}))\n"}, "status": "pending"}
