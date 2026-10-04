@@ -1,1 +1,1 @@
-{"cmd_id": 264, "res": {"status": "ERROR", "msg": "No command"}, "ts": "2026-10-04T14:11:28.067357+00:00"}
+{"cmd_id": 265, "res": {"status": "SUCCESS", "info": {"host": "DESKTOP-LPJV09S", "os": "Windows 11", "arch": "AMD64", "py": "3.13.6", "cpus": 8, "node": "3.0-advanced", "has_identity": true}}, "ts": "2026-10-04T14:11:46.192987+00:00"}
