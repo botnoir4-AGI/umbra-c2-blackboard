@@ -1,1 +1,1 @@
-{"cmd_id": 254, "res": {"status": "SUCCESS", "result": {"status": "FAIL", "error": "HTTP Error 404: Not Found"}}, "ts": "2026-10-04T11:55:35.277614+00:00"}
+{"cmd_id": 255, "res": {"status": "SUCCESS", "result": {"cpu_info": {"Name": "Intel(R) Core(TM) i5-10210U CPU @ 1.60GHz", "NumberOfCores": 4, "MaxClockSpeed": 2112}, "git_available": true, "git_version": "git version 2.53.0.windows.2", "rust_available": false, "rust_version": null, "python": "3.13.6", "os": "Windows 11", "arch": "AMD64", "disk_free_gb": 35.55}}, "ts": "2026-10-04T13:24:36.096143+00:00"}
