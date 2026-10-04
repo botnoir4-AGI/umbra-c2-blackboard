@@ -1,1 +1,1 @@
-{"cmd_id": 285, "cmd": "python", "payload": "print('hello')", "status": "pending"}
+{"cmd_id": 286, "cmd": "python_inline", "args": ["print('hello')"], "status": "pending"}
