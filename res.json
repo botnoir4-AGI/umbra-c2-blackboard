@@ -1,1 +1,1 @@
-{"cmd_id": 248, "res": {"status": "OK", "rc": 0, "out": "2.76\n", "err": ""}, "ts": "2026-10-04T11:52:00.953388+00:00"}
+{"cmd_id": 249, "res": {"status": "FAIL", "rc": 1, "out": "", "err": "'wmic' is not recognized as an internal or external command,\noperable program or batch file.\n"}, "ts": "2026-10-04T11:52:13.416747+00:00"}
