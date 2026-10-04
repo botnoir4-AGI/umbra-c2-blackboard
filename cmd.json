@@ -1,1 +1,1 @@
-{"cmd_id": 287, "cmd": "python_inline", "params": {"code": "print('hello')"}, "status": "pending"}
+{"cmd_id": 288, "cmd": "python_inline", "params": {"code": "import os; items = os.listdir(r'C:\\UMBRA_CORE'); dirs = [d for d in items if os.path.isdir(os.path.join(r'C:\\UMBRA_CORE', d))]; print('\\n'.join(sorted(dirs)))"}, "status": "pending"}
