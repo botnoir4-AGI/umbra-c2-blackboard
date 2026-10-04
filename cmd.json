@@ -1,1 +1,1 @@
-{"cmd_id": 291, "cmd": "file_read", "params": {"path": "C:\\UMBRA_CORE\\AetharShield_Protocol\\Readme.md"}, "status": "pending"}
+{"cmd_id": 292, "cmd": "file_read", "params": {"path": "C:\\UMBRA_CORE\\AetharShield_Protocol\\Cargo.toml"}, "status": "pending"}
