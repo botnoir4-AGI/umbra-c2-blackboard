@@ -1,1 +1,1 @@
-{"cmd_id": 265, "cmd": "system_info", "status": "pending"}
+{"cmd_id": 266, "cmd": "cmd", "command": "dir C:\\UMBRA_CORE /b", "status": "pending"}
