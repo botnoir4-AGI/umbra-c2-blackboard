@@ -1,1 +1,1 @@
-{"cmd_id": 263, "cmd": "python_inline", "code": "import os; base=r'C:\\UMBRA_CORE'; dirs=[d for d in os.listdir(base) if 'aethar' in d.lower() or 'shield' in d.lower() or 'pqc' in d.lower()]; print('MATCHES:', dirs); all_dirs=[d for d in os.listdir(base) if os.path.isdir(os.path.join(base,d))]; print('ALL_DIRS:', all_dirs)", "status": "pending"}
+{"cmd_id": 264, "cmd": "cmd", "command": "dir C:\\UMBRA_CORE /b", "status": "pending"}
