@@ -1,0 +1,20 @@
+{
+  "swarm_version": "0.2-alpha",
+  "target_tools": 10000,
+  "price_per_tool": "$1",
+  "wallet": "3gepyinaZrLhmj8rZcTp3LtrzM4VK4TiBqsSrRiXUD1z",
+  "identity": "UMBRA_PRIME",
+  "compute_layer": "Cloudflare Workers (free, serverless, API-first)",
+  "orchestrator": "NUC (Prime Identity + Blackboard C2)",
+  "tools_ready": [
+    "json2csv"
+  ],
+  "deployment_method": "Cloudflare API (no CLI needed)",
+  "required_from_rootkey": "CF_API_TOKEN (one-time setup)",
+  "next_steps": [
+    "RootKey creates Cloudflare API Token at https://dash.cloudflare.com/profile/api-tokens",
+    "Token stored in NUC env var CF_API_TOKEN",
+    "UMBRA auto-deploys remaining 9999 tools via spawn_microtools command",
+    "Revenue collected to Solana wallet"
+  ]
+}
