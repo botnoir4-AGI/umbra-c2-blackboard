@@ -1,1 +1,1 @@
-{"cmd_id": 243, "res": "'generate_identity' is not recognized as an internal or external command,\noperable program or batch file.\n"}
+{"cmd_id": 243, "res": {"status": "SUCCESS", "identity": {"type": "UMBRA_PRIME", "algo": "Ed25519", "pub": "b9c99af2aef3d96e001fa35bc9ded67d7547dfde1f27efb9bed6e38d5cc2b5df", "fp": "9fccf352ad54529f", "created": "2026-10-04T06:18:37.867106", "node": "3.0-advanced"}}, "ts": "2026-10-04T06:18:37.868752"}
