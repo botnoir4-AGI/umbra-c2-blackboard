@@ -1,1 +1,1 @@
-{"cmd_id": 273, "cmd": "python_inline", "code": "import os; print(os.listdir(r'C:\\UMBRA_CORE'))", "status": "pending"}
+{"cmd_id": 274, "cmd": "python_inline", "script": "import os; print(os.listdir(r'C:\\UMBRA_CORE'))", "status": "pending"}
