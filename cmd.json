@@ -1,1 +1,1 @@
-{"cmd_id": 248, "cmd": "cmd", "params": {"command": "powershell -Command \"([math]::Round((Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory/1MB,2)\")"}, "status": "pending"}
+{"cmd_id": 249, "cmd": "cmd", "params": {"command": "wmic OS get FreePhysicalMemory /Value"}, "status": "pending"}
