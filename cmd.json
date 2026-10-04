@@ -1,1 +1,1 @@
-{"cmd_id": 282, "cmd": "python", "code": "print('hello')", "status": "pending"}
+{"cmd_id": 283, "cmd": "python", "script": "print('hello')", "status": "pending"}
