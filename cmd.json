@@ -1,1 +1,1 @@
-{"cmd_id": 266, "cmd": "cmd", "command": "dir C:\\UMBRA_CORE /b", "status": "pending"}
+{"cmd_id": 267, "cmd": "python", "script": "import os; base=r'C:\\UMBRA_CORE'; items=os.listdir(base); dirs=[d for d in items if os.path.isdir(os.path.join(base,d))]; print('DIRS:', dirs)", "status": "pending"}
