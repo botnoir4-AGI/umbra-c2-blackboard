@@ -1,1 +1,1 @@
-{"cmd_id": 286, "res": {"status": "ERROR", "msg": "No code"}, "ts": "2026-10-04T14:19:51.018739+00:00"}
+{"cmd_id": 287, "res": {"status": "SUCCESS", "output": "hello\n", "stderr": null}, "ts": "2026-10-04T14:19:58.075529+00:00"}
