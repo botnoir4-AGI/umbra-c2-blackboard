@@ -7,7 +7,7 @@ Capabilities: Multi-dispatcher, Identity Gen, Signing, Python Inline, System Ops
 """
 import os, sys, json, time, subprocess, hashlib, traceback, logging, io, platform
 from pathlib import Path
-from datetime import datetime
+from datetime import datetime, timezone
 from contextlib import redirect_stdout, redirect_stderr
 from logging.handlers import RotatingFileHandler
 import urllib.request, base64
@@ -49,7 +49,7 @@ class Blackboard:
     
     @classmethod
     def put_res(cls, cmd_id, result):
-        payload = {"cmd_id": cmd_id, "res": result, "ts": datetime.utcnow().isoformat()}
+        payload = {"cmd_id": cmd_id, "res": result, "ts": datetime.now(timezone.utc).isoformat()}
         enc = base64.b64encode(json.dumps(payload).encode()).decode()
         cur = cls._req(f"https://api.github.com/repos/{cls.REPO}/contents/res.json")
         sha = cur["sha"] if cur else None
@@ -66,7 +66,7 @@ def register(name):
 
 @register("ping")
 def ping(p):
-    return {"status":"SUCCESS","pong":True,"version":"3.0-advanced","ts":datetime.utcnow().isoformat()}
+    return {"status":"SUCCESS","pong":True,"version":"3.0-advanced","ts":datetime.now(timezone.utc).isoformat()}
 
 @register("cmd")
 def cmd_exec(p):
@@ -113,7 +113,7 @@ def gen_id(p):
     os.chmod(str(kf), 0o600)
     with open(IDENTITY/"umbra_prime.pub","w") as f: f.write(pub_hex)
     meta = {"type":"UMBRA_PRIME","algo":"Ed25519","pub":pub_hex,
-            "fp":hashlib.sha256(pub).hexdigest()[:16],"created":datetime.utcnow().isoformat(),"node":"3.0-advanced"}
+            "fp":hashlib.sha256(pub).hexdigest()[:16],"created":datetime.now(timezone.utc).isoformat(),"node":"3.0-advanced"}
     with open(IDENTITY/"umbra_prime.meta.json","w") as f: json.dump(meta,f,indent=2)
     log.info(f"Identity generated: {meta['fp']}")
     return {"status":"SUCCESS","identity":meta}
