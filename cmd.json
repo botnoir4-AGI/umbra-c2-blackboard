@@ -1,1 +1,1 @@
-{"cmd_id": 240, "cmd": "GENERATE_UMBRA_PRIME_IDENTITY", "params": {"key_type": "ed25519", "storage_path": "C:\\UMBRA_CORE\\identity\\", "encrypt_with": "machine_key", "register_to": ["solana_devnet", "autonolas_staging"]}, "status": "pending"}
+{"cmd_id": 241, "cmd": "EXECUTE_PYTHON_SCRIPT", "params": {"script_path": "scripts/generate_prime_identity.py", "args": []}, "status": "pending"}
