@@ -1,1 +1,1 @@
-{"cmd_id": 364, "cmd": "python_inline", "params": {"code": "from pathlib import Path; p=Path('C:/UMBRA_CORE/SISF/_patch_phase4.py'); print(f'EXISTS:{p.exists()} SIZE:{p.stat().st_size if p.exists() else 0}')"}, "status": "pending"}
+{"cmd_id": 365, "cmd": "python_inline", "params": {"code": "exec(open('C:/UMBRA_CORE/SISF/_patch_phase4.py', encoding='utf-8').read())"}, "status": "pending"}
