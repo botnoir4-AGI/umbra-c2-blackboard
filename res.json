@@ -1,1 +1,1 @@
-{"cmd_id": 370, "res": {"status": "SUCCESS", "output": "import: OK\ninit: OK\nsign_modification: OK\nverify_lineage: OK\nevolution_status: OK\nscar_tissue: OK\nAll present: True\n", "stderr": null}, "ts": "2026-10-05T16:36:28.697367+00:00"}
+{"cmd_id": 371, "res": {"status": "SUCCESS", "output": "KILLED: 1 | RESTARTED: OK\n", "stderr": null}, "ts": "2026-10-05T16:36:48.978583+00:00"}
