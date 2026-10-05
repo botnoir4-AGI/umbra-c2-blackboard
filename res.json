@@ -1,1 +1,1 @@
-{"cmd_id": 359, "res": {"status": "SUCCESS", "output": "learn_from_text in orch: True\nlearner_status in orch: True\n", "stderr": null}, "ts": "2026-10-05T15:04:46.233276+00:00"}
+{"cmd_id": 360, "res": {"status": "SUCCESS", "output": "KILLED: 0 | RESTARTED: OK\n", "stderr": null}, "ts": "2026-10-05T15:05:22.378956+00:00"}
