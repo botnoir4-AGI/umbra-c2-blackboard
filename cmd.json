@@ -1,1 +1,1 @@
-{"cmd_id": 332, "cmd": "python_inline", "params": {"code": "exec(open('C:/UMBRA_CORE/SISF/_phase1_patch.py', encoding='utf-8').read())"}, "status": "pending"}
+{"cmd_id": 333, "cmd": "file_read", "params": {"path": "C:/UMBRA_CORE/umbra-sovereign/autarch/orchestrator.py"}, "status": "pending"}
