@@ -1,1 +1,1 @@
-{"cmd_id": 341, "cmd": "python_inline", "params": {"code": "exec(open('C:/UMBRA_CORE/SISF/_phase1_fix.py', encoding='utf-8').read())"}, "status": "pending"}
+{"cmd_id": 342, "cmd": "python_inline", "params": {"code": "\nlines = open('C:/UMBRA_CORE/umbra-sovereign/autarch/orchestrator.py', encoding='utf-8').readlines()\n# Show lines 255-340 where daemon execution happens\nfor i in range(254, min(340, len(lines))):\n    print(f'{i+1}: {lines[i]}', end='')\n"}, "status": "pending"}
