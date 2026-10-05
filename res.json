@@ -1,1 +1,1 @@
-{"cmd_id": 351, "res": {"status": "SUCCESS", "output": "KILLED: 1 | RESTARTED: OK\n", "stderr": null}, "ts": "2026-10-05T14:46:48.302136+00:00"}
+{"cmd_id": 351, "res": {"status": "SUCCESS", "output": "KILLED: 2 | RESTARTED: OK\n", "stderr": null}, "ts": "2026-10-05T14:46:52.848809+00:00"}
