@@ -1,1 +1,1 @@
-{"cmd_id": 322, "cmd": "file_read", "params": {"path": "C:\\UMBRA_CORE\\AetharShield_Protocol\\python_prototype\\test_attacks.py"}, "status": "pending"}
+{"cmd_id": 323, "cmd": "file_read", "params": {"path": "C:\\UMBRA_CORE\\AetharShield_Protocol\\python_prototype\\generate_challenge.py"}, "status": "pending"}
