@@ -1,1 +1,1 @@
-{"cmd_id": 349, "cmd": "python_inline", "params": {"code": "exec(open('C:/UMBRA_CORE/SISF/_fix_hunter_real.py', encoding='utf-8').read())"}, "status": "pending"}
+{"cmd_id": 350, "cmd": "python_inline", "params": {"code": "\nlines = open('C:/UMBRA_CORE/umbra-sovereign/autarch/orchestrator.py', encoding='utf-8').readlines()\nfor i in range(893, min(920, len(lines))):\n    print(f'{i+1}: {lines[i]}', end='')\n"}, "status": "pending"}
