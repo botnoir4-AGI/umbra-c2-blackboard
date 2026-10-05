@@ -1,1 +1,1 @@
-{"cmd_id": 349, "res": {"status": "SUCCESS", "output": "FIXED: Hunter V3 daemon + SISF integration corrected\nSYNTAX: OK\n", "stderr": null}, "ts": "2026-10-05T14:46:09.863150+00:00"}
+{"cmd_id": 349, "res": {"status": "SUCCESS", "output": "WARN: Old block not found exactly. Trying line-by-line fix...\nERROR: Could not apply fixes\nSYNTAX: OK\n", "stderr": null}, "ts": "2026-10-05T14:46:11.767575+00:00"}
