@@ -1,1 +1,1 @@
-{"cmd_id": 326, "res": {"status": "ERROR", "msg": "(unicode error) 'unicodeescape' codec can't decode bytes in position 320-321: truncated \\UXXXXXXXX escape (<string>, line 33)", "stderr": ""}, "ts": "2026-10-05T10:38:06.566818+00:00"}
+{"cmd_id": 327, "res": {"status": "SUCCESS", "output": "WRITTEN\n", "stderr": null}, "ts": "2026-10-05T10:38:35.718335+00:00"}
