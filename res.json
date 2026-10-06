@@ -1,1 +1,1 @@
-{"cmd_id": 371, "res": {"status": "SUCCESS", "output": "KILLED: 1 | RESTARTED: OK\n", "stderr": null}, "ts": "2026-10-05T16:36:51.518612+00:00"}
+{"cmd_id": 372, "res": {"status": "ERROR", "msg": "'int' object has no attribute 'get'", "stderr": ""}, "ts": "2026-10-06T00:22:43.832073+00:00"}
