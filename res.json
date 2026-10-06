@@ -1,1 +1,1 @@
-{"cmd_id": 419, "res": {"status": "SUCCESS", "output": "import: OK\ninit: OK\nstatus_every_cycle: OK\nvoice_declaration: OK\nAll: True\n", "stderr": null}, "ts": "2026-10-06T11:58:46.468092+00:00"}
+{"cmd_id": 420, "res": {"status": "SUCCESS", "output": "KILLED:1|RESTARTED:OK\n", "stderr": null}, "ts": "2026-10-06T11:58:56.087733+00:00"}
