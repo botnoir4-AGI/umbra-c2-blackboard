@@ -1,1 +1,1 @@
-{"cmd_id": 404, "res": {"status": "SUCCESS", "output": "KILLED:0|RESTARTED:OK\n", "stderr": null}, "ts": "2026-10-06T09:43:44.152675+00:00"}
+{"cmd_id": 404, "res": {"status": "SUCCESS", "output": "KILLED:1|RESTARTED:OK\n", "stderr": null}, "ts": "2026-10-06T09:43:47.296537+00:00"}
