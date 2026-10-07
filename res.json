@@ -1,1 +1,1 @@
-{"cmd_id": 438, "res": {"status": "SUCCESS", "output": "Handshake tag: OK\nStatus URL: OK\n", "stderr": null}, "ts": "2026-10-07T03:35:55.279029+00:00"}
+{"cmd_id": 439, "res": {"status": "SUCCESS", "output": "KILLED:1|RESTARTED:OK\n", "stderr": null}, "ts": "2026-10-07T03:36:04.515679+00:00"}
