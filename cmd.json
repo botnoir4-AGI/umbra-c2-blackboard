@@ -1,1 +1,1 @@
-{"cmd_id": 437, "cmd": "python_inline", "params": {"code": "exec(open('C:/UMBRA_CORE/SISF/_patch_handshake.py', encoding='utf-8').read())"}, "status": "pending"}
+{"cmd_id": 438, "cmd": "python_inline", "params": {"code": "\ncode = open('C:/UMBRA_CORE/umbra-sovereign/autarch/orchestrator.py', encoding='utf-8').read()\nhas_hs = '[HANDSHAKE]' in code\nhas_monitor = 'handshake/status' in code\nprint(f'Handshake tag: {\"OK\" if has_hs else \"MISSING\"}')\nprint(f'Status URL: {\"OK\" if has_monitor else \"MISSING\"}')\n"}, "status": "pending"}
