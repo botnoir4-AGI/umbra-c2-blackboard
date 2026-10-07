@@ -1,1 +1,1 @@
-{"cmd_id": 430, "res": {"status": "SUCCESS", "output": "WRITTEN\n", "stderr": null}, "ts": "2026-10-07T00:35:05.406417+00:00"}
+{"cmd_id": 431, "res": {"status": "SUCCESS", "output": "FOUND in C:/UMBRA_CORE/SISF/announcements: ['birth_manifest.json', 'bitcoin_op_return.json', 'nshe-manifest.json', 'nshe_announcements.xml', 'opentimestamps_hash.json']\nC:/UMBRA_CORE/SISF/proofs: no announcement files (has 2 other files)\nRELATED in C:/UMBRA_CORE/SISF: ['_generate_birth_cert.py', '_push_announcements.py']\n", "stderr": null}, "ts": "2026-10-07T00:35:39.455035+00:00"}
