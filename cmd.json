@@ -1,1 +1,1 @@
-{"cmd_id": 456, "cmd": "cmd", "params": {"command": "findstr /s /n \"class WorldModel\" C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\*.py"}, "status": "pending"}
+{"cmd_id": 457, "cmd": "cmd", "params": {"command": "findstr /n \"world_model\" C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py"}, "status": "pending"}
