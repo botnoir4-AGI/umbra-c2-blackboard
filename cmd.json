@@ -1,1 +1,1 @@
-{"cmd_id": 448, "cmd": "python_inline", "params": {"code": "import json; c=json.load(open(r'C:\\UMBRA_CORE\\SISF\\proofs\\lineage_chain.json','r',encoding='utf-8')); print('CHAIN_ENTRIES:', len(c.get('entries',[])))"}, "status": "pending"}
+{"cmd_id": 449, "cmd": "file_read", "params": {"path": "C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\nshe_world_simulator.py"}, "status": "pending"}
