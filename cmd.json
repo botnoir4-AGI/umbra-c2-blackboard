@@ -1,1 +1,1 @@
-{"cmd_id": 467, "cmd": "cmd", "params": {"command": "dir /b C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\*world*.py 2>nul"}, "status": "pending"}
+{"cmd_id": 468, "cmd": "cmd", "params": {"command": "findstr /n \"sys.path\\|SISF\" C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py"}, "status": "pending"}
