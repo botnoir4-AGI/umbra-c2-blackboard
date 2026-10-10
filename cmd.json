@@ -1,1 +1,1 @@
-{"cmd_id": 460, "cmd": "cmd", "params": {"command": "findstr /n \"def \\|class \" C:\\UMBRA_CORE\\SISF\\nshe_world_model.py"}, "status": "pending"}
+{"cmd_id": 461, "cmd": "cmd", "params": {"command": "powershell -Command \"Get-Content 'C:\\UMBRA_CORE\\SISF\\nshe_world_model.py' | Select-Object -Skip 145 -First 120\""}, "status": "pending"}
