@@ -1,1 +1,1 @@
-{"cmd_id": 448, "res": {"status": "SUCCESS", "output": "CHAIN_ENTRIES: 500\n", "stderr": null}, "ts": "2026-10-10T04:34:47.473716+00:00"}
+{"cmd_id": 449, "res": {"status": "ERROR", "msg": "Not found"}, "ts": "2026-10-10T06:03:07.412139+00:00"}
