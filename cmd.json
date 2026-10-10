@@ -1,1 +1,1 @@
-{"cmd_id": 452, "cmd": "cmd", "params": {"command": "findstr /n \"identify_gaps\\|class WorldModel\\|def identify\" C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\nhse_engine.py"}, "status": "pending"}
+{"cmd_id": 453, "cmd": "cmd", "params": {"command": "findstr /n \"identify_gaps\" C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py"}, "status": "pending"}
