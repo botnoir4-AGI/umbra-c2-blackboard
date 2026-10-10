@@ -1,1 +1,1 @@
-{"cmd_id": 468, "cmd": "cmd", "params": {"command": "findstr /n \"sys.path\\|SISF\" C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py"}, "status": "pending"}
+{"cmd_id": 469, "cmd": "cmd", "params": {"command": "powershell -Command \"Get-Content 'C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py' | Select-Object -First 100\""}, "status": "pending"}
