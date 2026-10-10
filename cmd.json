@@ -1,1 +1,1 @@
-{"cmd_id": 465, "cmd": "cmd", "params": {"command": "powershell -Command \"Get-Content 'C:\\UMBRA_CORE\\SISF\\nshe_world_model.py' | Select-Object -Skip 290 -First 40\""}, "status": "pending"}
+{"cmd_id": 466, "cmd": "cmd", "params": {"command": "findstr /n \"nshe_world_model\\|world_model\" C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py"}, "status": "pending"}
