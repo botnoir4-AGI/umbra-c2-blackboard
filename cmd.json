@@ -1,1 +1,1 @@
-{"cmd_id": 454, "cmd": "cmd", "params": {"command": "findstr /n \"identify_gaps\\|class WorldModel\" C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\nshe_bridge.py"}, "status": "pending"}
+{"cmd_id": 455, "cmd": "cmd", "params": {"command": "powershell -Command \"Get-Content 'C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py' | Select-Object -Skip 1095 -First 30\""}, "status": "pending"}
