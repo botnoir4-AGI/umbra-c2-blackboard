@@ -1,1 +1,1 @@
-{"cmd_id": 463, "cmd": "cmd", "params": {"command": "findstr /n \"identify_gaps\" C:\\UMBRA_CORE\\SISF\\nshe_world_model.py"}, "status": "pending"}
+{"cmd_id": 464, "cmd": "cmd", "params": {"command": "powershell -Command \"$lines = Get-Content 'C:\\UMBRA_CORE\\SISF\\nshe_world_model.py'; $start = ($lines | Select-String 'def identify_gaps').LineNumber; if($start) { $lines[($start-1)..($start+40)] | ForEach-Object { '{0}: {1}' -f ($start + [array]::IndexOf($lines[($start-1)..($start+40)], $_)), $_ } } else { 'NOT FOUND' }\""}, "status": "pending"}
