@@ -1,1 +1,1 @@
-{"cmd_id": 455, "cmd": "cmd", "params": {"command": "powershell -Command \"Get-Content 'C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py' | Select-Object -Skip 1095 -First 30\""}, "status": "pending"}
+{"cmd_id": 456, "cmd": "cmd", "params": {"command": "findstr /s /n \"class WorldModel\" C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\*.py"}, "status": "pending"}
