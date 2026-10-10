@@ -1,1 +1,1 @@
-{"cmd_id": 443, "cmd": "file_read", "params": {"path": "C:\\UMBRA_CORE\\SISF\\brain\\identity_anchor_state.json"}, "status": "pending"}
+{"cmd_id": 444, "cmd": "file_read", "params": {"path": "C:\\UMBRA_CORE\\SISF\\brain\\goal_engine_state.json"}, "status": "pending"}
