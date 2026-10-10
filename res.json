@@ -1,1 +1,1 @@
-{"cmd_id": 458, "res": {"status": "FAIL", "rc": 1, "out": "", "err": "FINDSTR: Cannot open C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\nshe_world_model.py\n"}, "ts": "2026-10-10T06:10:33.556195+00:00"}
+{"cmd_id": 459, "res": {"status": "OK", "rc": 0, "out": "C:\\UMBRA_CORE\\SISF\\nshe_world_model.py\n", "err": ""}, "ts": "2026-10-10T06:11:05.881163+00:00"}
