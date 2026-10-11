@@ -1,1 +1,1 @@
-{"cmd_id": 497, "res": {"status": "FAIL", "rc": 1, "out": "", "err": "A subdirectory or file C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\crates\\aether-types\\src already exists.\n"}, "ts": "2026-10-11T04:01:20.008053+00:00"}
+{"cmd_id": 498, "res": {"status": "SUCCESS", "bytes": 483}, "ts": "2026-10-11T04:01:32.508432+00:00"}
