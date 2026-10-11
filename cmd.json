@@ -1,1 +1,1 @@
-{"cmd_id": 542, "cmd": "file_read", "params": {"path": "C:\\UMBRA_CORE\\AetharShield_protocol\\keys.json"}, "status": "pending"}
+{"cmd_id": 543, "cmd": "file_read", "params": {"path": "C:\\UMBRA_CORE\\AetharShield_protocol\\cipher.json"}, "status": "pending"}
