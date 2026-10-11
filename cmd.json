@@ -1,1 +1,1 @@
-{"cmd_id": 490, "cmd": "cmd", "params": {"command": "dir \"C:\\UMBRA_CORE\\AETHAR_CONSENSUS\" /b"}, "status": "pending"}
+{"cmd_id": 491, "cmd": "cmd", "params": {"command": "mkdir \"C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\specs\""}, "status": "pending"}
