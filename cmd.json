@@ -1,1 +1,1 @@
-{"cmd_id": 469, "cmd": "cmd", "params": {"command": "powershell -Command \"Get-Content 'C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py' | Select-Object -First 100\""}, "status": "pending"}
+{"cmd_id": 470, "cmd": "file_read", "params": {"path": "C:\\UMBRA_CORE\\AetharShield_protocol"}, "status": "pending"}
