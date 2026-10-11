@@ -1,1 +1,1 @@
-{"cmd_id": 554, "cmd": "cmd", "params": {"command": "C:\\Users\\Adiguna\\.cargo\\bin\\rustup.exe default stable 2>&1"}, "status": "pending"}
+{"cmd_id": 555, "cmd": "cmd", "params": {"command": "cd /d \"C:\\UMBRA_CORE\\AETHAR_CONSENSUS\" && \"C:\\Users\\Adiguna\\.cargo\\bin\\cargo.exe\" check --workspace 2>&1"}, "status": "pending"}
