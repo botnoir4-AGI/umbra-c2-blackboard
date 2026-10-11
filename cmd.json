@@ -1,1 +1,1 @@
-{"cmd_id": 488, "cmd": "cmd", "params": {"command": "mkdir \"C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\tests\""}, "status": "pending"}
+{"cmd_id": 489, "cmd": "cmd", "params": {"command": "mkdir \"C:\\UMBRA_CORE\\AETHAR_CONSENSUS\" && mkdir \"C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\src\" && mkdir \"C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\docs\" && mkdir \"C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\tests\" && mkdir \"C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\specs\""}, "status": "pending"}
