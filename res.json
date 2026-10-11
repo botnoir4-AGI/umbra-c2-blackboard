@@ -1,1 +1,1 @@
-{"cmd_id": 528, "res": {"status": "FAIL", "rc": 1, "out": "'cargo' is not recognized as an internal or external command,\noperable program or batch file.\n", "err": ""}, "ts": "2026-10-11T04:17:28.609017+00:00"}
+{"cmd_id": 529, "res": {"status": "FAIL", "rc": 1, "out": "INFO: Could not find files for the given pattern(s).\n", "err": ""}, "ts": "2026-10-11T04:17:47.014342+00:00"}
