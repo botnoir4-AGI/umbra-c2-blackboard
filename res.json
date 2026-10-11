@@ -1,1 +1,1 @@
-{"cmd_id": 551, "res": {"status": "SUCCESS", "bytes": 484}, "ts": "2026-10-11T06:16:53.515371+00:00"}
+{"cmd_id": 552, "res": {"status": "OK", "rc": 0, "out": "    Checking aether-types v0.1.0 (C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\crates\\aether-types)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.07s\n", "err": ""}, "ts": "2026-10-11T06:17:07.490821+00:00"}
