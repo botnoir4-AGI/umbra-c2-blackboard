@@ -1,1 +1,1 @@
-{"cmd_id": 526, "cmd": "file_write", "params": {"path": "C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\crates\\aether-validator\\Cargo.toml", "content": "[package]\nname = \"aether-validator\"\nversion.workspace = true\nedition.workspace = true\nlicense.workspace = true\ndescription = \"Validator node binary for Aether Consensus\"\n\n[dependencies]\n"}, "status": "pending"}
+{"cmd_id": 527, "cmd": "file_write", "params": {"path": "C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\crates\\aether-validator\\src\\lib.rs", "content": "//! Validator node binary for Aether Consensus\n"}, "status": "pending"}
