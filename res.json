@@ -1,1 +1,1 @@
-{"cmd_id": 507, "res": {"status": "SUCCESS", "content": "pub mod lattice;\npub mod dpl;\n\npub const DIMENSION_N: usize = 1024;\npub const MODULUS_Q: i64 = 12289;", "size": 105}, "ts": "2026-10-11T04:12:22.146047+00:00"}
+{"cmd_id": 508, "res": {"status": "SUCCESS", "content": "pub mod permutation;", "size": 20}, "ts": "2026-10-11T04:12:34.454726+00:00"}
