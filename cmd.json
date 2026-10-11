@@ -1,1 +1,1 @@
-{"cmd_id": 504, "cmd": "cmd", "params": {"command": "dir \"C:\\UMBRA_CORE\\AetharShield_protocol\\src\" /b /s"}, "status": "pending"}
+{"cmd_id": 505, "cmd": "file_read", "params": {"path": "C:\\UMBRA_CORE\\AetharShield_protocol\\src\\dpl\\mod.rs"}, "status": "pending"}
