@@ -1,1 +1,1 @@
-{"cmd_id": 549, "res": {"status": "OK", "rc": 0, "out": "C:\\Users\\Adiguna\\.cargo\\bin\\cargo.exe\nC:\\Users\\Adiguna\\.cargo\\bin\\rustc.exe\n", "err": ""}, "ts": "2026-10-11T06:16:13.124909+00:00"}
+{"cmd_id": 550, "res": {"status": "FAIL", "rc": 1, "out": "error: rustup could not choose a version of cargo to run, because one wasn't specified explicitly, and no default is configured.\nhelp: run 'rustup default stable' to download the latest stable release of Rust and set it as your default toolchain.\n", "err": ""}, "ts": "2026-10-11T06:16:31.169738+00:00"}
