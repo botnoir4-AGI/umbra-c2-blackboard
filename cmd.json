@@ -1,1 +1,1 @@
-{"cmd_id": 529, "cmd": "cmd", "params": {"command": "where rustc 2>&1 && where cargo 2>&1 && echo %USERPROFILE%\\.cargo\\bin"}, "status": "pending"}
+{"cmd_id": 530, "cmd": "cmd", "params": {"command": "dir /s /b C:\\Users\\*cargo.exe 2>nul & dir /s /b C:\\Program Files\\*cargo.exe 2>nul & dir /s /b %USERPROFILE%\\.cargo\\bin\\cargo.exe 2>nul & dir /s /b %LOCALAPPDATA%\\Programs\\*cargo.exe 2>nul"}, "status": "pending"}
