@@ -1,1 +1,1 @@
-{"cmd_id": 490, "res": {"status": "OK", "rc": 0, "out": "docs\nsrc\ntests\n", "err": ""}, "ts": "2026-10-11T03:49:00.582948+00:00"}
+{"cmd_id": 491, "res": {"status": "FAIL", "rc": 1, "out": "", "err": "A subdirectory or file C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\specs already exists.\n"}, "ts": "2026-10-11T03:49:24.017013+00:00"}
