@@ -1,1 +1,1 @@
-{"cmd_id": 515, "res": {"status": "FAIL", "rc": 101, "out": "error: failed to load manifest for workspace member `C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\crates/aether-core`\nreferenced by workspace at `C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\Cargo.toml`\n\nCaused by:\n  failed to read `C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\crates\\aether-core\\Cargo.toml`\n\nCaused by:\n  The system cannot find the path specified. (os error 3)\n", "err": ""}, "ts": "2026-10-11T04:14:52.298354+00:00"}
+{"cmd_id": 516, "res": {"status": "SUCCESS", "bytes": 182}, "ts": "2026-10-11T04:15:08.484874+00:00"}
