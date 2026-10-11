@@ -1,1 +1,1 @@
-{"cmd_id": 515, "cmd": "cmd", "params": {"command": "cd /d \"C:\\UMBRA_CORE\\AETHAR_CONSENSUS\" && cargo check -p aether-types 2>&1"}, "status": "pending"}
+{"cmd_id": 516, "cmd": "file_write", "params": {"path": "C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\crates\\aether-core\\Cargo.toml", "content": "[package]\nname = \"aether-core\"\nversion.workspace = true\nedition.workspace = true\nlicense.workspace = true\ndescription = \"Core consensus state machine for Aether BFT\"\n\n[dependencies]\n"}, "status": "pending"}
