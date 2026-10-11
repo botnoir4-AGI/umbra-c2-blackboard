@@ -1,1 +1,1 @@
-{"cmd_id": 548, "cmd": "file_read", "params": {"path": "C:\\UMBRA_CORE\\AetharShield_protocol\\python_prototype\\ntt.py"}, "status": "pending"}
+{"cmd_id": 549, "cmd": "cmd", "params": {"command": "powershell -Command \"Get-Command cargo -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source; Get-Command rustc -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source\""}, "status": "pending"}
