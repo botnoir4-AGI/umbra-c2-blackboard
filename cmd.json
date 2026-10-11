@@ -1,1 +1,1 @@
-{"cmd_id": 520, "cmd": "file_write", "params": {"path": "C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\crates\\aether-core\\Cargo.toml", "content": "[package]\nname = \"aether-core\"\nversion.workspace = true\nedition.workspace = true\nlicense.workspace = true\ndescription = \"Core consensus state machine for Aether BFT\"\n\n[dependencies]\n"}, "status": "pending"}
+{"cmd_id": 521, "cmd": "file_write", "params": {"path": "C:\\UMBRA_CORE\\AETHAR_CONSENSUS\\crates\\aether-core\\src\\lib.rs", "content": "//! Core consensus state machine for Aether BFT\n"}, "status": "pending"}
