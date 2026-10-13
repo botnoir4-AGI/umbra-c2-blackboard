@@ -1,1 +1,1 @@
-{"cmd_id": 577, "res": {"status": "SUCCESS", "output": "[FIX] Heartbeat now reads from brain state files\n[FIX] \u2705 Syntax OK - READY TO RESTART\n", "stderr": null}, "ts": "2026-10-13T04:25:11.920448+00:00"}
+{"cmd_id": 578, "res": {"status": "FAIL", "rc": 1, "out": "", "err": ""}, "ts": "2026-10-13T04:25:52.159366+00:00"}
