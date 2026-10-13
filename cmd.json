@@ -1,1 +1,1 @@
-{"cmd_id": 578, "cmd": "cmd", "params": {"command": "findstr /n \"self\\.\" C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py | findstr /i \"language\\|vocab\\|morpho\\|organ\\|goal_engine\\|proof\\|aethar\\|hypothalamus\\|current_state\""}, "status": "pending"}
+{"cmd_id": 579, "cmd": "cmd", "params": {"command": "powershell -Command \"Get-Content 'C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py' | Select-Object -Skip 50 -First 150\""}, "status": "pending"}
