@@ -1,1 +1,1 @@
-{"cmd_id": 560, "cmd": "cmd", "params": {"command": "dir /s /b C:\\UMBRA_CORE\\Aethar_Consensus 2>nul & dir /s /b C:\\UMBRA_ORE\\Aethar_Consensus 2>nul"}, "status": "pending"}
+{"cmd_id": 561, "cmd": "cmd", "params": {"command": "dir /s /b C:\\UMBRA_CORE\\Aethar_Consensus\\*.rs C:\\UMBRA_CORE\\Aethar_Consensus\\*.toml C:\\UMBRA_CORE\\Aethar_Consensus\\*.md 2>nul"}, "status": "pending"}
