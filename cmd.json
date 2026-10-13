@@ -1,1 +1,1 @@
-{"cmd_id": 561, "cmd": "cmd", "params": {"command": "dir /s /b C:\\UMBRA_CORE\\Aethar_Consensus\\*.rs C:\\UMBRA_CORE\\Aethar_Consensus\\*.toml C:\\UMBRA_CORE\\Aethar_Consensus\\*.md 2>nul"}, "status": "pending"}
+{"cmd_id": 562, "cmd": "file_read", "params": {"path": "C:\\UMBRA_CORE\\Aethar_Consensus\\docs\\WHITEPAPER.md"}, "status": "pending"}
