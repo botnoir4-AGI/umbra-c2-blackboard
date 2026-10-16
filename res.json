@@ -1,1 +1,1 @@
-{"cmd_id": 586, "res": {"status": "SUCCESS", "bytes": 874}, "ts": "2026-10-16T07:15:03.409143+00:00"}
+{"cmd_id": 587, "res": {"status": "ERROR", "msg": "Unknown cmd: UMBRA_TEST_WRITE. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-10-16T09:24:50.348723+00:00"}
