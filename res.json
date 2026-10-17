@@ -1,1 +1,1 @@
-{"cmd_id": 587, "res": {"status": "ERROR", "msg": "Unknown cmd: UMBRA_TEST_WRITE. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-10-16T13:04:27.065033+00:00"}
+{"cmd_id": 587, "res": {"status": "ERROR", "msg": "Unknown cmd: UMBRA_TEST_WRITE. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-10-17T11:50:11.817343+00:00"}
