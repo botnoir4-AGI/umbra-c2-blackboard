@@ -1,1 +1,1 @@
-{"cmd_id": 604, "cmd": "cmd", "params": {"command": "findstr /n \"curriculum\\|add_task\\|inject\" C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py | findstr /i \"def \\|add\\|inject\\|append\\|insert\""}, "status": "pending"}
+{"cmd_id": 605, "cmd": "cmd", "params": {"command": "findstr /n /i \"world_model\\|identify_gap\\|curriculum\\|add_task\" C:\\UMBRA_CORE\\umbra-sovereign\\autarch\\orchestrator.py"}, "status": "pending"}
