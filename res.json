@@ -1,1 +1,1 @@
-{"cmd_id": 645, "res": {"status": "ERROR", "msg": "Unknown cmd: deploy_workflow. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-10-20T06:34:37.218437+00:00"}
+{"cmd_id": 645, "res": {"status": "ERROR", "msg": "Unknown cmd: deploy_workflow. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-10-20T06:35:37.296233+00:00"}
