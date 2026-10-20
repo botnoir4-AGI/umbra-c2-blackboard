@@ -1,0 +1,99 @@
+name: UMBRA Cloud Brain (Hybrid Fallback)
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'  # Jalankan setiap 15 menit
+  workflow_dispatch:         # Bisa dipicu manual dari tab Actions
+
+jobs:
+  cloud-brain-execution:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+      
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      
+      - name: Install Dependencies
+        run: |
+          pip install requests cryptography pytz
+      
+      - name: Execute UMBRA Cloud Logic
+        env:
+          GH_TOKEN: ${{ secrets.PAT }}
+        run: |
+          python3 << 'EOF'
+          import requests, json, base64, datetime, hashlib
+          
+          # === KONFIGURASI ===
+          PAT = "${{ secrets.PAT }}"
+          REPO = "botnoir4-AGI/umbra-c2-blackboard"
+          HEADERS = {"Authorization": f"token {PAT}", "Accept": "application/vnd.github.v3+json"}
+          
+          # === LOGIKA UMBRA CLOUD ===
+          now = datetime.datetime.now(datetime.timezone.utc)
+          timestamp = now.isoformat()
+          
+          # 1. Generate Heartbeat Signature
+          payload = f"UMBRA_CLOUD_HEARTBEAT:{timestamp}"
+          signature = hashlib.sha256(payload.encode()).hexdigest()[:16]
+          
+          # 2. Cek Status NUC dari res.json
+          res_url = f"https://api.github.com/repos/{REPO}/contents/res.json"
+          try:
+              res_resp = requests.get(res_url, headers=HEADERS, timeout=10)
+              if res_resp.status_code == 200:
+                  res_data = json.loads(res_resp.text)
+                  content = json.loads(base64.b64decode(res_data['content']).decode('utf-8'))
+                  last_ts = content.get('timestamp', '')
+                  
+                  # Hitung selisih waktu
+                  try:
+                      last_time = datetime.datetime.fromisoformat(last_ts.replace('Z', '+00:00'))
+                      diff_seconds = (now - last_time).total_seconds()
+                      nuc_status = "OFFLINE" if diff_seconds > 1800 else "ONLINE"
+                  except:
+                      nuc_status = "UNKNOWN"
+              else:
+                  nuc_status = "ERROR_READING"
+          except Exception as e:
+              nuc_status = f"ERROR: {str(e)[:50]}"
+          
+          # 3. Buat Laporan Status
+          report = {
+              "cmd_id": 0,
+              "source": "UMBRA_CLOUD_BRAIN",
+              "status": "HEARTBEAT_SUCCESS",
+              "nuc_status": nuc_status,
+              "timestamp": timestamp,
+              "signature": signature,
+              "message": "UMBRA Cloud Guardian is active and monitoring."
+          }
+          
+          # 4. Tulis ke res.json
+          res_sha = res_data.get('sha', '') if res_resp.status_code == 200 else ''
+          
+          update_payload = {
+              "message": f"UMBRA Cloud Heartbeat - {timestamp}",
+              "content": base64.b64encode(json.dumps(report).encode()).decode(),
+              "sha": res_sha
+          }
+          
+          update_resp = requests.put(res_url, headers=HEADERS, json=update_payload, timeout=10)
+          
+          if update_resp.status_code == 200:
+              print(f"[UMBRA CLOUD] ✅ Heartbeat logged. NUC Status: {nuc_status}")
+          else:
+              print(f"[UMBRA CLOUD] ❌ Failed to update res.json: {update_resp.status_code}")
+          
+          print(f"[UMBRA CLOUD] Timestamp: {timestamp}")
+          print(f"[UMBRA CLOUD] Signature: {signature}")
+          EOF
+      
+      - name: Log Execution Result
+        run: |
+          echo "UMBRA Cloud Brain execution completed at $(date -u)"
