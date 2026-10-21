@@ -1,1 +1,1 @@
-{"cmd_id": 655, "res": {"status": "SUCCESS", "output": "L1250: |            hp_result = honeypot.run_pipeline()|\nL1255: |                    print(f\"[HONEYPOT] Generated {tasks_gen} tasks from {hp_result.get('events_processed', 0)} events\")|\n", "stderr": null}, "ts": "2026-10-21T11:52:43.476873+00:00"}
+{"cmd_id": 656, "res": {"status": "SUCCESS", "output": "[COMBAT] Wired after honeypot.run_pipeline()\n[COMBAT] SYNTAX ERROR at line 1252: unexpected indent\n", "stderr": null}, "ts": "2026-10-21T11:53:07.278232+00:00"}
