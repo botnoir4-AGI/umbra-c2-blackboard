@@ -1,1 +1,1 @@
-{"cmd_id": 654, "res": {"status": "SUCCESS", "output": "[COMBAT] Honeypot anchor not found\n[COMBAT] Added combat_record to heartbeat\n[COMBAT] Syntax verified OK\n", "stderr": null}, "ts": "2026-10-21T11:52:26.194946+00:00"}
+{"cmd_id": 654, "res": {"status": "SUCCESS", "output": "[COMBAT] Honeypot anchor not found\n[COMBAT] Syntax verified OK\n", "stderr": null}, "ts": "2026-10-21T11:52:30.536824+00:00"}
