@@ -1,1 +1,1 @@
-{"cmd_id": 685, "res": {"status": "SUCCESS", "output": "[SHADOW-L3] Wired into combat engine\n[SHADOW-L3] SYNTAX ERROR at line 159: expected 'except' or 'finally' block\n", "stderr": null}, "ts": "2026-10-21T14:05:23.497084+00:00"}
+{"cmd_id": 686, "res": {"status": "SUCCESS", "output": "[FIX] Shadow L3 re-inserted after CM-GEN except block\n[FIX] SYNTAX ERROR at line 159: expected 'except' or 'finally' block\n", "stderr": null}, "ts": "2026-10-21T14:06:03.563890+00:00"}
