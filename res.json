@@ -1,1 +1,1 @@
-{"cmd_id": 654, "res": {"status": "SUCCESS", "output": "[COMBAT] Honeypot anchor not found\n[COMBAT] Syntax verified OK\n", "stderr": null}, "ts": "2026-10-21T11:52:30.536824+00:00"}
+{"cmd_id": 655, "res": {"status": "SUCCESS", "output": "L1250: |            hp_result = honeypot.run_pipeline()|\nL1255: |                    print(f\"[HONEYPOT] Generated {tasks_gen} tasks from {hp_result.get('events_processed', 0)} events\")|\n", "stderr": null}, "ts": "2026-10-21T11:52:43.476873+00:00"}
