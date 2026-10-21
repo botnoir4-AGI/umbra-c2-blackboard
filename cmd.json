@@ -1,1 +1,1 @@
-{"cmd_id": 681, "cmd": "python_inline", "params": {"code": "exec(open(r'C:\\UMBRA_CORE\\SISF\\_fix_val.py', encoding='utf-8').read())"}, "status": "pending"}
+{"cmd_id": 682, "cmd": "python_inline", "params": {"code": "\nwith open(r\"C:\\UMBRA_CORE\\SISF\\combat_engine.py\", \"r\", encoding=\"utf-8\") as f:\n    lines = f.readlines()\nfor i in range(150, 170):\n    if i < len(lines):\n        print(\"L\" + str(i+1) + \": |\" + lines[i].rstrip() + \"|\")\n"}, "status": "pending"}
