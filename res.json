@@ -1,1 +1,1 @@
-{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "UNKNOWN", "timestamp": "2026-10-22T23:56:11.163097+00:00", "signature": "e0e0286474768782", "message": "UMBRA Cloud Guardian is active and monitoring."}
+{"cmd_id": 691, "res": {"status": "SUCCESS", "output": "Written 2264 bytes to C:/UMBRA_CORE/oracle/agent_spawner.py\nStartup script created at C:\\Users\\Adiguna\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NSHE_Agent_Spawner.bat\n", "stderr": null}, "ts": "2026-10-23T03:53:08.277734+00:00"}
