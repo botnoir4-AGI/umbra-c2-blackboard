@@ -1,1 +1,1 @@
-{"cmd_id": 801, "res": {"status": "SUCCESS", "result": {"status": "READY", "path": "C:\\UMBRA_CORE\\Aethar_Ragnarok\\core\\sentinel_v3_with_ear.py", "size": 2591}}, "ts": "2026-10-24T16:30:32.430494+00:00"}
+{"timestamp": "2026-10-24T23:31:11.112829", "type": "PHYSICAL_SCAN_V3", "wifi_count": 15}
