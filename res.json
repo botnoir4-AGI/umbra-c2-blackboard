@@ -1,1 +1,1 @@
-{"cmd_id": 776, "res": {"status": "ERROR", "msg": "exception: access violation writing 0x0000000076820000", "stderr": ""}, "ts": "2026-10-24T13:38:14.776294+00:00"}
+{"cmd_id": 777, "res": {"status": "ERROR", "msg": "[WinError -1073741795] Windows Error 0xc000001d", "stderr": ""}, "ts": "2026-10-24T13:38:49.087796+00:00"}
