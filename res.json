@@ -1,1 +1,1 @@
-{"cmd_id": 736, "res": {"status": "SUCCESS", "result": {"status": "DEPLOYED", "file": "C:\\UMBRA_CORE\\Aethar_Ragnarok\\core\\aethar_ragnarok_engine_v2.py", "size_bytes": 36223}}, "ts": "2026-10-24T12:18:29.480038+00:00"}
+{"cmd_id": 737, "res": {"status": "ERROR", "msg": "f-string: expecting '=', or '!', or ':', or '}' (aethar_ragnarok_engine_v2.py, line 578)", "stderr": ""}, "ts": "2026-10-24T12:18:59.050623+00:00"}
