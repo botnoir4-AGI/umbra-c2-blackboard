@@ -1,1 +1,1 @@
-{"cmd_id": 745, "res": {"status": "SUCCESS", "result": {"status": "PATCHED", "fixes": ["Fixed 3 exemption checks", "Fixed 1 p.exemption checks", "Fixed 1 non-exemption checks", "Removed 'attack' from v1.0 framing description", "Removed 'attack' from simulation message"]}}, "ts": "2026-10-24T12:25:49.778685+00:00"}
+{"cmd_id": 745, "res": {"status": "SUCCESS", "result": {"status": "PATCHED", "fixes": ["Removed 'attack' from v1.0 framing description", "Removed 'attack' from simulation message"]}}, "ts": "2026-10-24T12:25:53.038106+00:00"}
