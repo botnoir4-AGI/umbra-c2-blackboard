@@ -1,1 +1,1 @@
-{"cmd_id": 772, "res": {"status": "SUCCESS", "result": {"iverilog": {"available": false}, "verilator": {"available": false}, "yosys": {"available": false}, "gtkwave": {"available": false}, "cocotb": {"available": false}, "myhdl": {"available": false}}}, "ts": "2026-10-24T13:33:08.227089+00:00"}
+{"cmd_id": 773, "res": {"status": "SUCCESS", "result": {"install_attempts": [["winget", false], ["choco", false], ["pip_cocotb", true]], "iverilog_found": false, "iverilog_path": null}}, "ts": "2026-10-24T13:33:39.204125+00:00"}
