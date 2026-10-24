@@ -1,1 +1,1 @@
-{"cmd_id": 773, "res": {"status": "SUCCESS", "result": {"install_attempts": [["winget", false], ["choco", false], ["pip_cocotb", true]], "iverilog_found": false, "iverilog_path": null}}, "ts": "2026-10-24T13:33:39.204125+00:00"}
+{"cmd_id": 773, "res": {"status": "SUCCESS", "result": {"install_attempts": [["winget", false], ["choco", false], ["pip_cocotb", true]], "iverilog_found": false, "iverilog_path": null}}, "ts": "2026-10-24T13:33:40.484689+00:00"}
