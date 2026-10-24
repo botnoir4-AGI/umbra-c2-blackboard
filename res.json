@@ -1,1 +1,1 @@
-{"cmd_id": 707, "res": {"status": "SUCCESS", "result": {"status": "DEPLOYED", "file": "C:\\Users\\Adiguna\\Aethar_Ragnarok\\core\\doomsday_modules\\phantom_emp\\phantom_emp.py", "size_bytes": 47724}}, "ts": "2026-10-24T06:56:03.203889+00:00"}
+{"cmd_id": 708, "res": {"status": "ERROR", "msg": "No module named 'phantom_emp'", "stderr": ""}, "ts": "2026-10-24T06:56:27.224606+00:00"}
