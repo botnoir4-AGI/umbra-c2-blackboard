@@ -1,1 +1,1 @@
-{"cmd_id": 795, "res": {"status": "SUCCESS", "output": "[NUC_PROBE] Scanning local network for active nodes...\n[RESULT] Found 0 active hosts: []\n", "stderr": null}, "ts": "2026-10-24T16:22:55.517409+00:00"}
+{"cmd_id": 796, "res": {"status": "ERROR", "msg": "No module named 'fcntl'", "stderr": ""}, "ts": "2026-10-24T16:23:24.394656+00:00"}
