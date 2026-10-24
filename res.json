@@ -1,1 +1,1 @@
-{"cmd_id": 774, "res": {"status": "SUCCESS", "output": "Downloading Icarus Verilog portable...\n[\n  [\n    \"download_iverilog\",\n    false,\n    \"HTTP Error 404: Not Found\"\n  ]\n]\n", "stderr": null}, "ts": "2026-10-24T13:34:02.881091+00:00"}
+{"cmd_id": 774, "res": {"status": "SUCCESS", "output": "Downloading Icarus Verilog portable...\n[\n  [\n    \"download_iverilog\",\n    false,\n    \"HTTP Error 404: Not Found\"\n  ]\n]\n", "stderr": null}, "ts": "2026-10-24T13:34:03.931606+00:00"}
