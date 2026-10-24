@@ -1,1 +1,1 @@
-{"cmd_id": 730, "res": {"status": "ERROR", "msg": "[WinError 145] The directory is not empty: 'C:\\\\UMBRA_CORE\\\\Aethar_Ragnarok'", "stderr": ""}, "ts": "2026-10-24T07:27:19.207474+00:00"}
+{"cmd_id": 731, "res": {"status": "SUCCESS", "result": {"status": "COPIED", "robocopy_exit_code": 1, "destination": "C:\\UMBRA_CORE\\Aethar_Ragnarok", "files": 124, "total_size_bytes": 653062}}, "ts": "2026-10-24T07:27:43.062031+00:00"}
