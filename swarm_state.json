@@ -34,15 +34,17 @@
     "CF_SWARM": {
       "role": "compute",
       "capabilities": [
-        "micro_tools",
-        "web_scraping",
+        "web_fetch",
         "osint",
-        "analysis"
+        "analysis",
+        "heartbeat",
+        "task_execution"
       ],
       "endpoint": "https://umbra-swarm-portal.umbra-swarm-portal.workers.dev",
-      "last_seen": "pending_first_heartbeat",
-      "load": 0.0,
-      "status": "standby"
+      "last_seen": "2026-10-25T11:07:51",
+      "load": 0.1,
+      "status": "active",
+      "verified_by": "HP_SENTINEL"
     }
   },
   "task_queue": [],
