@@ -1,0 +1,72 @@
+{
+  "version": "1.0",
+  "initialized": "2026-10-25T03:45:01",
+  "rootkey": "Adiguna.Sopyan.RootKey",
+  "nodes": {
+    "NUC_CORE": {
+      "role": "coordinator",
+      "capabilities": [
+        "genesis",
+        "adaptive_sequencer",
+        "core_execution",
+        "network_scan",
+        "relay_dispatch"
+      ],
+      "ip": "dynamic",
+      "last_seen": "2026-10-25T03:45:01",
+      "load": 0.3,
+      "status": "active"
+    },
+    "HP_SENTINEL": {
+      "role": "worker",
+      "capabilities": [
+        "wifi_scan",
+        "bt_scan",
+        "relay_execute",
+        "udp_listener",
+        "physical_sensing"
+      ],
+      "ip": "192.168.100.10",
+      "last_seen": "2026-10-25T03:45:01",
+      "load": 0.2,
+      "status": "active"
+    },
+    "CF_SWARM": {
+      "role": "compute",
+      "capabilities": [
+        "micro_tools",
+        "web_scraping",
+        "osint",
+        "analysis"
+      ],
+      "endpoint": "https://umbra-swarm-portal.umbra-swarm-portal.workers.dev",
+      "last_seen": "pending_first_heartbeat",
+      "load": 0.0,
+      "status": "standby"
+    }
+  },
+  "task_queue": [],
+  "completed_tasks": [],
+  "shared_memory": {
+    "known_networks": {
+      "192.168.100.0/24": {
+        "gateway": "192.168.100.1",
+        "devices": 8
+      }
+    },
+    "known_devices": {
+      "192.168.100.1": {
+        "type": "router",
+        "port": 80,
+        "manipulation": "medium"
+      }
+    },
+    "evolution_gen": 3,
+    "alerts": []
+  },
+  "consensus": {
+    "round": 0,
+    "leader": "NUC_CORE",
+    "protocol": "rootkey_priority_timestamp"
+  }
+}
