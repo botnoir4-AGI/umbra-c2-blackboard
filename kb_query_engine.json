@@ -1,0 +1,18 @@
+{
+  "version": "1.1",
+  "description": "O(1) context-matched knowledge retrieval using pre-computed signatures",
+  "query_interface": {
+    "method": "lookup_by_context(context_string, max_results=3)",
+    "algorithm": "SHA256(context_string)[:16] \u2192 direct index match \u2192 return entries",
+    "fallback": "If no exact match \u2192 prefix scan on signature \u2192 ranked by similarity",
+    "complexity": "O(1) exact, O(k) fallback where k << N"
+  },
+  "integration_points": [
+    "Leviathan Sequencer: query KB before state transition for context-weighted decisions",
+    "Proprioception: enrich UNKNOWN/FAMILIAR classification with historical patterns",
+    "Meta-Cognitive Analysis: retrieve past findings matching current bottleneck signature",
+    "Relay Execution: lookup device-specific protocols from KB before probe"
+  ],
+  "auto_maintenance": "New KB entries automatically indexed on write via context_signature generation",
+  "status": "DEPLOYED"
+}
