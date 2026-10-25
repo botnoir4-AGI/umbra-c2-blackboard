@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "description": "Point-in-time snapshots for evolution rollback",
+  "snapshots": [
+    {
+      "generation": 1,
+      "timestamp": "2026-10-25T09:52:03",
+      "core_hash": "none",
+      "improvements_count": [
+        {
+          "target": "GUARD_OPEN test suite",
+          "finding": "Input 0x7F correctly returns 1 (6-bit AND masks bit 6)",
+          "action": "Update test expectations in documentation",
+          "type": "KNOWLEDGE_REFINEMENT"
+        },
+        {
+          "target": "IoT scanning strategy",
+          "finding": "Sequential scan times out. Quick 3-port scan completes in <5s.",
+          "action": "Default to quick scan mode. Full scan only on explicit command.",
+          "type": "STRATEGY_OPTIMIZATION"
+        },
+        {
+          "target": "Proprioception-to-Leviathan integration",
+          "finding": "Proprioception runs independently. Leviathan does not adapt sequence based on proprioceptive state.",
+          "action": "Design adaptive sequencing: BLENDED->aggressive, FAMILIAR->cautious, UNKNOWN->passive",
+          "type": "ARCHITECTURE_EVOLUTION"
+        },
+        {
+          "target": "Self-improvement loop itself",
+          "finding": "First generation. No prior data to compare against. Baseline established.",
+          "action": "Record this generation as baseline. Future generations will diff against it.",
+          "type": "META_EVOLUTION"
+        }
+      ],
+      "platform": "win32"
+    },
+    {
+      "generation": 2,
+      "timestamp": "2026-10-25T09:52:57",
+      "core_hash": "unknown",
+      "improvements_count": 4,
+      "platform": "win32"
+    },
+    {
+      "generation": 3,
+      "timestamp": "2026-10-25T09:52:58",
+      "core_hash": "unknown",
+      "improvements_count": 4,
+      "platform": "win32"
+    }
+  ],
+  "rollback_procedure": [
+    "1. Identify target generation to rollback to",
+    "2. Load snapshot from this registry",
+    "3. Restore knowledge_base entries up to that generation",
+    "4. Restore evolution_log current_gen pointer",
+    "5. Verify integrity via core hash comparison",
+    "6. Log rollback event as new generation entry"
+  ]
+}
