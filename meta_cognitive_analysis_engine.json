@@ -1,0 +1,37 @@
+{
+  "version": "1.0",
+  "description": "Autonomous analysis of core component performance and improvement opportunities",
+  "triggers": [
+    "Every evolution generation increment",
+    "On task execution failure rate > 10%",
+    "On RootKey explicit command 'analyze_self'",
+    "On swarm heartbeat cycle % 10 == 0"
+  ],
+  "analysis_dimensions": {
+    "execution_efficiency": "Cycle count per operation, memory access patterns, branch prediction hits",
+    "decision_accuracy": "False positive/negative rates in GUARD_OPEN, APPLICABLE relevance scoring",
+    "adaptation_latency": "Time from proprioceptive state change to Leviathan sequence adjustment",
+    "knowledge_utilization": "% of knowledge_base entries accessed in last N cycles",
+    "resource_overhead": "Swarm coordination cost vs compute delivered"
+  },
+  "output_format": {
+    "component": "string",
+    "dimension": "string",
+    "current_metric": "number",
+    "target_metric": "number",
+    "gap_severity": "LOW|MEDIUM|HIGH|CRITICAL",
+    "candidate_modification": "string (human-readable description)",
+    "estimated_risk": "LOW|MEDIUM|HIGH",
+    "test_coverage_required": [
+      "list of test IDs"
+    ],
+    "auto_implementable": "boolean (True only if risk=LOW and tests exist)"
+  },
+  "auto_implementation_rules": [
+    "ONLY auto-implement if gap_severity >= MEDIUM AND estimated_risk == LOW",
+    "NEVER auto-modify GUARD_OPEN, EXTENDED_GUARD, or GENESIS_STUB",
+    "ALL auto-implementations logged as evolution generation with type=AUTO_META_COGNITIVE",
+    "Rollback snapshot created BEFORE every auto-implementation",
+    "If auto-implementation causes test failure \u2192 immediate rollback + flag for RootKey review"
+  ]
+}
