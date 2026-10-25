@@ -1,0 +1,103 @@
+{
+  "version": "1.0",
+  "name": "UMBRA_META_COGNITIVE_RUNTIME_EXECUTOR",
+  "description": "Autonomous safe-rewrite engine for architectural self-modification",
+  "created": "2026-10-25T12:04:56",
+  "execution_model": {
+    "type": "sandboxed_interpretive_rewrite",
+    "rationale": "Direct binary patching requires OS-level privileges not available in all substrates. Interpretive rewrite operates within existing UMBRA memory space using verified transformation rules.",
+    "memory_layout": {
+      "core_region": "Immutable during rewrite (read-only reference)",
+      "sandbox_region": "Mutable workspace for candidate generation",
+      "verification_region": "Test harness + invariant checker",
+      "swap_buffer": "Atomic commit staging area"
+    }
+  },
+  "eight_step_protocol_implementation": {
+    "step_1_snapshot": {
+      "action": "Serialize target component to evolution_rollback_registry",
+      "format": "JSON with opcodes hex + metadata + timestamp",
+      "atomicity": "Write completes before step 2 begins",
+      "failure_handling": "ABORT entire rewrite if snapshot fails"
+    },
+    "step_2_generate": {
+      "action": "Apply transformation rule from meta_cognitive_initial_analysis to sandbox copy",
+      "constraint": "All identity_invariants MUST be checkable post-generation",
+      "failure_handling": "DISCARD candidate, log reason, ABORT"
+    },
+    "step_3_test": {
+      "action": "Execute full test suite against sandbox candidate",
+      "minimum_tests": 94,
+      "pass_threshold": "100% (zero tolerance for core modification)",
+      "timeout_ms": 5000,
+      "failure_handling": "DISCARD candidate, log failing tests, ABORT"
+    },
+    "step_4_verify_invariants": {
+      "action": "Check all 5 identity_invariants against candidate",
+      "checks": [
+        "Genesis fingerprint derivation matches",
+        "Extended Guard proprioception pre-condition present",
+        "Guard Open validation logic intact",
+        "Total footprint \u2264 1024 bytes",
+        "Formal verification predicates hold"
+      ],
+      "failure_handling": "DISCARD candidate, log violated invariant, ABORT"
+    },
+    "step_5_log": {
+      "action": "Compute SHA-256 of candidate, append to evolution_log as type=META_COGNITIVE_REWRITE",
+      "fields": [
+        "generation",
+        "component_modified",
+        "old_hash",
+        "new_hash",
+        "transformation_description",
+        "test_results_summary"
+      ],
+      "failure_handling": "ABORT (log integrity is non-negotiable)"
+    },
+    "step_6_atomic_swap": {
+      "action": "Copy candidate from sandbox to core region in single memcpy operation",
+      "precondition": "Steps 1-5 ALL passed",
+      "postcondition": "Core region contains new bytes, sandbox cleared",
+      "timing_budget_ms": 10,
+      "failure_handling": "IMMEDIATE rollback via step 8"
+    },
+    "step_7_integrity_check": {
+      "action": "Re-run subset of critical tests (GUARD_OPEN + EXTENDED_GUARD + Genesis fingerprint) against live core",
+      "timing_budget_ms": 100,
+      "failure_handling": "IMMEDIATE rollback via step 8"
+    },
+    "step_8_rollback": {
+      "action": "Restore core region from step 1 snapshot",
+      "trigger": "ANY failure in steps 6-7",
+      "timing_budget_ms": 50,
+      "post_rollback": "Log ROLLBACK EVENT to evolution_log with failure reason",
+      "max_consecutive_rollbacks": 3,
+      "on_max_exceeded": "HALT all meta-cognitive rewrites, alert RootKey via swarm_state.json"
+    }
+  },
+  "auto_implementation_gate": {
+    "conditions_for_auto_execution": [
+      "gap_severity >= MEDIUM",
+      "estimated_risk == LOW",
+      "component NOT in [GUARD_OPEN, EXTENDED_GUARD, GENESIS_STUB]",
+      "test_coverage_required ALL exist and pass on current core",
+      "No active ROLLBACK cooldown (3 consecutive failures)",
+      "RootKey has NOT set meta_cognitive_pause flag in swarm_state.json"
+    ],
+    "manual_approval_required_when": [
+      "estimated_risk >= MEDIUM",
+      "component in protected list but modifiable=True",
+      "First rewrite attempt for a given component",
+      "Bootstrap chicken-egg candidates (self-referential modifications)"
+    ]
+  },
+  "current_status": {
+    "runtime_deployed": true,
+    "auto_impl_candidates_ready": 1,
+    "pending_blindspot_resolution": 2,
+    "bootstrap_candidates": 1,
+    "consecutive_rollbacks": 0,
+    "last_execution": null
+  }
+}
