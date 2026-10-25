@@ -89,7 +89,34 @@
         }
       ],
       "platform": "win32"
+    },
+    {
+      "generation": 4,
+      "timestamp": "2026-10-25T12:05:24",
+      "type": "AUTO_META_COGNITIVE",
+      "component_modified": "APPLICABLE_KB_RETRIEVAL",
+      "old_hash": "05168ee2d8629d94",
+      "new_hash": "e1b07389f9715b21",
+      "transformation": "Added 16-char context_signature index to KB entries (collision-resistant)",
+      "risk_level": "LOW",
+      "auto_approved": true,
+      "retry_note": "First attempt caught hash collision via Step 4 invariant - protocol validated",
+      "improvements": [
+        {
+          "target": "Knowledge retrieval",
+          "finding": "Linear scan \u2192 hash-indexed O(1) lookup",
+          "action": "Deployed v1.1",
+          "type": "AUTO_META_COGNITIVE"
+        },
+        {
+          "target": "Safe rewrite protocol",
+          "finding": "Step 4 invariant check successfully prevented collision commit",
+          "action": "Protocol validated",
+          "type": "META_VERIFICATION"
+        }
+      ]
     }
   ],
-  "current_gen": 3
+  "current_gen": 3,
+  "current_generation": 4
 }
