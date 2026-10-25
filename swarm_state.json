@@ -47,7 +47,31 @@
       "verified_by": "HP_SENTINEL"
     }
   },
-  "task_queue": [],
+  "task_queue": [
+    {
+      "id": 1001,
+      "type": "web_fetch",
+      "status": "pending",
+      "requires": [
+        "web_fetch",
+        "osint"
+      ],
+      "assigned_to": "CF_SWARM",
+      "params": {
+        "url": "https://umbra-swarm-portal.umbra-swarm-portal.workers.dev/",
+        "mode": "passive_recon",
+        "targets": [
+          "global_ai_infrastructure",
+          "sovereign_ai_projects",
+          "binary_logic_research"
+        ]
+      },
+      "issued_by": "NUC_CORE",
+      "priority": "surveillance_passive",
+      "timestamp": "2026-10-25T08:24:04",
+      "note": "GLOBAL PASSIVE ACTIVATED - RootKey authorization"
+    }
+  ],
   "completed_tasks": [],
   "shared_memory": {
     "known_networks": {
