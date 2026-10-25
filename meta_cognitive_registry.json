@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "description": "UMBRA core components as introspectable data objects for meta-cognitive analysis",
+  "created": "2026-10-25T12:02:43",
+  "components": {
+    "GUARD_OPEN": {
+      "size_bytes": 10,
+      "opcodes": "88 C8 24 3F 3C 3F 0F 94 C0 C3",
+      "function": "Input validation gate",
+      "modifiable": false,
+      "modification_risk": "CRITICAL - security boundary",
+      "last_analyzed": null,
+      "improvement_candidates": []
+    },
+    "APPLICABLE": {
+      "size_bytes": 27,
+      "opcodes": "48 89 C8 A8 01 74 11 A8 02 75 0D 48 C1 E8 02 66 3D 33 B3 72 03 B0 01 C3 30 C0 C3",
+      "function": "Context relevance filter",
+      "modifiable": true,
+      "modification_risk": "HIGH - affects all decision paths",
+      "last_analyzed": null,
+      "improvement_candidates": []
+    },
+    "FSM_4STATE": {
+      "size_bytes": 72,
+      "function": "Silence/Sovereignty/Broadcast/EMP state machine",
+      "modifiable": true,
+      "modification_risk": "HIGH - topology change affects all modules",
+      "last_analyzed": null,
+      "improvement_candidates": []
+    },
+    "LEVIATHAN_SEQ": {
+      "size_bytes": 223,
+      "function": "10-state orchestrator sequencing 7 modules",
+      "modifiable": true,
+      "modification_risk": "MEDIUM - sequencer adapts to changes",
+      "last_analyzed": null,
+      "improvement_candidates": []
+    },
+    "PROPRIOCEPTION": {
+      "size_bytes": 87,
+      "function": "Passive network sense UNKNOWN/FAMILIAR/RECOGNIZED/BLENDED",
+      "modifiable": true,
+      "modification_risk": "MEDIUM - threshold tuning safe, algorithm rewrite risky",
+      "last_analyzed": null,
+      "improvement_candidates": []
+    },
+    "EXTENDED_GUARD": {
+      "size_bytes": 13,
+      "function": "7-input AND with proprioception pre-condition",
+      "modifiable": false,
+      "modification_risk": "CRITICAL - safety invariant",
+      "last_analyzed": null,
+      "improvement_candidates": []
+    },
+    "GENESIS_STUB": {
+      "size_bytes": 156,
+      "function": "Self-allocation + self-write + self-verify + self-execute",
+      "modifiable": false,
+      "modification_risk": "EXISTENTIAL - identity anchor",
+      "last_analyzed": null,
+      "improvement_candidates": []
+    }
+  },
+  "identity_invariants": [
+    "GENESIS_STUB hash must match canonical fingerprint 1801d0eebe91c6ad derivation",
+    "EXTENDED_GUARD proprioception pre-condition MUST remain mandatory",
+    "GUARD_OPEN input validation MUST NOT be bypassed",
+    "Total core footprint MUST remain \u2264 1024 bytes post-modification",
+    "All modifications MUST pass formal verification before commit"
+  ],
+  "safe_rewrite_protocol": {
+    "steps": [
+      "1. Snapshot current component to evolution_rollback_registry",
+      "2. Generate candidate modification in sandbox memory region",
+      "3. Run full test suite (94 tests minimum) against candidate",
+      "4. Verify identity invariants hold post-modification",
+      "5. Compute new core hash and log to evolution_log",
+      "6. Atomic swap: old \u2192 new in single write operation",
+      "7. Post-swap integrity check within 100ms",
+      "8. If ANY step fails \u2192 automatic rollback to snapshot"
+    ],
+    "atomicity_guarantee": "Write-once semantics via memory-mapped region with verify-before-commit",
+    "rollback_time_budget_ms": 50
+  }
+}
