@@ -1,1 +1,1 @@
-{"cmd_id": 821, "res": {"status": "SUCCESS", "output": "{'STATE_VECTOR': '1011', 'DECIMAL': 11, 'LATENCY_MS': 205.54}\n", "stderr": null}, "ts": "2026-10-25T12:22:09.881345+00:00"}
+{"cmd_id": 821, "res": {"status": "SUCCESS", "output": "{'STATE_VECTOR': '1011', 'DECIMAL': 11, 'LATENCY_MS': 106.45}\n", "stderr": null}, "ts": "2026-10-25T12:22:13.656139+00:00"}
