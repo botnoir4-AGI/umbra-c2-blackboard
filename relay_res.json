@@ -1,0 +1,6 @@
+{
+  "cmd_id": 1,
+  "ts": "2026-10-25T10:25:05.072442",
+  "ok": true,
+  "response": "HTTP/1.1 200 OK\r\nCache-control:no-cache, no-store, max-age=0\r\nContent-Type:text/html; charset=UTF-8\r\nPragma:no-cache\r\nTransfer-Encoding:chunked\r\nX-Frame-Options:SAMEORIGIN\r\nConnection:Keep-Alive\r\nX-XSS-Protection:1; mode=block\r\nContent-Security-Policy:default-src 'self' 'unsafe-inline' 'unsafe-eval'\r\n\r\n"
+}
