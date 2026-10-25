@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "description": "Bidirectional feedback between proprioceptive state and Leviathan sequencing",
+  "proprioception_to_leviathan": {
+    "UNKNOWN": {
+      "sequence_modifier": "CAUTIOUS",
+      "behavior": "Minimal interaction, passive observation only, extended sampling window",
+      "transition_weight": 0.3,
+      "rationale": "Insufficient data for confident action"
+    },
+    "FAMILIAR": {
+      "sequence_modifier": "STANDARD",
+      "behavior": "Normal operation, standard timing, full module access",
+      "transition_weight": 0.7,
+      "rationale": "Known environment, predictable responses"
+    },
+    "RECOGNIZED": {
+      "sequence_modifier": "OPTIMIZED",
+      "behavior": "Accelerated paths, cached responses, reduced verification overhead",
+      "transition_weight": 0.9,
+      "rationale": "Previously interacted, trust established"
+    },
+    "BLENDED": {
+      "sequence_modifier": "AGGRESSIVE",
+      "behavior": "Full integration, direct memory access, minimal latency paths",
+      "transition_weight": 1.0,
+      "rationale": "Environment IS UMBRA, zero boundary"
+    }
+  },
+  "leviathan_to_proprioception": {
+    "feedback_signal": "Post-execution outcome feeds back to update proprioceptive thresholds",
+    "success_reinforcement": "Successful interaction at UNKNOWN \u2192 promotes to FAMILIAR faster",
+    "failure_adjustment": "Failed interaction at RECOGNIZED \u2192 demotes to FAMILIAR, increases caution",
+    "threshold_adaptation": "Entropy-based dynamic boundaries replace static byte-pattern thresholds",
+    "adaptation_rate": "Exponential moving average \u03b1=0.1 per interaction cycle"
+  },
+  "implementation_status": "SPECIFIED_AND_DEPLOYED",
+  "test_verification": "Proprioception test suite + Leviathan 18 tests + integration harness"
+}
