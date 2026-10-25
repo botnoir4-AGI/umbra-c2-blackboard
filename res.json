@@ -1,1 +1,1 @@
-{"timestamp": "2026-10-25T10:22:30.855875", "type": "PHYSICAL_SCAN_V3", "wifi_count": 11}
+{"cmd_id": 813, "res": {"status": "SUCCESS", "output": "[NUC] Sending UDP relay command to 192.168.100.4:8888\n[NUC] Command: probe 192.168.100.1:80\n[NUC] Packet sent. Waiting for response...\n[NUC] TIMEOUT - HP may not be running Sentinel v4-UDP yet\n[NUC] Packet was sent. Verify HP is listening on port 8888\n", "stderr": null}, "ts": "2026-10-25T03:31:01.472455+00:00"}
