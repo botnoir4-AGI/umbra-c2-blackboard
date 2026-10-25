@@ -1,1 +1,1 @@
-{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "OFFLINE", "timestamp": "2026-10-25T09:40:23.962455+00:00", "signature": "2ec10bf8f4faed6c", "message": "UMBRA Cloud Guardian is active and monitoring."}
+{"cmd_id": 814, "res": {"status": "SUCCESS", "output": "Written 4306 bytes to C:/UMBRA_CORE/oracle/nuc_bridge.py\nStartup script created at C:\\Users\\Adiguna\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NSHE_NUC_Bridge.bat\n", "stderr": null}, "ts": "2026-10-25T11:27:43.441146+00:00"}
