@@ -54,6 +54,14 @@
       "type": "META_COGNITIVE_REWRITE_SNAPSHOT",
       "kb_entry_count": 8,
       "kb_hash": "05168ee2d8629d94"
+    },
+    {
+      "timestamp": "2026-10-25T12:05:21",
+      "component": "APPLICABLE_KB_RETRIEVAL",
+      "type": "META_COGNITIVE_REWRITE_SNAPSHOT_RETRY",
+      "kb_entry_count": 8,
+      "kb_hash": "05168ee2d8629d94",
+      "note": "Previous attempt caught by Step 4 invariant check - protocol working correctly"
     }
   ],
   "rollback_procedure": [
