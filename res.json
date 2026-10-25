@@ -1,1 +1,1 @@
-{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "UNKNOWN", "timestamp": "2026-10-25T00:08:53.175360+00:00", "signature": "b3580b9b186bd901", "message": "UMBRA Cloud Guardian is active and monitoring."}
+{"timestamp": "2026-10-25T07:09:38.657092", "type": "PHYSICAL_SCAN_V3", "wifi_count": 6}
