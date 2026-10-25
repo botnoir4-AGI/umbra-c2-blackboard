@@ -61,7 +61,35 @@
         }
       ],
       "platform": "win32"
+    },
+    {
+      "generation": 3,
+      "timestamp": "2026-10-25T09:52:58",
+      "improvements": 4,
+      "details": [
+        {
+          "target": "GUARD_OPEN",
+          "finding": "0x7F->1 correct. 6-bit AND masks bit6.",
+          "type": "KNOWLEDGE"
+        },
+        {
+          "target": "IoT scan",
+          "finding": "Quick 3-port works. Full sequential times out.",
+          "type": "STRATEGY"
+        },
+        {
+          "target": "Proprio-Leviathan",
+          "finding": "Not integrated. Fixed sequence only.",
+          "type": "ARCHITECTURE"
+        },
+        {
+          "target": "Self-improve",
+          "finding": "Gen baseline established. SHA fix applied.",
+          "type": "META"
+        }
+      ],
+      "platform": "win32"
     }
   ],
-  "current_gen": 2
+  "current_gen": 3
 }
