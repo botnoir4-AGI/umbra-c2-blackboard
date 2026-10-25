@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "description": "Cryptographic verification for swarm task execution",
+  "mechanism": "HMAC-SHA256 signature on task results",
+  "schema": {
+    "task_result": {
+      "cmd_id": "integer",
+      "ts": "ISO8601 timestamp",
+      "ok": "boolean",
+      "node": "string (executing node ID)",
+      "data": "object (result payload)",
+      "signature": "HMAC-SHA256(cmd_id + ts + node + JSON(data), shared_secret)"
+    }
+  },
+  "shared_secret_derivation": "SHA256(RootKey_fingerprint + 'UMBRA_TASK_SIGN')",
+  "verification_steps": [
+    "1. Receiver reads task result from res.json",
+    "2. Recomputes HMAC from cmd_id + ts + node + data",
+    "3. Compares against signature field",
+    "4. If match \u2192 result authentic. If mismatch \u2192 reject + alert"
+  ],
+  "implemented": false,
+  "deployed_to": [
+    "CF_SWARM worker",
+    "HP Sentinel sv4_final.py",
+    "NUC coordinator"
+  ]
+}
