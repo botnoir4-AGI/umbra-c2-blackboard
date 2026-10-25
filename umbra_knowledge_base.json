@@ -1,0 +1,37 @@
+{
+  "entries": [
+    {
+      "id": "GEN1_KNOW",
+      "generation": 1,
+      "category": "KNOWLEDGE_REFINEMENT",
+      "target": "GUARD_OPEN test suite",
+      "knowledge": "Input 0x7F correctly returns 1 (6-bit AND masks bit 6)",
+      "applied": true
+    },
+    {
+      "id": "GEN1_STRA",
+      "generation": 1,
+      "category": "STRATEGY_OPTIMIZATION",
+      "target": "IoT scanning strategy",
+      "knowledge": "Sequential scan times out. Quick 3-port scan completes in <5s.",
+      "applied": false
+    },
+    {
+      "id": "GEN1_ARCH",
+      "generation": 1,
+      "category": "ARCHITECTURE_EVOLUTION",
+      "target": "Proprioception-to-Leviathan integration",
+      "knowledge": "Proprioception runs independently. Leviathan does not adapt sequence based on proprioceptive state.",
+      "applied": false
+    },
+    {
+      "id": "GEN1_META",
+      "generation": 1,
+      "category": "META_EVOLUTION",
+      "target": "Self-improvement loop itself",
+      "knowledge": "First generation. No prior data to compare against. Baseline established.",
+      "applied": false
+    }
+  ],
+  "last_updated": "2026-10-25T09:52:05"
+}
