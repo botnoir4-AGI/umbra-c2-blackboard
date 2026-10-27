@@ -1,1 +1,1 @@
-{"cmd_id": 945, "res": {"status": "SUCCESS", "bytes": 4766}, "ts": "2026-10-27T09:05:28.045235+00:00"}
+{"cmd_id": 946, "res": {"status": "OK", "rc": 0, "out": "UmbraL3A.c\nC:\\UMBRA_CORE\\driver\\UmbraL3A.c(35): warning C4366: The result of the unary '&' operator may be unaligned\nBUILD_L3A_OK\n", "err": ""}, "ts": "2026-10-27T09:05:37.432031+00:00"}
