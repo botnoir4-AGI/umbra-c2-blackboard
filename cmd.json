@@ -1,1 +1,1 @@
-{"cmd_id": 870, "cmd": "cmd", "params": {"command": "\"C:\\Users\\Adiguna\\AppData\\Local\\Programs\\Python\\Python313\\python.exe\" C:\\UMBRA_CORE\\pwb4_safe.py"}, "status": "pending"}
+{"cmd_id": 871, "cmd": "cmd", "params": {"command": "\"C:\\Users\\Adiguna\\AppData\\Local\\Programs\\Python\\Python313\\python.exe\" -c \"import urllib.request,json;r=urllib.request.urlopen(urllib.request.Request('http://192.168.100.10:8080/umbra_sensors.json',headers={'User-Agent':'UMBRA-PWB4/1.0'}),timeout=5);d=json.loads(r.read());print(json.dumps(d))\""}, "status": "pending"}
