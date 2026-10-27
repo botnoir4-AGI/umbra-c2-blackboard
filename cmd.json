@@ -1,1 +1,1 @@
-{"cmd_id": 898, "cmd": "cmd", "params": {"command": "dir /s /b \"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\*cl.exe\" 2>nul & dir /s /b \"C:\\Program Files\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\*cl.exe\" 2>nul & dir /s /b \"C:\\Program Files (x86)\\Windows Kits\\10\\bin\\*signtool.exe\" 2>nul"}, "status": "pending"}
+{"cmd_id": 910, "cmd": "cmd", "params": {"command": "echo RESET_OK"}, "status": "pending"}
