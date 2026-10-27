@@ -1,1 +1,1 @@
-{"cmd_id": 961, "res": {"status": "SUCCESS", "bytes": 5028}, "ts": "2026-10-27T09:35:45.643364+00:00"}
+{"cmd_id": 962, "res": {"status": "OK", "rc": 0, "out": "{\"error\": \"StartTrace failed: 161\", \"log_size_after_15s\": 81, \"daemon_executed\": true}\n", "err": ""}, "ts": "2026-10-27T09:36:08.198764+00:00"}
