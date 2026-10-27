@@ -1,1 +1,1 @@
-{"cmd_id": 910, "res": {"status": "OK", "rc": 0, "out": "RESET_OK\n", "err": ""}, "ts": "2026-10-27T08:22:30.760407+00:00"}
+{"cmd_id": 911, "res": {"status": "OK", "rc": 0, "out": "cl : Command line error D8021 : invalid numeric argument '/Wx'\nCOMPILE_FAILED\n", "err": ""}, "ts": "2026-10-27T08:22:45.558222+00:00"}
