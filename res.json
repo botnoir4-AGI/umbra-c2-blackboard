@@ -1,1 +1,1 @@
-{"cmd_id": 953, "res": {"status": "SUCCESS", "bytes": 4447}, "ts": "2026-10-27T09:09:10.586145+00:00"}
+{"cmd_id": 954, "res": {"status": "OK", "rc": 0, "out": "UmbraObserver.c\nBUILD_OK\n", "err": ""}, "ts": "2026-10-27T09:09:28.401400+00:00"}
