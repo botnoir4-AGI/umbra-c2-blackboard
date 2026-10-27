@@ -1,1 +1,1 @@
-{"cmd_id": 958, "cmd": "cmd", "params": {"command": "sc stop UmbraObserver >nul 2>&1 & sc delete UmbraObserver >nul 2>&1 & del /f /q C:\\UMBRA_CORE\\kernel_log.bin >nul 2>&1 & echo CLEANUP_DONE"}, "status": "pending"}
+{"cmd_id": 959, "cmd": "cmd", "params": {"command": "sc create UmbraObserver type= kernel start= demand binpath= \"C:\\UMBRA_CORE\\driver\\UmbraObserver.sys\""}, "status": "pending"}
