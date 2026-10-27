@@ -1,1 +1,1 @@
-{"cmd_id": 918, "res": {"status": "OK", "rc": 0, "out": "INFO: No tasks are running which match the specified criteria.\nINFO: No tasks are running which match the specified criteria.\nINFO: No tasks are running which match the specified criteria.\n=== SEARCH_NTDDK === \nC:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.22621.0\\km\\ntddk.h\n=== DONE ===\n", "err": ""}, "ts": "2026-10-27T08:45:34.622094+00:00"}
+{"cmd_id": 919, "res": {"status": "SUCCESS", "bytes": 5588}, "ts": "2026-10-27T08:47:23.892825+00:00"}
