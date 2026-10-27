@@ -1,1 +1,1 @@
-{"cmd_id": 959, "cmd": "cmd", "params": {"command": "sc create UmbraObserver type= kernel start= demand binpath= \"C:\\UMBRA_CORE\\driver\\UmbraObserver.sys\""}, "status": "pending"}
+{"cmd_id": 960, "cmd": "cmd", "params": {"command": "sc start UmbraObserver 2>&1 && echo START_OK || echo START_FAILED"}, "status": "pending"}
