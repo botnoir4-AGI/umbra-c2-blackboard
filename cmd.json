@@ -1,1 +1,1 @@
-{"cmd_id": 913, "cmd": "cmd", "params": {"command": "dir /s /b \"C:\\Program Files (x86)\\Windows Kits\\10\\Include\\*ntddk.h\" 2>nul & dir /s /b \"C:\\Program Files\\Windows Kits\\10\\Include\\*ntddk.h\" 2>nul"}, "status": "pending"}
+{"cmd_id": 914, "cmd": "cmd", "params": {"command": "winget install Microsoft.WindowsDriverKit --accept-source-agreements --accept-package-agreements --silent 2>&1 && echo WDK_INSTALL_DONE || echo WDK_INSTALL_FAILED"}, "status": "pending"}
