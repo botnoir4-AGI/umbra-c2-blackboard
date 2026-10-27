@@ -1,1 +1,1 @@
-{"cmd_id": 954, "res": {"status": "OK", "rc": 0, "out": "UmbraObserver.c\nBUILD_OK\n", "err": ""}, "ts": "2026-10-27T09:09:28.401400+00:00"}
+{"cmd_id": 955, "res": {"status": "SUCCESS", "result": {"sys_size": 7168, "sign": "OK", "create": "OK", "start": "", "driver_status": "NOT_STARTED"}}, "ts": "2026-10-27T09:10:10.667368+00:00"}
