@@ -1,1 +1,1 @@
-{"cmd_id": 973, "res": {"status": "OK", "rc": 0, "out": " Volume in drive C is Windows\n Volume Serial Number is 6AF6-4309\n\n Directory of C:\\UMBRA_CORE\\driver\n\n27/10/2026  17.05             5.181 MchbarDump.c\n               1 File(s)          5.181 bytes\n               0 Dir(s)  23.369.658.368 bytes free\n", "err": ""}, "ts": "2026-10-27T10:06:34.131343+00:00"}
+{"cmd_id": 974, "res": {"status": "OK", "rc": 0, "out": "MchbarDump.c\nBUILD_OK\n", "err": ""}, "ts": "2026-10-27T10:06:47.596678+00:00"}
