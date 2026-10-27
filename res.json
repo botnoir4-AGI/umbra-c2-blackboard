@@ -1,1 +1,1 @@
-{"cmd_id": 977, "res": {"status": "OK", "rc": 0, "out": "{\"phase\": \"3C_MCHBAR_SIGN_LOAD_PARSE\", \"ts\": 1793095666, \"steps\": [{\"step\": \"sign\", \"ok\": true, \"detail\": \"Done Adding Additional Store\\nSuccessfully signed: C:\\\\UMBRA_CORE\\\\driver\\\\MchbarDump.sys\\n\\n\"}, {\"step\": \"create\", \"ok\": false, \"detail\": \"\"}, {\"step\": \"start\", \"ok\": false, \"detail\": \"\"}]}\n", "err": ""}, "ts": "2026-10-27T10:07:48.693174+00:00"}
+{"cmd_id": 978, "res": {"status": "SUCCESS", "bytes": 5762}, "ts": "2026-10-27T10:09:54.512163+00:00"}
