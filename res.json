@@ -1,1 +1,1 @@
-{"cmd_id": 913, "res": {"status": "FAIL", "rc": 1, "out": "", "err": ""}, "ts": "2026-10-27T08:23:48.336857+00:00"}
+{"cmd_id": 914, "res": {"status": "OK", "rc": 0, "out": "'winget' is not recognized as an internal or external command,\noperable program or batch file.\nWDK_INSTALL_FAILED\n", "err": ""}, "ts": "2026-10-27T08:24:49.316910+00:00"}
