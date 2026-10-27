@@ -1,1 +1,1 @@
-{"cmd_id": 960, "res": {"status": "OK", "rc": 0, "out": "[SC] StartService FAILED 5:\n\nAccess is denied.\n\nSTART_FAILED\n", "err": ""}, "ts": "2026-10-27T09:18:02.816661+00:00"}
+{"cmd_id": 960, "res": {"status": "OK", "rc": 0, "out": "[SC] OpenSCManager FAILED 1115:\n\nA system shutdown is in progress.\n\nSTART_FAILED\n", "err": ""}, "ts": "2026-10-27T09:20:31.630659+00:00"}
