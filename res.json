@@ -1,1 +1,1 @@
-{"cmd_id": 869, "res": {"status": "OK", "rc": 0, "out": "{\"phase\": \"PWB-4_FILE_BASED\", \"ts\": 1793074756, \"sensors\": [{\"type\": \"DISCOVERY\", \"ok\": false, \"note\": \"Termux not reachable\"}], \"termux_host\": null}\n", "err": ""}, "ts": "2026-10-27T04:19:26.419272+00:00"}
+{"cmd_id": 870, "res": {"status": "OK", "rc": 0, "out": "{\"phase\": \"PWB-4_FILE_BASED\", \"ts\": 1793074779, \"sensors\": [{\"type\": \"DISCOVERY\", \"ok\": false, \"note\": \"Termux not reachable\"}], \"termux_host\": null}\n", "err": ""}, "ts": "2026-10-27T04:19:49.074884+00:00"}
