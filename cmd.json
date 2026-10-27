@@ -1,1 +1,1 @@
-{"cmd_id": 916, "cmd": "cmd", "params": {"command": "\"C:\\Users\\Adiguna\\AppData\\Local\\Programs\\Python\\Python313\\python.exe\" C:\\UMBRA_CORE\\wdk_install_direct.py"}, "status": "pending"}
+{"cmd_id": 917, "cmd": "cmd", "params": {"command": "dir /s /b \"C:\\*ntddk.h\" 2>nul"}, "status": "pending"}
