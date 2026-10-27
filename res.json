@@ -1,1 +1,1 @@
-{"cmd_id": 929, "res": {"status": "FAIL", "rc": 1120, "out": "LINK : error LNK2001: unresolved external symbol NtProcessStartup\nC:\\UMBRA_CORE\\driver\\UmbraBridge.sys : fatal error LNK1120: 1 unresolved externals\n", "err": ""}, "ts": "2026-10-27T08:51:29.292152+00:00"}
+{"cmd_id": 930, "res": {"status": "OK", "rc": 0, "out": "LINK_OK\n", "err": ""}, "ts": "2026-10-27T08:52:03.687979+00:00"}
