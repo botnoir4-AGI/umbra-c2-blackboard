@@ -1,1 +1,1 @@
-{"cmd_id": 868, "res": {"status": "SUCCESS", "bytes": 2140}, "ts": "2026-10-27T04:19:09.048619+00:00"}
+{"cmd_id": 869, "res": {"status": "FAIL", "rc": 1, "out": "", "err": "'python' is not recognized as an internal or external command,\noperable program or batch file.\n"}, "ts": "2026-10-27T04:19:20.616759+00:00"}
