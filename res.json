@@ -1,1 +1,1 @@
-{"cmd_id": 960, "res": {"status": "OK", "rc": 0, "out": "[SC] StartService: OpenService FAILED 5:\n\nAccess is denied.\n\nSTART_FAILED\n", "err": ""}, "ts": "2026-10-27T09:33:46.681497+00:00"}
+{"cmd_id": 961, "res": {"status": "SUCCESS", "bytes": 5028}, "ts": "2026-10-27T09:35:45.643364+00:00"}
