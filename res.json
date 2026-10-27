@@ -1,1 +1,1 @@
-{"cmd_id": 985, "res": {"status": "OK", "rc": 0, "out": "{\"phase\": \"LAYER4_EWS_DIAGNOSTIC\", \"timestamp\": \"2026-10-27T17:18:30.434624\", \"alerts_generated\": 0, \"alert_breakdown\": {}, \"streams\": {\"etw_processes_captured\": 5569, \"etw_modules_captured\": 0, \"lan_devices_current\": 9, \"lan_baseline_known\": 0, \"lan_unknown\": 0, \"hp_sensor_available\": false}, \"system_modified\": false}\n", "err": ""}, "ts": "2026-10-27T10:18:30.558806+00:00"}
+{"cmd_id": 986, "res": {"status": "SUCCESS", "bytes": 4593}, "ts": "2026-10-27T10:20:46.832466+00:00"}
