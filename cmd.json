@@ -1,1 +1,1 @@
-{"cmd_id": 917, "cmd": "cmd", "params": {"command": "dir /s /b \"C:\\*ntddk.h\" 2>nul"}, "status": "pending"}
+{"cmd_id": 918, "cmd": "cmd", "params": {"command": "tasklist /FI \"IMAGENAME eq setup.exe\" 2>nul & tasklist /FI \"IMAGENAME eq wdksetup.exe\" 2>nul & tasklist /FI \"IMAGENAME eq msiexec.exe\" 2>nul & echo === SEARCH_NTDDK === & dir /s /b \"C:\\Program Files (x86)\\Windows Kits\\10\\Include\\*ntddk.h\" 2>nul & dir /s /b \"C:\\Program Files\\Windows Kits\\10\\Include\\*ntddk.h\" 2>nul & echo === DONE ==="}, "status": "pending"}
