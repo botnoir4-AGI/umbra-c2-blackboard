@@ -1,1 +1,1 @@
-{"cmd_id": 919, "res": {"status": "SUCCESS", "bytes": 5588}, "ts": "2026-10-27T08:47:24.928908+00:00"}
+{"cmd_id": 920, "res": {"status": "OK", "rc": 0, "out": "{\"phase\": \"2B_FULL_PIPELINE\", \"ts\": 1793090851, \"steps\": [{\"action\": \"compile\", \"rc\": 1, \"ok\": false, \"obj_created\": false}, {\"action\": \"unload_cleanup\", \"ok\": true}], \"summary\": {\"compiled\": false, \"linked\": false, \"signed\": false, \"loaded\": false, \"ioctl_handshake\": false, \"status\": \"COMPILE_FAILED\"}}\n", "err": ""}, "ts": "2026-10-27T08:47:31.393093+00:00"}
