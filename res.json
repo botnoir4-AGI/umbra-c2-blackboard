@@ -1,1 +1,1 @@
-{"cmd_id": 949, "res": {"status": "SUCCESS", "bytes": 3881}, "ts": "2026-10-27T09:07:14.554366+00:00"}
+{"cmd_id": 950, "res": {"status": "FAIL", "rc": 1120, "out": "L3A.c\nC:\\UMBRA_CORE\\driver\\L3A.c(37): warning C4366: The result of the unary '&' operator may be unaligned\nL3A.obj : error LNK2019: unresolved external symbol __imp_KeQuerySystemTime referenced in function WriteLog\nC:\\UMBRA_CORE\\driver\\L3A.sys : fatal error LNK1120: 1 unresolved externals\n", "err": ""}, "ts": "2026-10-27T09:07:23.651339+00:00"}
