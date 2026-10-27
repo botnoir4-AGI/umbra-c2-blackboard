@@ -1,1 +1,1 @@
-{"cmd_id": 939, "res": {"status": "OK", "rc": 0, "out": "UmbraBridge.c\nBUILD_OK\n", "err": ""}, "ts": "2026-10-27T08:58:20.441675+00:00"}
+{"cmd_id": 940, "res": {"status": "SUCCESS", "result": {"sys_size": 3584, "sign": "OK", "create": "OK", "start": "OK", "ioctl": {"ok": false, "win32_error": 1}, "FULL_SUCCESS": false}}, "ts": "2026-10-27T08:59:08.119037+00:00"}
