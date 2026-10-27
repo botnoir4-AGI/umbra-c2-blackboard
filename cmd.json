@@ -1,1 +1,1 @@
-{"cmd_id": 989, "cmd": "ping", "params": {"timestamp": 1793107629.589823, "fingerprint": "1801d0eebe91c6ad"}, "status": "pending"}
+{"cmd_id": 990, "cmd": "system_info", "params": {"source": "autonomous_capability_proof", "fingerprint": "1801d0eebe91c6ad"}, "status": "pending"}
