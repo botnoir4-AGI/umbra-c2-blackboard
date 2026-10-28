@@ -1,0 +1,14 @@
+{
+  "node_id": "79d174b5d37a4c20",
+  "boot_time": 1793186604,
+  "self_check": {
+    "node_id": "79d174b5d37a4c20",
+    "boot_time": 1793186604,
+    "egress_ip": "106.15.95.62",
+    "geo": "Shanghai/CN"
+  },
+  "architecture": "VIRTUAL_COMPUTING_NODE",
+  "auth": "NONE",
+  "channels_active": 6,
+  "status": "ACTIVE"
+}
