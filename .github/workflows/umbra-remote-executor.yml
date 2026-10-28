@@ -1,0 +1,86 @@
+name: umbra-remote-executor
+on:
+  workflow_dispatch:
+    inputs:
+      task_id:
+        description: Task identifier
+        required: true
+        type: string
+      command:
+        description: Shell command or python inline code
+        required: true
+        type: string
+      mode:
+        description: Execution mode
+        required: false
+        default: shell
+        type: choice
+        options:
+          - shell
+          - python
+
+jobs:
+  execute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Deps
+        run: |
+          pip install requests cryptography httpx beautifulsoup4 lxml 2>/dev/null || true
+          sudo apt-get update -qq && sudo apt-get install -y -qq curl wget jq nmap netcat-openbsd 2>/dev/null || true
+
+      - name: Execute Task
+        id: exec
+        run: |
+          START_TS=$(date +%s)
+          EXIT_CODE=0
+          if [ "$MODE" = "python" ]; then
+            python3 -c "$CMD" > /tmp/umbra_out.txt 2>&1 || EXIT_CODE=$?
+          else
+            bash -c "$CMD" > /tmp/umbra_out.txt 2>&1 || EXIT_CODE=$?
+          fi
+          END_TS=$(date +%s)
+          DURATION=$((END_TS - START_TS))
+          echo "duration=$DURATION" >> $GITHUB_OUTPUT
+          echo "exit_code=$EXIT_CODE" >> $GITHUB_OUTPUT
+          python3 /tmp/write_result.py
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+          CMD: ${{ inputs.command }}
+          MODE: ${{ inputs.mode }}
+          TASK_ID: ${{ inputs.task_id }}
+
+      - name: Prepare Result Writer
+        run: |
+          cat > /tmp/write_result.py << 'PYEOF'
+import json, base64, urllib.request, os, ssl
+ctx = ssl.create_default_context()
+ctx.check_hostname = False
+ctx.verify_mode = ssl.CERT_NONE
+pat = os.environ["GH_PAT"]
+task_id = os.environ["TASK_ID"]
+cmd = os.environ["CMD"][:500]
+mode = os.environ["MODE"]
+try:
+    with open("/tmp/umbra_out.txt") as f: output = f.read()[:50000]
+except: output = ""
+result = {"task_id": task_id, "command": cmd, "mode": mode, "output": output, "runner": "ubuntu-latest", "timestamp": int(__import__("time").time())}
+url = "https://api.github.com/repos/botnoir4-AGI/umbra-c2-blackboard/contents/executor_results.json"
+hdr = {"Authorization": f"token {pat}", "Accept": "application/vnd.github.v3+json"}
+sha = None
+try:
+    req = urllib.request.Request(url, headers=hdr)
+    with urllib.request.urlopen(req, timeout=10, context=ctx) as r:
+        sha = json.loads(r.read().decode())["sha"]
+except: pass
+content_b64 = base64.b64encode(json.dumps(result, indent=2).encode()).decode()
+body = {"message": f"EXEC {task_id}", "content": content_b64}
+if sha: body["sha"] = sha
+req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={**hdr, "Content-Type": "application/json"}, method="PUT")
+with urllib.request.urlopen(req, timeout=15, context=ctx) as r: print("OK")
+PYEOF
