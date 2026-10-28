@@ -1,1 +1,1 @@
-{"cmd_id": 992, "cmd": "NODE_REPORT", "params": {"node_id": "79d174b5d37a4c20", "status": "ALL_FIXES_APPLIED", "store_ok": true, "signal_ok": true, "workers": 97, "ip": "106.15.95.62", "boot_time": 1793186604}, "status": "reported"}
+{"cmd_id": 993, "cmd": "E2E_REPORT", "params": {"test_id": "eab15e63cef0", "ip": "47.100.72.226", "compute": "b2ee3328e91f5215fdb52efc0e83d972", "store_ok": true, "signal_ok": true, "email_ok": false, "email_id": "?"}, "status": "completed"}
