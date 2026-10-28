@@ -1,1 +1,1 @@
-{"cmd_id": 990, "cmd": "system_info", "params": {"source": "autonomous_capability_proof", "fingerprint": "1801d0eebe91c6ad"}, "status": "pending"}
+{"cmd_id": 991, "cmd": "NODE_REPORT", "params": {"node_id": "dc0fca29cfb51b9a", "status": "VIRTUAL_NODE_ACTIVE", "boot_time": 1793186473, "ip": "139.196.76.251", "channels": 6}, "status": "reported"}
