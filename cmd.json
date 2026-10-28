@@ -1,1 +1,1 @@
-{"cmd_id": 993, "cmd": "E2E_REPORT", "params": {"test_id": "eab15e63cef0", "ip": "47.100.72.226", "compute": "b2ee3328e91f5215fdb52efc0e83d972", "store_ok": true, "signal_ok": true, "email_ok": false, "email_id": "?"}, "status": "completed"}
+{"cmd_id": 994, "cmd": "ping", "params": {}, "status": "pending", "timestamp": 1793222349.617467}
