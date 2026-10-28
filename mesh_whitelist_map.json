@@ -1,0 +1,21 @@
+{
+  "scan_id": "MESH-1793194078",
+  "timestamp": 1793194098,
+  "probes": {
+    "GIST_WRITE": false,
+    "ACTIONS_DISPATCH": true,
+    "CF_KV": true,
+    "CF_R2": false,
+    "DOH_COVERT": false
+  },
+  "open_channels": [
+    "ACTIONS_DISPATCH",
+    "CF_KV"
+  ],
+  "closed_channels": [
+    "GIST_WRITE",
+    "CF_R2",
+    "DOH_COVERT"
+  ],
+  "partial_channels": []
+}
