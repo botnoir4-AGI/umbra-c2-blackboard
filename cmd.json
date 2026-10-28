@@ -1,1 +1,1 @@
-{"cmd_id": 991, "cmd": "NODE_REPORT", "params": {"node_id": "dc0fca29cfb51b9a", "status": "VIRTUAL_NODE_ACTIVE", "boot_time": 1793186473, "ip": "139.196.76.251", "channels": 6}, "status": "reported"}
+{"cmd_id": 992, "cmd": "NODE_REPORT", "params": {"node_id": "79d174b5d37a4c20", "status": "ALL_FIXES_APPLIED", "store_ok": true, "signal_ok": true, "workers": 97, "ip": "106.15.95.62", "boot_time": 1793186604}, "status": "reported"}
