@@ -1,1 +1,1 @@
-{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "UNKNOWN", "timestamp": "2026-10-29T06:18:17.972761+00:00", "signature": "b092652735828418", "message": "UMBRA Cloud Guardian is active and monitoring."}
+{"cmd_id": 995, "res": {"status": "SUCCESS", "info": {"host": "DESKTOP-LPJV09S", "os": "Windows 11", "arch": "AMD64", "py": "3.13.6", "cpus": 8, "node": "3.0-advanced", "has_identity": true}}, "ts": "2026-10-29T07:24:12.256200+00:00"}
