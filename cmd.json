@@ -1,1 +1,1 @@
-{"cmd_id": 995, "cmd": "system_info", "params": {}, "status": "pending", "timestamp": 1793222352.2591598}
+{"cmd_id": 996, "cmd": "cmd", "params": {"command": "taskkill /F /IM chrome.exe"}, "status": "pending"}
