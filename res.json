@@ -1,1 +1,1 @@
-{"cmd_id": 999, "res": {"status": "SUCCESS", "result": {"GH": 200, "CF": 200, "NTFY": "FAIL", "RESEND": 401}}, "ts": "2026-10-30T10:13:10.314701+00:00"}
+{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "UNKNOWN", "timestamp": "2026-10-30T16:36:52.559510+00:00", "signature": "7c4f80a96ce91e74", "message": "UMBRA Cloud Guardian is active and monitoring."}
