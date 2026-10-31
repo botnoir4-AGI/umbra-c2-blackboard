@@ -1,1 +1,1 @@
-{"cmd_id": 1064, "res": {"status": "SUCCESS", "output": "ASM_OK obj=38771B\n", "stderr": null}, "ts": "2026-10-31T20:56:07.037359+00:00"}
+{"cmd_id": 1065, "res": {"status": "ERROR", "msg": "[WinError 32] The process cannot access the file because it is being used by another process", "stderr": ""}, "ts": "2026-10-31T21:04:34.543451+00:00"}
