@@ -1,1 +1,1 @@
-{"cmd_id": 1021, "res": {"status": "SUCCESS", "output": "DEPLOY_OK size=17551 null=False v3=True b64morph=True\n", "stderr": null}, "ts": "2026-10-31T14:30:01.589629+00:00"}
+{"cmd_id": 1022, "res": {"status": "SUCCESS", "output": "DEPLOY_OK size=18668 null=False v4=True multi=True ntfy=True cfkv=True\n", "stderr": null}, "ts": "2026-10-31T14:33:50.035211+00:00"}
