@@ -1,1 +1,1 @@
-{"cmd_id": 1005, "cmd": "file_write", "params": {"path": "C:\\UMBRA_CORE\\ANAKARA\\memory.lmdb", "content": ""}, "status": "pending"}
+{"cmd_id": 1006, "cmd": "file_write", "params": {"path": "C:\\UMBRA_CORE\\ANAKARA\\patterns.db", "content": ""}, "status": "pending"}
