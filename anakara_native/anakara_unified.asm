@@ -5,6 +5,11 @@
 bits 64
 default rel
 
+extern GetStdHandle
+extern WriteConsoleA
+extern RegisterServiceCtrlHandlerW
+extern SetServiceStatus
+
 HEARTBEAT_MS    equ 30000
 POLL_MS         equ 5000
 MORPH_SZ        equ 262144
