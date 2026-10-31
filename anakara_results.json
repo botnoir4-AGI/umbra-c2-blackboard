@@ -1,1 +1,1 @@
-{"task_id": 12, "cmd": "MORPH_LOAD", "status": "error", "timestamp": "2026-10-31T21:28:21.750342", "pattern_id": 1, "error": "source code string cannot contain null bytes"}
+{"task_id": 13, "cmd": "MORPH_EXEC", "status": "success", "timestamp": "2026-10-31T21:28:23.042311", "mode": "inline", "output": "Inline exec OK, PID=2236"}
