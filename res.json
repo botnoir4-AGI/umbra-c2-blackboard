@@ -1,1 +1,1 @@
-{"cmd_id": 1052, "res": {"status": "SUCCESS", "output": "EXISTS size=1650688\n", "stderr": null}, "ts": "2026-10-31T20:28:29.193198+00:00"}
+{"cmd_id": 1053, "res": {"status": "SUCCESS", "output": "Downloading GoLink (~300KB)...\nDownloaded: 50017 bytes\nExtracting...\nFAIL: Bad CRC-32 for file 'GoLink.exe'\n", "stderr": null}, "ts": "2026-10-31T20:29:59.501823+00:00"}
