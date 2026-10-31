@@ -1,1 +1,1 @@
-{"cmd_id": 1048, "res": {"status": "SUCCESS", "output": "Downloading NASM (~1.2MB)...\nDownloaded: 513543 bytes\nExtracting...\nNASM_EXE=C:\\UMBRA_CORE\\TOOLS\\nasm\\nasm.exe\nNASM_EXE=C:\\UMBRA_CORE\\TOOLS\\nasm\\nasm.exe\nDONE\n", "stderr": null}, "ts": "2026-10-31T20:28:00.501687+00:00"}
+{"cmd_id": 1049, "res": {"status": "SUCCESS", "output": "VERSION=NASM version 2.16.03 compiled on Apr 17 2024\n", "stderr": null}, "ts": "2026-10-31T20:28:02.701319+00:00"}
