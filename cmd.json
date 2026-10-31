@@ -1,1 +1,1 @@
-{"cmd_id": 1009, "cmd": "file_write", "params": {"path": "C:\\UMBRA_CORE\\ANAKARA\\tasks.queue", "content": ""}, "status": "pending"}
+{"cmd_id": 1010, "cmd": "file_write", "params": {"path": "C:\\UMBRA_CORE\\ANAKARA\\logs.bin", "content": ""}, "status": "pending"}
