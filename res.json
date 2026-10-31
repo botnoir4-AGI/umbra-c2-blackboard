@@ -1,1 +1,1 @@
-{"cmd_id": 1017, "res": {"status": "SUCCESS", "output": "SIZE=13930\nFIRST_LINE=#!/usr/bin/env python3\nHAS_V2=True\nHAS_FILE_LIST=True\nHAS_NET_FETCH=True\n", "stderr": null}, "ts": "2026-10-31T14:21:38.797675+00:00"}
+{"cmd_id": 1018, "res": {"status": "SUCCESS", "output": "DOWNLOAD_OK\nSIZE=10627\nHAS_NULL=False\nHAS_V2=True\nHAS_NUL_CONST=True\n", "stderr": null}, "ts": "2026-10-31T14:24:06.655063+00:00"}
