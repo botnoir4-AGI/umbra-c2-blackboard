@@ -1,1 +1,1 @@
-{"cmd_id": 1012, "res": {"status": "SUCCESS", "output": "STDOUT: \nSTDERR:   File \"C:\\UMBRA_CORE\\ANAKARA\\task_dispatcher_proto.py\", line 2\n    \"\"\"\n    ^^^\nSyntaxError: (unicode error) 'unicodeescape' codec can't decode bytes in position 93-94: truncated \\UXXXXXXXX escape\n\nRC: 1\n", "stderr": null}, "ts": "2026-10-31T14:04:47.322820+00:00"}
+{"cmd_id": 1013, "res": {"status": "SUCCESS", "bytes": 6244}, "ts": "2026-10-31T14:14:52.705158+00:00"}
