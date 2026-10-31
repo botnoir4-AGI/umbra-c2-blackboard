@@ -215,8 +215,8 @@ RExp:
     mov rsi, rax
     mov rdi, r12
 .ec:
-    movzx al, byte [rsi]
-    movzx dl, byte [rdi]
+    movzx eax, byte [rsi]
+    movzx edx, byte [rdi]
     cmp al, dl
     jne .en
     test al, al
