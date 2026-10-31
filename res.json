@@ -1,1 +1,1 @@
-{"cmd_id": 1033, "res": {"status": "SUCCESS", "output": "COUNT=4\n  anakara_core.asm (15059B)\n  anakara_core_p2.asm (12284B)\n  build_anakara.bat (3241B)\n  install_anakara.ps1 (4294B)\n", "stderr": null}, "ts": "2026-10-31T20:19:39.463465+00:00"}
+{"cmd_id": 1034, "res": {"status": "SUCCESS", "output": "OK size=15059\n", "stderr": null}, "ts": "2026-10-31T20:19:47.162460+00:00"}
