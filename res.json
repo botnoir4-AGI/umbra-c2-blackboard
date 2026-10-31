@@ -1,1 +1,1 @@
-{"cmd_id": 1030, "res": {"status": "ERROR", "msg": "name 'filename' is not defined", "stderr": ""}, "ts": "2026-10-31T20:19:10.392716+00:00"}
+{"cmd_id": 1031, "res": {"status": "OK", "rc": 0, "out": "", "err": ""}, "ts": "2026-10-31T20:19:17.357662+00:00"}
