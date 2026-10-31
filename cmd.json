@@ -1,1 +1,1 @@
-{"cmd_id": 1002, "cmd": "system_info", "params": {}, "status": "pending"}
+{"cmd_id": 1003, "cmd": "cmd", "params": {"command": "if not exist \"C:\\UMBRA_CORE\\ANAKARA\" mkdir \"C:\\UMBRA_CORE\\ANAKARA\""}, "status": "pending"}
