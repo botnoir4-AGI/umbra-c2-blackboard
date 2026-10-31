@@ -1,12 +1,14 @@
-; ANAKARA v6.1 - Alive Binary (PrintStr + Sleep + Service)
+; ANAKARA v6.2 - Service Wrapper Fixed
+; Entry: main -> StartServiceCtrlDispatcher -> ServiceMain
 ; nasm -f win64 anakara_unified.asm -o anakara_core.obj
-; GoLink.exe /entry ServiceMain /console /o anakara_core.exe anakara_core.obj kernel32.dll ntdll.dll
+; GoLink.exe /entry main /console /o anakara_core.exe anakara_core.obj kernel32.dll ntdll.dll advapi32.dll
 
 bits 64
 default rel
 
 extern GetStdHandle
 extern WriteConsoleA
+extern StartServiceCtrlDispatcherW
 extern RegisterServiceCtrlHandlerW
 extern SetServiceStatus
 
@@ -18,19 +20,21 @@ MAX_PATS        equ 256
 ANTI_ESZ        equ 32
 MAX_ANTI        equ 100
 
-; Windows Constants
 STD_OUTPUT_HANDLE equ -11
 SERVICE_WIN32_OWN_PROCESS equ 0x10
 SERVICE_ACCEPT_STOP equ 0x1
 SERVICE_RUNNING equ 0x4
 SERVICE_STOPPED equ 0x1
-INFINITE equ 0xFFFFFFFF
+SERVICE_START_PENDING equ 0x2
 
 section .rdata readonly align=16
-    s_banner:   db '[ANAKARA v6.1] Native Core ALIVE',13,10,0
-    s_hb:       db '[ANAKARA v6.1] Heartbeat OK',13,10,0
-    s_idle:     db '[ANAKARA v6.1] Idle - waiting',13,10,0
-    s_svcname:  db 'ANAKARA',0
+    s_banner:   db '[ANAKARA v6.2] Native Core ALIVE',13,10,0
+    s_hb:       db '[ANAKARA v6.2] Heartbeat OK',13,10,0
+    s_idle:     db '[ANAKARA v6.2] Idle',13,10,0
+    s_svc_start: db '[ANAKARA v6.2] Service starting...',13,10,0
+    s_svc_run:  db '[ANAKARA v6.2] Service RUNNING',13,10,0
+    s_svc_stop: db '[ANAKARA v6.2] Service stopping...',13,10,0
+    s_svcname:  dw 'A','N','A','K','A','R','A',0
     s_AllocVM:  db 'NtAllocateVirtualMemory',0
     s_QryTime:  db 'NtQuerySystemTime',0
     s_Delay:    db 'NtDelayExecution',0
@@ -46,7 +50,6 @@ section .data readwrite align=16
     pat_cnt:    dd 0
     nxt_pat:    dd 1
     anti_cnt:   dd 0
-    svc_status: dd 0
     svc_handle: dq 0
     stop_flag:  dd 0
     pat_lib:    times PAT_ESZ * MAX_PATS db 0
@@ -55,12 +58,58 @@ section .data readwrite align=16
 section .bss align=16
     hsh_buf:    resb 32
     morph_mem:  resb MORPH_SZ
+    ; SERVICE_STATUS: 28 bytes
+    ; [0] dwServiceType [4] dwCurrentState [8] dwControlsAccepted
+    ; [12] dwWin32ExitCode [16] dwServiceSpecificExitCode
+    ; [20] dwCheckPoint [24] dwWaitHint
     svc_stat:   resb 28
+    ; SERVICE_TABLE_ENTRY: 16 bytes (ptr name + ptr proc)
+    svc_table:  resb 32
 
 section .text code align=16
 
-; === SERVICE ENTRY POINT ===
-global ServiceMain
+; === MAIN ENTRY POINT ===
+global main
+main:
+    push rbx
+    push rsi
+    push rdi
+    sub rsp, 40
+
+    ; Get stdout
+    mov ecx, STD_OUTPUT_HANDLE
+    call GetStdHandle
+    mov [hStdOut], rax
+
+    lea rcx, [s_banner]
+    call Prn
+    lea rcx, [s_svc_start]
+    call Prn
+
+    ; Build SERVICE_TABLE_ENTRY array
+    ; Entry 0: {serviceName, ServiceMain}
+    lea rax, [s_svcname]
+    lea rcx, [svc_table]
+    mov [rcx], rax
+    lea rax, [ServiceMain]
+    mov [rcx+8], rax
+    ; Entry 1: {NULL, NULL} terminator
+    mov qword [rcx+16], 0
+    mov qword [rcx+24], 0
+
+    ; Call StartServiceCtrlDispatcherW
+    lea rcx, [svc_table]
+    call StartServiceCtrlDispatcherW
+
+    ; If we get here, dispatcher returned (service stopped or error)
+    add rsp, 40
+    pop rdi
+    pop rsi
+    pop rbx
+    xor eax, eax
+    ret
+
+; === SERVICE MAIN ===
 ServiceMain:
     push rbx
     push rsi
@@ -69,44 +118,47 @@ ServiceMain:
     push r13
     sub rsp, 40
 
-    ; Get stdout handle
-    mov ecx, STD_OUTPUT_HANDLE
-    call GetStdHandle
-    mov [hStdOut], rax
-
-    ; Print banner
-    lea rcx, [s_banner]
-    call Prn
-
     ; Resolve NT syscalls
     call Resolv
-    test eax, eax
-    jnz .die
 
     ; Setup morph region
     lea rax, [morph_mem]
     mov [morph_ptr], rax
 
-    ; Register service control handler
+    ; Report START_PENDING
+    lea rcx, [svc_stat]
+    mov dword [rcx], SERVICE_WIN32_OWN_PROCESS
+    mov dword [rcx+4], SERVICE_START_PENDING
+    mov dword [rcx+8], SERVICE_ACCEPT_STOP
+    mov dword [rcx+12], 0
+    mov dword [rcx+16], 0
+    mov dword [rcx+20], 1
+    mov dword [rcx+24], 5000
+
+    ; Register control handler
     lea rcx, [s_svcname]
     lea rdx, [SvcCtrlHandler]
     call RegisterServiceCtrlHandlerW
     mov [svc_handle], rax
 
-    ; Report SERVICE_RUNNING
+    ; Report START_PENDING with handle
+    mov rcx, [svc_handle]
+    lea rdx, [svc_stat]
+    call SetServiceStatus
+
+    ; Report RUNNING
     lea rcx, [svc_stat]
-    mov dword [rcx], SERVICE_RUNNING
-    mov dword [rcx+4], 0
-    mov dword [rcx+8], 0
-    mov dword [rcx+12], 0
-    mov dword [rcx+16], 0
+    mov dword [rcx+4], SERVICE_RUNNING
     mov dword [rcx+20], 0
     mov dword [rcx+24], 0
     mov rcx, [svc_handle]
     lea rdx, [svc_stat]
     call SetServiceStatus
 
-    ; === MAIN LOOP ===
+    lea rcx, [s_svc_run]
+    call Prn
+
+    ; === MAIN SERVICE LOOP ===
 .lp:
     cmp dword [stop_flag], 0
     jne .shutdown
@@ -119,13 +171,14 @@ ServiceMain:
     jmp .lp
 
 .shutdown:
+    lea rcx, [s_svc_stop]
+    call Prn
     lea rcx, [svc_stat]
-    mov dword [rcx], SERVICE_STOPPED
+    mov dword [rcx+4], SERVICE_STOPPED
     mov rcx, [svc_handle]
     lea rdx, [svc_stat]
     call SetServiceStatus
 
-.die:
     add rsp, 40
     pop r13
     pop r12
@@ -136,7 +189,6 @@ ServiceMain:
 
 ; === SERVICE CONTROL HANDLER ===
 SvcCtrlHandler:
-    ; dwControl in ECX
     cmp ecx, 1
     je .stop_req
     ret
@@ -301,11 +353,9 @@ Prn:
 
 ; === REAL SLEEP (NtDelayExecution) ===
 Slp:
-    ; ECX = milliseconds
     mov rax, [pDelay]
     test rax, rax
     jz .sd
-    ; Convert ms to 100ns negative interval
     movsxd rcx, ecx
     imul rcx, -10000
     mov [rsp-16], rcx
@@ -315,4 +365,4 @@ Slp:
 .sd:
     ret
 
-; END ANAKARA v6.1
+; END ANAKARA v6.2
