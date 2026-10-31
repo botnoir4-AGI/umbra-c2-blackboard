@@ -1,1 +1,1 @@
-{"cmd_id": 1001, "res": {"status": "SUCCESS", "output": "Status Code: 401\nResponse Body: {\"statusCode\":401,\"message\":\"This API key is restricted to only send emails\",\"name\":\"restricted_api_key\"}\nDIAGNOSIS: API key invalid or expired\n", "stderr": null}, "ts": "2026-10-31T08:41:57.039295+00:00"}
+{"cmd_id": 1002, "res": {"status": "SUCCESS", "info": {"host": "DESKTOP-LPJV09S", "os": "Windows 11", "arch": "AMD64", "py": "3.13.6", "cpus": 8, "node": "3.0-advanced", "has_identity": true}}, "ts": "2026-10-31T10:52:05.528788+00:00"}
