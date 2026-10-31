@@ -1,1 +1,1 @@
-{"cmd_id": 1016, "res": {"status": "SUCCESS", "output": "APPEND_OK size=13930\n", "stderr": null}, "ts": "2026-10-31T14:21:28.755706+00:00"}
+{"cmd_id": 1017, "res": {"status": "SUCCESS", "output": "SIZE=13930\nFIRST_LINE=#!/usr/bin/env python3\nHAS_V2=True\nHAS_FILE_LIST=True\nHAS_NET_FETCH=True\n", "stderr": null}, "ts": "2026-10-31T14:21:36.435784+00:00"}
