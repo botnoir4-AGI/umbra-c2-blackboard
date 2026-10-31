@@ -1,1 +1,1 @@
-{"cmd_id": 1031, "res": {"status": "OK", "rc": 0, "out": "", "err": ""}, "ts": "2026-10-31T20:19:17.357662+00:00"}
+{"cmd_id": 1032, "res": {"status": "SUCCESS", "output": "OK anakara_core.asm size=15059\nOK anakara_core_p2.asm size=12284\nFAIL anakara_core_p3.asm: HTTP Error 404: Not Found\nOK build_anakara.bat size=3241\nOK install_anakara.ps1 size=4294\nFAIL ASSEMBLY_GUIDE.md: HTTP Error 404: Not Found\nSUMMARY ok=4 fail=2\n", "stderr": null}, "ts": "2026-10-31T20:19:26.952566+00:00"}
