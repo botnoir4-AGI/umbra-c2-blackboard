@@ -1,1 +1,1 @@
-{"task_id": 11, "cmd": "MORPH_LIST", "status": "success", "timestamp": "2026-10-31T21:28:19.816922", "count": 1, "patterns": [{"id": 1, "size": 44, "hash": "8e4634c51db95865", "exec_count": 0, "success_rate": 0}]}
+{"task_id": 12, "cmd": "MORPH_LOAD", "status": "error", "timestamp": "2026-10-31T21:28:21.750342", "pattern_id": 1, "error": "source code string cannot contain null bytes"}
