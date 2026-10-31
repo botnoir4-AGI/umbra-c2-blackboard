@@ -1,1 +1,1 @@
-{"task_id": 26, "cmd": "MORPH_STORE", "status": "success", "timestamp": "2026-10-31T21:47:20.074323", "pattern_id": 2, "name": "good_pattern", "size": 29, "hash": "34a9e7a4b699a092"}
+{"task_id": 27, "cmd": "MORPH_LOAD", "status": "success", "timestamp": "2026-10-31T21:47:21.480375", "pattern_id": 1, "name": "hello_pattern", "output": "Hello from pattern #1! ANAKARA morph works.", "trusted": false}
