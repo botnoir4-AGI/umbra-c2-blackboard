@@ -1,1 +1,1 @@
-{"task_id": 16, "cmd": "MORPH_LIST", "status": "success", "timestamp": "2026-10-31T21:30:44.338149", "count": 1, "patterns": [{"id": 1, "name": "hello_pattern", "size": 54, "execs": 0, "success_rate": 0}]}
+{"task_id": 17, "cmd": "MORPH_LOAD", "status": "success", "timestamp": "2026-10-31T21:30:45.748531", "pattern_id": 1, "name": "hello_pattern", "output": "Hello from pattern #1! ANAKARA morph works."}
