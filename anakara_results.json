@@ -1,1 +1,1 @@
-{"task_id": 28, "cmd": "MORPH_STORE", "status": "success", "timestamp": "2026-10-31T21:47:23.077669", "pattern_id": 3, "name": "bad_pattern", "size": 26, "hash": "60254c4586802dbf"}
+{"task_id": 29, "cmd": "MORPH_LOAD", "status": "success", "timestamp": "2026-10-31T21:47:24.445537", "pattern_id": 2, "name": "good_pattern", "output": "good works! 42", "trusted": false}
