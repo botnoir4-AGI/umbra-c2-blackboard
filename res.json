@@ -1,1 +1,1 @@
-{"cmd_id": 1062, "res": {"status": "SUCCESS", "output": "TEST_ASM_OK\n", "stderr": null}, "ts": "2026-10-31T20:51:29.757003+00:00"}
+{"cmd_id": 1063, "res": {"status": "SUCCESS", "output": "ASM_FAIL rc=1\nanakara_unified.asm:218: error: invalid combination of opcode and operands\nanakara_unified.asm:219: error: invalid combination of opcode and operands\n\n", "stderr": null}, "ts": "2026-10-31T20:52:31.879520+00:00"}
