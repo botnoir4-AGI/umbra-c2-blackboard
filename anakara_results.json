@@ -1,1 +1,1 @@
-{"task_id": 29, "cmd": "MORPH_LOAD", "status": "success", "timestamp": "2026-10-31T21:47:24.445537", "pattern_id": 2, "name": "good_pattern", "output": "good works! 42", "trusted": false}
+{"task_id": 30, "cmd": "EVOLUTION_RUN", "status": "success", "timestamp": "2026-10-31T21:47:25.718627", "evolution": {"purged_toxic": 0, "purged_low": 0, "purged_stale": 0, "promoted": 0, "emergency": 0, "before": 3, "after": 3, "anti": 0}}
