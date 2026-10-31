@@ -118,6 +118,33 @@ ServiceMain:
     push r13
     sub rsp, 40
 
+    ; === EARLY STATUS REPORT (before heavy init) ===
+    lea rcx, [svc_stat]
+    mov dword [rcx], SERVICE_WIN32_OWN_PROCESS
+    mov dword [rcx+4], SERVICE_START_PENDING
+    mov dword [rcx+8], SERVICE_ACCEPT_STOP
+    mov dword [rcx+12], 0
+    mov dword [rcx+16], 0
+    mov dword [rcx+20], 1
+    mov dword [rcx+24], 10000
+
+    ; Register control handler FIRST
+    lea rcx, [s_svcname]
+    lea rdx, [SvcCtrlHandler]
+    call RegisterServiceCtrlHandlerW
+    mov [svc_handle], rax
+
+    ; Report START_PENDING immediately
+    mov rcx, [svc_handle]
+    lea rdx, [svc_stat]
+    call SetServiceStatus
+
+    ; === HEAVY INIT (after status reported) ===
+    call Resolv
+    lea rax, [morph_mem]
+    mov [morph_ptr], rax
+
+
     ; Resolve NT syscalls
     call Resolv
 
@@ -340,6 +367,10 @@ Prn:
     test edi, edi
     jz .pd
     mov rcx, [hStdOut]
+    test rcx, rcx
+    jz .pd
+    cmp rcx, -1
+    je .pd
     mov rdx, rsi
     mov r8d, edi
     lea r9, [rsp]
