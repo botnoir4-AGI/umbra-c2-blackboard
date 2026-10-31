@@ -1,1 +1,1 @@
-{"cmd_id": 1046, "cmd": "python_inline", "params": {"code": "import os\nd=r\"C:\\UMBRA_CORE\\ANAKARA\\native_src\"\nfs=sorted(os.listdir(d)) if os.path.exists(d) else []\nprint(\"TOTAL=\"+str(len(fs)))\nfor f in fs: print(\" \"+f+\" \"+str(os.path.getsize(os.path.join(d,f)))+\"B\")\n"}, "status": "pending"}
+{"cmd_id": 1047, "cmd": "cmd", "params": {"command": "if not exist \"C:\\UMBRA_CORE\\TOOLS\\nasm\" mkdir \"C:\\UMBRA_CORE\\TOOLS\\nasm\""}, "status": "pending"}
