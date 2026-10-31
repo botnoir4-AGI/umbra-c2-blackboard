@@ -1,1 +1,1 @@
-{"cmd_id": 1047, "res": {"status": "OK", "rc": 0, "out": "", "err": ""}, "ts": "2026-10-31T20:27:46.035429+00:00"}
+{"cmd_id": 1048, "res": {"status": "SUCCESS", "output": "Downloading NASM (~1.2MB)...\nDownloaded: 513543 bytes\nExtracting...\nNASM_EXE=C:\\UMBRA_CORE\\TOOLS\\nasm\\nasm.exe\nDONE\n", "stderr": null}, "ts": "2026-10-31T20:27:55.194153+00:00"}
