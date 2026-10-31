@@ -1,1 +1,1 @@
-{"cmd_id": 1050, "res": {"status": "SUCCESS", "output": "COPIED to C:\\UMBRA_CORE\\ANAKARA\\native_src\\nasm.exe size=1650688\n", "stderr": null}, "ts": "2026-10-31T20:28:09.780777+00:00"}
+{"cmd_id": 1051, "res": {"status": "SUCCESS", "output": "COPIED size=1650688\n", "stderr": null}, "ts": "2026-10-31T20:28:16.899087+00:00"}
