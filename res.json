@@ -1,1 +1,1 @@
-{"cmd_id": 1036, "res": {"status": "ERROR", "msg": "HTTP Error 404: Not Found", "stderr": ""}, "ts": "2026-10-31T20:20:07.322820+00:00"}
+{"cmd_id": 1037, "res": {"status": "SUCCESS", "output": "OK size=3241\n", "stderr": null}, "ts": "2026-10-31T20:20:20.151124+00:00"}
