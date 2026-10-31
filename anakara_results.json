@@ -1,1 +1,1 @@
-{"task_id": 15, "cmd": "MORPH_STORE", "status": "success", "timestamp": "2026-10-31T21:30:43.089600", "pattern_id": 1, "name": "hello_pattern", "size": 54, "hash": "1a50a6a88b8c4209"}
+{"task_id": 16, "cmd": "MORPH_LIST", "status": "success", "timestamp": "2026-10-31T21:30:44.338149", "count": 1, "patterns": [{"id": 1, "name": "hello_pattern", "size": 54, "execs": 0, "success_rate": 0}]}
