@@ -1,1 +1,1 @@
-{"cmd_id": 1056, "res": {"status": "SUCCESS", "output": "OK size=4541\n", "stderr": null}, "ts": "2026-10-31T20:30:53.132912+00:00"}
+{"cmd_id": 1057, "res": {"status": "SUCCESS", "output": "Trying: https://github.com/nickvdp/golink/releases/download/v1.0/gol\nFailed: HTTP Error 404: Not Found\nTrying: https://raw.githubusercontent.com/nickvdp/golink/main/golink\nFailed: HTTP Error 404: Not Found\nALL_MIRRORS_FAILED\nUse mini_link.py as fallback\n", "stderr": null}, "ts": "2026-10-31T20:31:00.881022+00:00"}
