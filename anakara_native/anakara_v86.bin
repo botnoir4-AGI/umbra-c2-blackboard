@@ -1,0 +1,152 @@
+; ANAKARA v8.6 - v6.6 Clone + EvtL sub rsp,48 (ORIGINAL)
+bits 64
+default rel
+
+extern StartServiceCtrlDispatcherW
+extern RegisterServiceCtrlHandlerW
+extern SetServiceStatus
+extern RegisterEventSourceA
+extern ReportEventA
+extern Sleep
+
+SVC_OWN equ 0x10
+SVC_STOP equ 0x1
+SVC_RUN equ 0x4
+SVC_STOPPED equ 0x1
+SVC_PEND equ 0x2
+EVT_INFO equ 0x4
+POLL_MS equ 5000
+
+section .rdata readonly align=16
+    s_src:      db 'ANAKARA',0
+    s_svcname:  dw 'A','N','A','K','A','R','A',0
+    s_d1:       db 'v8.6 main',0
+    s_d2:       db 'v8.6 EventOK',0
+    s_d3:       db 'v8.6 Dispatcher',0
+    s_d4:       db 'v8.6 SvcMain',0
+    s_d5:       db 'v8.6 Handler OK',0
+    s_d6:       db 'v8.6 RUNNING',0
+    s_d7:       db 'v8.6 Loop tick',0
+    s_d8:       db 'v8.6 Stop',0
+
+section .data readwrite align=16
+    hEvt:       dq 0
+    svc_h:      dq 0
+    stop_f:     dd 0
+    cyc_cnt:    dd 0
+
+section .bss align=16
+    svcst:      resb 28
+    svctbl:     resb 32
+
+section .text code align=16
+
+global main
+main:
+    sub rsp, 40
+    lea rcx, [s_src]
+    call RegisterEventSourceA
+    mov [hEvt], rax
+    lea rcx, [s_d1]
+    call EvtL
+    lea rcx, [s_d2]
+    call EvtL
+    lea rax, [s_svcname]
+    mov [svctbl], rax
+    lea rax, [SvcMain]
+    mov [svctbl+8], rax
+    xor eax, eax
+    mov [svctbl+16], rax
+    mov [svctbl+24], rax
+    lea rcx, [s_d3]
+    call EvtL
+    lea rcx, [svctbl]
+    call StartServiceCtrlDispatcherW
+    add rsp, 40
+    xor eax, eax
+    ret
+
+SvcMain:
+    sub rsp, 40
+    lea rcx, [s_d4]
+    call EvtL
+    lea rcx, [svcst]
+    mov dword [rcx], SVC_OWN
+    mov dword [rcx+4], SVC_PEND
+    mov dword [rcx+8], SVC_STOP
+    xor eax, eax
+    mov [rcx+12], eax
+    mov [rcx+16], eax
+    mov dword [rcx+20], 1
+    mov dword [rcx+24], 5000
+    lea rcx, [s_svcname]
+    lea rdx, [CtrlH]
+    call RegisterServiceCtrlHandlerW
+    mov [svc_h], rax
+    lea rcx, [s_d5]
+    call EvtL
+    mov rcx, [svc_h]
+    lea rdx, [svcst]
+    call SetServiceStatus
+    lea rcx, [svcst]
+    mov dword [rcx+4], SVC_RUN
+    xor eax, eax
+    mov [rcx+20], eax
+    mov [rcx+24], eax
+    mov rcx, [svc_h]
+    lea rdx, [svcst]
+    call SetServiceStatus
+    lea rcx, [s_d6]
+    call EvtL
+.lp:
+    cmp dword [stop_f], 0
+    jne .stp
+    inc dword [cyc_cnt]
+    lea rcx, [s_d7]
+    call EvtL
+    mov ecx, POLL_MS
+    call Sleep
+    jmp .lp
+.stp:
+    lea rcx, [s_d8]
+    call EvtL
+    lea rcx, [svcst]
+    mov dword [rcx+4], SVC_STOPPED
+    mov rcx, [svc_h]
+    lea rdx, [svcst]
+    call SetServiceStatus
+    add rsp, 40
+    ret
+
+CtrlH:
+    cmp ecx, 1
+    je .sr
+    ret
+.sr:
+    mov dword [stop_f], 1
+    ret
+
+; === EvtL: ORIGINAL sub rsp,48 (EXACT v6.6) ===
+EvtL:
+    push rsi
+    sub rsp, 48
+    mov rsi, rcx
+    mov rcx, [hEvt]
+    test rcx, rcx
+    jz .eld
+    xor edx, edx
+    mov r8d, 1
+    mov r9d, EVT_INFO
+    xor eax, eax
+    mov [rsp+32], rax
+    mov qword [rsp+40], 1
+    mov [rsp+48], rax
+    mov rdx, rsi
+    mov [rsp+56], rax
+    call ReportEventA
+.eld:
+    add rsp, 48
+    pop rsi
+    ret
+
+; END v8.6
