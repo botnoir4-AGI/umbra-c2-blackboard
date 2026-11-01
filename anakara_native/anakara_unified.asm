@@ -1,6 +1,6 @@
-; ANAKARA v6.4 - Dual Mode (Service + Console Safe)
+; ANAKARA v6.5 - Event Log Debug + Fixed Calling Conventions
 ; Link: GoLink.exe /entry main /console /o anakara_core.exe anakara_core.obj kernel32.dll ntdll.dll advapi32.dll
-; THEN patch subsystem: python patch_subsystem.py
+; Patch: python -c "f=open('anakara_core.exe','r+b');f.seek(0x3C);pe=int.from_bytes(f.read(4),'little');off=pe+24+68;f.seek(off);f.write(b'\x02\x00');f.close();print('OK')"
 
 bits 64
 default rel
@@ -10,9 +10,13 @@ extern WriteConsoleA
 extern CreateFileA
 extern WriteFile
 extern CloseHandle
+extern Sleep
 extern StartServiceCtrlDispatcherW
 extern RegisterServiceCtrlHandlerW
 extern SetServiceStatus
+extern RegisterEventSourceA
+extern ReportEventA
+extern DeregisterEventSource
 
 HEARTBEAT_MS    equ 30000
 POLL_MS         equ 5000
@@ -32,14 +36,21 @@ SERVICE_START_PENDING equ 0x2
 FILE_APPEND_DATA equ 0x4
 OPEN_ALWAYS equ 0x4
 FILE_SHARE_READ equ 0x1
+EVENTLOG_INFORMATION_TYPE equ 0x4
 
 section .rdata readonly align=16
-    s_banner:   db '[ANAKARA v6.4] Native Core ALIVE',13,10,0
-    s_hb:       db '[ANAKARA v6.4] Heartbeat OK',13,10,0
-    s_idle:     db '[ANAKARA v6.4] Idle',13,10,0
-    s_svc_run:  db '[ANAKARA v6.4] Service RUNNING',13,10,0
-    s_svc_stop: db '[ANAKARA v6.4] Service STOPPED',13,10,0
+    s_banner:   db '[ANAKARA v6.5] Native Core ALIVE',13,10,0
+    s_hb:       db '[ANAKARA v6.5] Heartbeat OK',13,10,0
+    s_idle:     db '[ANAKARA v6.5] Idle',13,10,0
+    s_svc_run:  db '[ANAKARA v6.5] Service RUNNING',13,10,0
+    s_svc_stop: db '[ANAKARA v6.5] Service STOPPED',13,10,0
     s_log_path: db 'C:\UMBRA_CORE\ANAKARA\logs.bin',0
+    s_evtsrc:   db 'ANAKARA',0
+    s_evt_init: db 'v6.5 init start',0
+    s_evt_peb:  db 'v6.5 PEB walk OK',0
+    s_evt_morph: db 'v6.5 morph ready',0
+    s_evt_run:  db 'v6.5 RUNNING',0
+    s_evt_loop: db 'v6.5 loop cycle',0
     s_svcname:  dw 'A','N','A','K','A','R','A',0
     s_AllocVM:  db 'NtAllocateVirtualMemory',0
     s_QryTime:  db 'NtQuerySystemTime',0
@@ -51,6 +62,7 @@ section .data readwrite align=16
     pDelay:     dq 0
     hStdOut:    dq 0
     hLogFile:   dq 0
+    hEventLog:  dq 0
     is_service: dd 0
     cyc_cnt:    dd 0
     last_hb:    dq 0
@@ -78,9 +90,9 @@ main:
     push rbx
     push rsi
     push rdi
-    sub rsp, 40
+    sub rsp, 56
 
-    ; Open log file FIRST (works in both modes)
+    ; Open log file
     lea rcx, [s_log_path]
     mov edx, FILE_APPEND_DATA
     mov r8d, FILE_SHARE_READ
@@ -92,11 +104,20 @@ main:
     call CreateFileA
     mov [hLogFile], rax
 
-    ; Try console output
+    ; Get console handle
     mov ecx, STD_OUTPUT_HANDLE
     call GetStdHandle
     mov [hStdOut], rax
 
+    ; Open Event Log
+    xor ecx, ecx
+    lea rdx, [s_evtsrc]
+    call RegisterEventSourceA
+    mov [hEventLog], rax
+
+    ; Log init start
+    lea rcx, [s_evt_init]
+    call EvtLog
     lea rcx, [s_banner]
     call LogMsg
 
@@ -109,13 +130,13 @@ main:
     mov qword [rcx+16], 0
     mov qword [rcx+24], 0
 
-    ; Try to start as service
+    ; Try service dispatcher
     lea rcx, [svc_table]
     call StartServiceCtrlDispatcherW
     test eax, eax
     jnz .svc_ok
 
-    ; Dispatcher failed = console mode
+    ; Console mode fallback
     mov dword [is_service], 0
     call Resolv
     lea rax, [morph_mem]
@@ -130,7 +151,7 @@ main:
     jmp .console_lp
 
 .svc_ok:
-    add rsp, 40
+    add rsp, 56
     pop rdi
     pop rsi
     pop rbx
@@ -144,11 +165,11 @@ ServiceMain:
     push rdi
     push r12
     push r13
-    sub rsp, 40
+    sub rsp, 56
 
     mov dword [is_service], 1
 
-    ; EARLY STATUS REPORT
+    ; EARLY STATUS (before ANY heavy work)
     lea rcx, [svc_stat]
     mov dword [rcx], SERVICE_WIN32_OWN_PROCESS
     mov dword [rcx+4], SERVICE_START_PENDING
@@ -167,10 +188,15 @@ ServiceMain:
     lea rdx, [svc_stat]
     call SetServiceStatus
 
-    ; HEAVY INIT AFTER STATUS
+    ; HEAVY INIT AFTER STATUS REPORTED
     call Resolv
+    lea rcx, [s_evt_peb]
+    call EvtLog
+
     lea rax, [morph_mem]
     mov [morph_ptr], rax
+    lea rcx, [s_evt_morph]
+    call EvtLog
 
     ; REPORT RUNNING
     lea rcx, [svc_stat]
@@ -181,6 +207,8 @@ ServiceMain:
     lea rdx, [svc_stat]
     call SetServiceStatus
 
+    lea rcx, [s_evt_run]
+    call EvtLog
     lea rcx, [s_svc_run]
     call LogMsg
 
@@ -203,7 +231,7 @@ ServiceMain:
     mov rcx, [svc_handle]
     lea rdx, [svc_stat]
     call SetServiceStatus
-    add rsp, 40
+    add rsp, 56
     pop r13
     pop r12
     pop rdi
@@ -219,11 +247,40 @@ SvcCtrlHandler:
     mov dword [stop_flag], 1
     ret
 
+; === EVENT LOG WRITER ===
+; RCX = message string pointer
+EvtLog:
+    push rsi
+    push rdi
+    push rbx
+    sub rsp, 40
+    mov rsi, rcx
+    mov rcx, [hEventLog]
+    test rcx, rcx
+    jz .el_done
+    cmp rcx, INVALID_HANDLE
+    je .el_done
+    mov edx, EVENTLOG_INFORMATION_TYPE
+    xor r8d, r8d
+    xor r9d, r9d
+    mov qword [rsp+32], 1
+    mov qword [rsp+40], rsi
+    mov dword [rsp+48], 0
+    mov dword [rsp+52], 0
+    call ReportEventA
+.el_done:
+    add rsp, 40
+    pop rbx
+    pop rdi
+    pop rsi
+    ret
+
 ; === LOG MESSAGE (file + optional console) ===
 LogMsg:
     push rsi
     push rdi
     push rbx
+    sub rsp, 40
     mov rsi, rcx
     xor edi, edi
 .lm_len:
@@ -246,7 +303,6 @@ LogMsg:
     mov qword [rsp+32], 0
     call WriteFile
 .lm_con:
-    ; Write to console if valid
     mov rcx, [hStdOut]
     test rcx, rcx
     jz .lm_done
@@ -258,6 +314,7 @@ LogMsg:
     mov qword [rsp+32], 0
     call WriteConsoleA
 .lm_done:
+    add rsp, 40
     pop rbx
     pop rdi
     pop rsi
@@ -391,18 +448,11 @@ ChkHB:
 .hs:
     ret
 
-; === REAL SLEEP (NtDelayExecution) ===
+; === SLEEP (kernel32.Sleep fallback - SAFE) ===
 Slp:
-    mov rax, [pDelay]
-    test rax, rax
-    jz .sd
-    movsxd rcx, ecx
-    imul rcx, -10000
-    mov [rsp-16], rcx
-    lea rdx, [rsp-16]
-    xor ecx, ecx
-    call rax
-.sd:
+    ; Use kernel32.Sleep instead of NtDelayExecution
+    ; Sleep takes DWORD milliseconds in ECX - simple and safe
+    call Sleep
     ret
 
-; END ANAKARA v6.4
+; END ANAKARA v6.5
