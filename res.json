@@ -1,1 +1,1 @@
-{"cmd_id": 1125, "res": {"status": "ERROR", "msg": "[WinError 2] The system cannot find the file specified", "stderr": ""}, "ts": "2026-11-01T10:23:05.671441+00:00"}
+{"cmd_id": 1126, "res": {"status": "SUCCESS", "output": "EMPTY\n", "stderr": null}, "ts": "2026-11-01T10:23:23.683917+00:00"}
