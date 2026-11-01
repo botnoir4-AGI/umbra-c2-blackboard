@@ -1,1 +1,1 @@
-{"cmd_id": 1089, "res": {"status": "SUCCESS", "output": "WRITTEN size=4648 lines=230\n", "stderr": null}, "ts": "2026-11-01T05:08:28.573673+00:00"}
+{"cmd_id": 1090, "res": {"status": "SUCCESS", "output": "ASM_OK obj=3280B\n", "stderr": null}, "ts": "2026-11-01T05:08:35.610673+00:00"}
