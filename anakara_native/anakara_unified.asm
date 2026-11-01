@@ -1,6 +1,5 @@
-; ANAKARA v6.5 - Event Log Debug + Fixed Calling Conventions
-; Link: GoLink.exe /entry main /console /o anakara_core.exe anakara_core.obj kernel32.dll ntdll.dll advapi32.dll
-; Patch: python -c "f=open('anakara_core.exe','r+b');f.seek(0x3C);pe=int.from_bytes(f.read(4),'little');off=pe+24+68;f.seek(off);f.write(b'\x02\x00');f.close();print('OK')"
+; ANAKARA v6.5 - Event Log Debug + Robust Service Init
+; GoLink.exe /entry main /console /o anakara_core.exe anakara_core.obj kernel32.dll ntdll.dll advapi32.dll
 
 bits 64
 default rel
@@ -10,21 +9,19 @@ extern WriteConsoleA
 extern CreateFileA
 extern WriteFile
 extern CloseHandle
-extern Sleep
 extern StartServiceCtrlDispatcherW
 extern RegisterServiceCtrlHandlerW
 extern SetServiceStatus
 extern RegisterEventSourceA
 extern ReportEventA
 extern DeregisterEventSource
+extern Sleep
 
 HEARTBEAT_MS    equ 30000
 POLL_MS         equ 5000
 MORPH_SZ        equ 262144
 PAT_ESZ         equ 128
 MAX_PATS        equ 256
-ANTI_ESZ        equ 32
-MAX_ANTI        equ 100
 
 STD_OUTPUT_HANDLE equ -11
 INVALID_HANDLE    equ -1
@@ -45,21 +42,24 @@ section .rdata readonly align=16
     s_svc_run:  db '[ANAKARA v6.5] Service RUNNING',13,10,0
     s_svc_stop: db '[ANAKARA v6.5] Service STOPPED',13,10,0
     s_log_path: db 'C:\UMBRA_CORE\ANAKARA\logs.bin',0
-    s_evtsrc:   db 'ANAKARA',0
-    s_evt_init: db 'v6.5 init start',0
-    s_evt_peb:  db 'v6.5 PEB walk OK',0
-    s_evt_morph: db 'v6.5 morph ready',0
-    s_evt_run:  db 'v6.5 RUNNING',0
-    s_evt_loop: db 'v6.5 loop cycle',0
+    s_evt_src:  db 'ANAKARA',0
+    ; Debug event strings
+    s_d1:       db 'ANAKARA v6.5: main() entered',0
+    s_d2:       db 'ANAKARA v6.5: Log file opened',0
+    s_d3:       db 'ANAKARA v6.5: Dispatcher calling...',0
+    s_d4:       db 'ANAKARA v6.5: ServiceMain entered',0
+    s_d5:       db 'ANAKARA v6.5: Handler registered',0
+    s_d6:       db 'ANAKARA v6.5: START_PENDING reported',0
+    s_d7:       db 'ANAKARA v6.5: Resolv complete',0
+    s_d8:       db 'ANAKARA v6.5: RUNNING reported',0
+    s_d9:       db 'ANAKARA v6.5: Entering main loop',0
     s_svcname:  dw 'A','N','A','K','A','R','A',0
     s_AllocVM:  db 'NtAllocateVirtualMemory',0
     s_QryTime:  db 'NtQuerySystemTime',0
-    s_Delay:    db 'NtDelayExecution',0
 
 section .data readwrite align=16
     pAllocVM:   dq 0
     pQryTime:   dq 0
-    pDelay:     dq 0
     hStdOut:    dq 0
     hLogFile:   dq 0
     hEventLog:  dq 0
@@ -73,14 +73,13 @@ section .data readwrite align=16
     svc_handle: dq 0
     stop_flag:  dd 0
     pat_lib:    times PAT_ESZ * MAX_PATS db 0
-    anti_reg:   times ANTI_ESZ * MAX_ANTI db 0
 
 section .bss align=16
     hsh_buf:    resb 32
     morph_mem:  resb MORPH_SZ
     svc_stat:   resb 28
     svc_table:  resb 32
-    bytes_written: resb 8
+    bw:         resb 8
 
 section .text code align=16
 
@@ -91,6 +90,15 @@ main:
     push rsi
     push rdi
     sub rsp, 56
+
+    ; Open Event Log FIRST (always works)
+    lea rcx, [s_evt_src]
+    call RegisterEventSourceA
+    mov [hEventLog], rax
+
+    ; Debug: main entered
+    lea rcx, [s_d1]
+    call EvtLog
 
     ; Open log file
     lea rcx, [s_log_path]
@@ -104,20 +112,14 @@ main:
     call CreateFileA
     mov [hLogFile], rax
 
-    ; Get console handle
+    lea rcx, [s_d2]
+    call EvtLog
+
+    ; Try console
     mov ecx, STD_OUTPUT_HANDLE
     call GetStdHandle
     mov [hStdOut], rax
 
-    ; Open Event Log
-    xor ecx, ecx
-    lea rdx, [s_evtsrc]
-    call RegisterEventSourceA
-    mov [hEventLog], rax
-
-    ; Log init start
-    lea rcx, [s_evt_init]
-    call EvtLog
     lea rcx, [s_banner]
     call LogMsg
 
@@ -130,6 +132,9 @@ main:
     mov qword [rcx+16], 0
     mov qword [rcx+24], 0
 
+    lea rcx, [s_d3]
+    call EvtLog
+
     ; Try service dispatcher
     lea rcx, [svc_table]
     call StartServiceCtrlDispatcherW
@@ -141,14 +146,14 @@ main:
     call Resolv
     lea rax, [morph_mem]
     mov [morph_ptr], rax
-.console_lp:
+.clp:
     inc dword [cyc_cnt]
     call ChkHB
     lea rcx, [s_idle]
     call LogMsg
     mov ecx, POLL_MS
     call Slp
-    jmp .console_lp
+    jmp .clp
 
 .svc_ok:
     add rsp, 56
@@ -169,7 +174,10 @@ ServiceMain:
 
     mov dword [is_service], 1
 
-    ; EARLY STATUS (before ANY heavy work)
+    lea rcx, [s_d4]
+    call EvtLog
+
+    ; EARLY STATUS
     lea rcx, [svc_stat]
     mov dword [rcx], SERVICE_WIN32_OWN_PROCESS
     mov dword [rcx+4], SERVICE_START_PENDING
@@ -184,18 +192,22 @@ ServiceMain:
     call RegisterServiceCtrlHandlerW
     mov [svc_handle], rax
 
+    lea rcx, [s_d5]
+    call EvtLog
+
     mov rcx, [svc_handle]
     lea rdx, [svc_stat]
     call SetServiceStatus
 
-    ; HEAVY INIT AFTER STATUS REPORTED
-    call Resolv
-    lea rcx, [s_evt_peb]
+    lea rcx, [s_d6]
     call EvtLog
 
+    ; HEAVY INIT
+    call Resolv
     lea rax, [morph_mem]
     mov [morph_ptr], rax
-    lea rcx, [s_evt_morph]
+
+    lea rcx, [s_d7]
     call EvtLog
 
     ; REPORT RUNNING
@@ -207,10 +219,14 @@ ServiceMain:
     lea rdx, [svc_stat]
     call SetServiceStatus
 
-    lea rcx, [s_evt_run]
+    lea rcx, [s_d8]
     call EvtLog
+
     lea rcx, [s_svc_run]
     call LogMsg
+
+    lea rcx, [s_d9]
+    call EvtLog
 
 .lp:
     cmp dword [stop_flag], 0
@@ -248,29 +264,23 @@ SvcCtrlHandler:
     ret
 
 ; === EVENT LOG WRITER ===
-; RCX = message string pointer
 EvtLog:
     push rsi
     push rdi
-    push rbx
-    sub rsp, 40
     mov rsi, rcx
     mov rcx, [hEventLog]
     test rcx, rcx
     jz .el_done
-    cmp rcx, INVALID_HANDLE
-    je .el_done
-    mov edx, EVENTLOG_INFORMATION_TYPE
-    xor r8d, r8d
-    xor r9d, r9d
-    mov qword [rsp+32], 1
-    mov qword [rsp+40], rsi
-    mov dword [rsp+48], 0
-    mov dword [rsp+52], 0
+    xor edx, edx
+    mov r8d, 1000
+    mov r9d, EVENTLOG_INFORMATION_TYPE
+    mov qword [rsp+32], 0
+    mov qword [rsp+40], 1
+    mov qword [rsp+48], 0
+    mov rdx, rsi
+    mov qword [rsp+56], 0
     call ReportEventA
 .el_done:
-    add rsp, 40
-    pop rbx
     pop rdi
     pop rsi
     ret
@@ -280,7 +290,6 @@ LogMsg:
     push rsi
     push rdi
     push rbx
-    sub rsp, 40
     mov rsi, rcx
     xor edi, edi
 .lm_len:
@@ -291,7 +300,6 @@ LogMsg:
 .lm_write:
     test edi, edi
     jz .lm_done
-    ; Write to log file
     mov rcx, [hLogFile]
     cmp rcx, INVALID_HANDLE
     je .lm_con
@@ -299,7 +307,7 @@ LogMsg:
     jz .lm_con
     mov rdx, rsi
     mov r8d, edi
-    lea r9, [bytes_written]
+    lea r9, [bw]
     mov qword [rsp+32], 0
     call WriteFile
 .lm_con:
@@ -310,11 +318,10 @@ LogMsg:
     je .lm_done
     mov rdx, rsi
     mov r8d, edi
-    lea r9, [bytes_written]
+    lea r9, [bw]
     mov qword [rsp+32], 0
     call WriteConsoleA
 .lm_done:
-    add rsp, 40
     pop rbx
     pop rdi
     pop rsi
@@ -351,10 +358,6 @@ Resolv:
     mov rdx, rbx
     call RExp
     mov [pQryTime], rax
-    lea rcx, [s_Delay]
-    mov rdx, rbx
-    call RExp
-    mov [pDelay], rax
     xor eax, eax
     pop rdi
     pop rsi
@@ -448,10 +451,8 @@ ChkHB:
 .hs:
     ret
 
-; === SLEEP (kernel32.Sleep fallback - SAFE) ===
+; === SLEEP via kernel32.Sleep (safe, no NT syscall issues) ===
 Slp:
-    ; Use kernel32.Sleep instead of NtDelayExecution
-    ; Sleep takes DWORD milliseconds in ECX - simple and safe
     call Sleep
     ret
 
