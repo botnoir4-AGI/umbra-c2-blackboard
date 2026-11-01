@@ -1,1 +1,1 @@
-{"cmd_id": 1086, "res": {"status": "SUCCESS", "output": "ASM_OK obj=3489B\nLINK_OK exe=4096B\nPATCHED subsystem 3->2\nCOPIED to C:\\UMBRA_CORE\\ANAKARA\\anakara_core.exe size=4096B\n", "stderr": null}, "ts": "2026-11-01T05:00:05.180973+00:00"}
+{"cmd_id": 1087, "res": {"status": "SUCCESS", "output": "DEPLOY_FAIL: HTTP Error 403: Forbidden\n", "stderr": null}, "ts": "2026-11-01T05:06:04.676124+00:00"}
