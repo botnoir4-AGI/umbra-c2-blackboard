@@ -1,0 +1,265 @@
+; ANAKARA v8.4 - Stack Fix: EvtL sub rsp,72
+bits 64
+default rel
+
+extern StartServiceCtrlDispatcherW
+extern RegisterServiceCtrlHandlerW
+extern SetServiceStatus
+extern RegisterEventSourceA
+extern ReportEventA
+extern Sleep
+extern GetProcAddress
+extern GetModuleHandleA
+
+SVC_OWN equ 0x10
+SVC_STOP equ 0x1
+SVC_RUN equ 0x4
+SVC_STOPPED equ 0x1
+SVC_PEND equ 0x2
+EVT_INFO equ 0x4
+POLL_MS equ 5000
+GENERIC_READ equ 0x80000000
+OPEN_EXISTING equ 0x3
+FILE_SHARE_READ equ 0x1
+INV_HANDLE equ -1
+MAX_TASK equ 4096
+
+section .rdata readonly align=16
+    s_src:       db 'ANAKARA',0
+    s_svcname:   dw 'A','N','A','K','A','R','A',0
+    s_k32:       db 'kernel32.dll',0
+    s_CreateFileA: db 'CreateFileA',0
+    s_ReadFile:  db 'ReadFile',0
+    s_CloseHandle: db 'CloseHandle',0
+    s_GetFileSize: db 'GetFileSize',0
+    s_taskfile:  db 'C:\UMBRA_CORE\ANAKARA\tasks.json',0
+    s_d1:        db 'v8.4 main',0
+    s_d2:        db 'v8.4 EventOK',0
+    s_d3:        db 'v8.4 Dispatcher',0
+    s_d4:        db 'v8.4 SvcMain',0
+    s_d5:        db 'v8.4 Handler OK',0
+    s_d6:        db 'v8.4 RUNNING',0
+    s_d7:        db 'v8.4 Poll',0
+    s_d8:        db 'v8.4 TaskFound',0
+    s_d9:        db 'v8.4 TaskRead',0
+    s_da:        db 'v8.4 NoTask',0
+    s_db:        db 'v8.4 LazyLoad OK',0
+    s_dc:        db 'v8.4 Stop',0
+
+section .data readwrite align=16
+    hEvt:        dq 0
+    svc_h:       dq 0
+    stop_f:      dd 0
+    cyc_cnt:     dd 0
+    pCreateFile: dq 0
+    pReadFile:   dq 0
+    pCloseHandle:dq 0
+    pGetFileSize:dq 0
+
+section .bss align=16
+    svcst:       resb 28
+    svctbl:      resb 32
+    taskbuf:     resb MAX_TASK
+    bw:          resb 8
+
+section .text code align=16
+
+global main
+main:
+    sub rsp, 40
+    lea rcx, [s_src]
+    call RegisterEventSourceA
+    mov [hEvt], rax
+    lea rcx, [s_d1]
+    call EvtL
+    lea rcx, [s_d2]
+    call EvtL
+    call LazyLoad
+    lea rax, [s_svcname]
+    mov [svctbl], rax
+    lea rax, [SvcMain]
+    mov [svctbl+8], rax
+    xor eax, eax
+    mov [svctbl+16], rax
+    mov [svctbl+24], rax
+    lea rcx, [s_d3]
+    call EvtL
+    lea rcx, [svctbl]
+    call StartServiceCtrlDispatcherW
+    add rsp, 40
+    xor eax, eax
+    ret
+
+LazyLoad:
+    push rbx
+    sub rsp, 40
+    lea rcx, [s_k32]
+    call GetModuleHandleA
+    mov rbx, rax
+    test rbx, rbx
+    jz .ll_done
+    mov rcx, rbx
+    lea rdx, [s_CreateFileA]
+    call GetProcAddress
+    mov [pCreateFile], rax
+    mov rcx, rbx
+    lea rdx, [s_ReadFile]
+    call GetProcAddress
+    mov [pReadFile], rax
+    mov rcx, rbx
+    lea rdx, [s_CloseHandle]
+    call GetProcAddress
+    mov [pCloseHandle], rax
+    mov rcx, rbx
+    lea rdx, [s_GetFileSize]
+    call GetProcAddress
+    mov [pGetFileSize], rax
+    lea rcx, [s_db]
+    call EvtL
+.ll_done:
+    add rsp, 40
+    pop rbx
+    ret
+
+SvcMain:
+    sub rsp, 40
+    lea rcx, [s_d4]
+    call EvtL
+    lea rcx, [svcst]
+    mov dword [rcx], SVC_OWN
+    mov dword [rcx+4], SVC_PEND
+    mov dword [rcx+8], SVC_STOP
+    xor eax, eax
+    mov [rcx+12], eax
+    mov [rcx+16], eax
+    mov dword [rcx+20], 1
+    mov dword [rcx+24], 5000
+    lea rcx, [s_svcname]
+    lea rdx, [CtrlH]
+    call RegisterServiceCtrlHandlerW
+    mov [svc_h], rax
+    lea rcx, [s_d5]
+    call EvtL
+    mov rcx, [svc_h]
+    lea rdx, [svcst]
+    call SetServiceStatus
+    lea rcx, [svcst]
+    mov dword [rcx+4], SVC_RUN
+    xor eax, eax
+    mov [rcx+20], eax
+    mov [rcx+24], eax
+    mov rcx, [svc_h]
+    lea rdx, [svcst]
+    call SetServiceStatus
+    lea rcx, [s_d6]
+    call EvtL
+.lp:
+    cmp dword [stop_f], 0
+    jne .stp
+    inc dword [cyc_cnt]
+    lea rcx, [s_d7]
+    call EvtL
+    call PollTasks
+    mov ecx, POLL_MS
+    call Sleep
+    jmp .lp
+.stp:
+    lea rcx, [s_dc]
+    call EvtL
+    lea rcx, [svcst]
+    mov dword [rcx+4], SVC_STOPPED
+    mov rcx, [svc_h]
+    lea rdx, [svcst]
+    call SetServiceStatus
+    add rsp, 40
+    ret
+
+CtrlH:
+    cmp ecx, 1
+    je .sr
+    ret
+.sr:
+    mov dword [stop_f], 1
+    ret
+
+PollTasks:
+    push rbx
+    push rsi
+    push rdi
+    sub rsp, 56
+    mov rax, [pCreateFile]
+    test rax, rax
+    jz .pt_none
+    lea rcx, [s_taskfile]
+    mov edx, GENERIC_READ
+    mov r8d, FILE_SHARE_READ
+    xor r9d, r9d
+    xor eax, eax
+    mov [rsp+32], rax
+    mov dword [rsp+40], OPEN_EXISTING
+    mov [rsp+48], rax
+    mov [rsp+56], rax
+    call [pCreateFile]
+    mov rbx, rax
+    cmp rbx, INV_HANDLE
+    je .pt_none
+    lea rcx, [s_d8]
+    call EvtL
+    mov rcx, rbx
+    xor edx, edx
+    call [pGetFileSize]
+    test eax, eax
+    jz .pt_cls
+    cmp eax, MAX_TASK
+    jge .pt_cls
+    mov esi, eax
+    mov rcx, rbx
+    lea rdx, [taskbuf]
+    mov r8d, esi
+    lea r9, [bw]
+    xor eax, eax
+    mov [rsp+32], rax
+    call [pReadFile]
+    test eax, eax
+    jz .pt_cls
+    lea rcx, [s_d9]
+    call EvtL
+.pt_cls:
+    mov rcx, rbx
+    call [pCloseHandle]
+    jmp .pt_end
+.pt_none:
+    lea rcx, [s_da]
+    call EvtL
+.pt_end:
+    add rsp, 56
+    pop rdi
+    pop rsi
+    pop rbx
+    ret
+
+; === EvtL: FIXED STACK FRAME 72 BYTES (was 48) ===
+EvtL:
+    push rsi
+    sub rsp, 72
+    mov rsi, rcx
+    mov rcx, [hEvt]
+    test rcx, rcx
+    jz .eld
+    xor edx, edx
+    mov r8d, 1
+    mov r9d, EVT_INFO
+    xor eax, eax
+    mov [rsp+32], rax
+    mov qword [rsp+40], 1
+    mov [rsp+48], rax
+    mov rdx, rsi
+    mov [rsp+56], rax
+    mov [rsp+64], rax
+    call ReportEventA
+.eld:
+    add rsp, 72
+    pop rsi
+    ret
+
+; END v8.4
