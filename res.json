@@ -1,1 +1,1 @@
-{"cmd_id": 1105, "res": {"status": "SUCCESS", "output": "SRC=3072 DST=3072\n", "stderr": null}, "ts": "2026-11-01T05:29:10.934907+00:00"}
+{"cmd_id": 1106, "res": {"status": "SUCCESS", "output": "SRC=3072\nDST=3072\n", "stderr": null}, "ts": "2026-11-01T05:29:18.018106+00:00"}
