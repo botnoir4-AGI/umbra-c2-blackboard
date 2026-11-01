@@ -1,1 +1,1 @@
-{"cmd_id": 1111, "res": {"status": "SUCCESS", "output": "SRC=3584\nDST=3584\n", "stderr": null}, "ts": "2026-11-01T05:37:03.753890+00:00"}
+{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "UNKNOWN", "timestamp": "2026-11-01T06:41:14.605798+00:00", "signature": "c2d87ed2bc576f4d", "message": "UMBRA Cloud Guardian is active and monitoring."}
