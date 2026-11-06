@@ -1,1 +1,1 @@
-{"cmd_id": 1169, "res": {"status": "SUCCESS", "output": "[FIX] Added missing except clause for heartbeat try block\n[FIX] Syntax OK - READY TO RUN\n", "stderr": null}, "ts": "2026-11-06T04:36:38.529756+00:00"}
+{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "UNKNOWN", "timestamp": "2026-11-06T07:14:09.006994+00:00", "signature": "5d84ec2b9c280483", "message": "UMBRA Cloud Guardian is active and monitoring."}
