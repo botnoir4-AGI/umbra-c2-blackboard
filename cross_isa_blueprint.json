@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "description": "Portability specifications for ARM64 and RISC-V architectures",
+  "created": "2026-11-06T07:31:53",
+  "current_state": "x86-64 only (482B verified on NUC silicon)",
+  "target_architectures": {
+    "ARM64_AARCH64": {
+      "calling_convention": "AAPCS64 (x0-x7 args, x0 return)",
+      "ABI_trampoline": "No trampoline needed if native AAPCS64 build",
+      "equivalent_opcodes_mapping": {
+        "GUARD_OPEN": "AND W0, W0, #0x3F; CMP W0, #0x3F; CSET W0, EQ; RET",
+        "APPLICABLE": "Equivalent bit-test sequence using TBZ/TBNZ instructions",
+        "GENESIS_STUB": "MMAP via SVC #0 (Linux) or equivalent platform syscall"
+      },
+      "estimated_size": "~520 bytes (ARM instructions are fixed 4B vs variable x86)",
+      "target_devices": "Raspberry Pi 4/5, Android phones (native), Apple Silicon (jailbroken)",
+      "verification_required": "Full 94-test suite ported to ARM64 test harness"
+    },
+    "RISCV_64": {
+      "calling_convention": "RISC-V LP64 (a0-a7 args, a0 return)",
+      "ABI_trampoline": "3-byte adapter: MV A0, A0 (nop-equivalent for alignment)",
+      "equivalent_opcodes_mapping": {
+        "GUARD_OPEN": "ANDI A0, A0, 0x3F; LI T0, 0x3F; BEQ A0, T0, pass; LI A0, 0; RET",
+        "GENESIS_STUB": "MMAP via ECALL (syscall number in A7)"
+      },
+      "estimated_size": "~580 bytes (fixed 4B instructions, more verbose than x86)",
+      "target_devices": "SiFive boards, ESP32-C series (future), open-hardware platforms",
+      "verification_required": "RISC-V simulator test + real hardware validation"
+    }
+  },
+  "portability_strategy": {
+    "approach": "Semantic equivalence, NOT instruction-level translation",
+    "rationale": "Direct x86\u2192ARM transpilation produces bloated, inefficient code. Rewrite from functional spec preserves intent.",
+    "shared_abstraction": "All ISAs implement same 7 primitives (GUARD_OPEN through GENESIS_STUB) with identical INPUT/OUTPUT contracts",
+    "test_suite_portability": "Test harness abstracts ISA differences. Same 94 logical tests, different execution backends."
+  },
+  "implementation_priority": "ARM64 first (largest device ecosystem). RISC-V second (strategic open-hardware positioning).",
+  "implementation_status": "BLUEPRINT COMPLETE. Awaiting target hardware access for verification."
+}
