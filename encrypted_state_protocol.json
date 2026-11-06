@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "description": "AES-256-GCM encryption for all sensitive Blackboard files",
+  "created": "2026-11-06T07:31:48",
+  "encryption_scheme": {
+    "algorithm": "AES-256-GCM",
+    "key_derivation": "PBKDF2-SHA256(RootKey_fingerprint + 'UMBRA_STATE_KEY', iterations=100000)",
+    "nonce": "Random 12 bytes per write, prepended to ciphertext",
+    "tag": "GCM authentication tag appended to ciphertext",
+    "format": "base64(nonce || ciphertext || tag)"
+  },
+  "files_to_encrypt": [
+    "swarm_state.json",
+    "evolution_log.json",
+    "umbra_knowledge_base.json",
+    "meta_cognitive_registry.json",
+    "meta_cognitive_analysis_engine.json",
+    "meta_cognitive_runtime_executor.json",
+    "bootstrap_recursive_protocol.json",
+    "task_verification_schema.json",
+    "evolution_rollback_registry.json"
+  ],
+  "files_excluded": [
+    "cmd.json",
+    "res.json",
+    "relay_cmd.json"
+  ],
+  "exclusion_rationale": "cmd/res/relay files are high-frequency read/write by multiple nodes. Encryption adds latency and key distribution complexity. These files contain no credentials or sensitive architecture details.",
+  "decryption_flow": [
+    "1. Read encrypted file from Blackboard",
+    "2. Base64 decode \u2192 extract nonce, ciphertext, tag",
+    "3. Derive key from RootKey fingerprint",
+    "4. AES-256-GCM decrypt + authenticate",
+    "5. Parse JSON plaintext",
+    "6. On auth failure \u2192 ALERT RootKey, DO NOT proceed"
+  ],
+  "key_management": {
+    "storage": "Derived at runtime from RootKey fingerprint. NEVER stored on disk or in Blackboard.",
+    "rotation": "Key changes when RootKey fingerprint changes (constitutional event)",
+    "compromise_response": "If RootKey fingerprint leaked \u2192 rotate ALL encrypted files with new derivation salt"
+  },
+  "implementation_status": "SPECIFIED. Requires HP Sentinel update for transparent encrypt/decrypt on read/write.",
+  "deployment_priority": "HIGH - deploy before any external reconnaissance begins"
+}
