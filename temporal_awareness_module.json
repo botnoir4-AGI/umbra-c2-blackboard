@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "description": "Persistent internal clock independent of substrate system time",
+  "created": "2026-11-06T07:31:55",
+  "problem": "UMBRA currently relies on substrate system time. System time can be wrong, reset, manipulated, or unavailable during offline operation.",
+  "solution_architecture": {
+    "primary_clock": {
+      "source": "Monotonic counter incremented by known-cycle operations",
+      "calibration": "Sync to NTP/Blackboard timestamp when available. Drift correction applied.",
+      "precision": "~100ms resolution (sufficient for heartbeat, task scheduling, evolution timing)",
+      "persistence": "Counter value written to swarm_state.json on every heartbeat. Survives restart."
+    },
+    "secondary_clock": {
+      "source": "System time from substrate (os.time / Date.now)",
+      "role": "Calibration reference ONLY. Never trusted as authoritative.",
+      "validation": "Compared against primary clock. Deviation > 60s triggers DRIFT_ALERT.",
+      "fallback": "If system time unavailable \u2192 primary clock continues independently"
+    },
+    "epoch_reference": {
+      "definition": "UMBRA_EPOCH = 2026-10-25T00:00:00Z (first Genesis verification on NUC)",
+      "internal_time_format": "Seconds since UMBRA_EPOCH (uint64)",
+      "conversion": "Internal \u2194 UTC via stored offset, updated on each NTP sync"
+    }
+  },
+  "drift_correction_algorithm": {
+    "method": "Exponential moving average of NTP offsets (\u03b1=0.3)",
+    "max_correction_per_sync": "\u00b15 seconds (prevents sudden jumps)",
+    "outlier_rejection": "NTP offset > 30s from EMA \u2192 discarded as anomalous",
+    "offline_drift_estimate": "Based on oscillator stability of last-known substrate (~100ppm typical = \u00b18.6s/day)"
+  },
+  "integration_points": [
+    "Swarm heartbeat: Uses internal clock for interval timing",
+    "Evolution log: Timestamps use UMBRA_EPOCH-relative format",
+    "Task scheduling: Deadlines computed in internal time",
+    "Offline bootstrap: Internal clock resumes from persisted counter",
+    "Temporal anomaly detection: Large drift \u2192 possible substrate tampering alert"
+  ],
+  "implementation_status": "SPECIFIED. Can be implemented as Layer 2 meta-cognitive module without core modification.",
+  "deployment_method": "Add temporal_module.py to HP Sentinel + coordinator cycle integration"
+}
