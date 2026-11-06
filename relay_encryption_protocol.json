@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "description": "End-to-end encryption for UDP relay commands between NUC and HP",
+  "created": "2026-11-06T07:31:50",
+  "threat_model": "Local network sniffing can intercept UDP packets containing relay commands (target IPs, ports, actions)",
+  "encryption_scheme": {
+    "algorithm": "ChaCha20-Poly1305",
+    "rationale": "Lighter than AES-GCM for constrained devices (Termux/Android). No hardware AES dependency. Constant-time implementation prevents timing attacks.",
+    "key_derivation": "SHA256(RootKey_fingerprint + 'UMBRA_RELAY_KEY' + date_stamp)",
+    "key_rotation": "Daily automatic rotation via date_stamp component",
+    "nonce": "Monotonic counter (8 bytes) + random (4 bytes), prevents replay",
+    "format": "base64(counter || nonce_random || ciphertext || tag)"
+  },
+  "packet_structure": {
+    "header": "4 bytes magic (0x554D4252 = 'UMBR') + 1 byte version + 8 byte counter",
+    "encrypted_payload": "ChaCha20-Poly1305(JSON command)",
+    "total_overhead": "29 bytes (acceptable for UDP < 1400 MTU)"
+  },
+  "replay_protection": {
+    "mechanism": "Monotonic counter per sender. Receiver tracks last accepted counter per source IP.",
+    "window": "Accept counter > last_accepted AND counter < last_accepted + 100",
+    "on_replay_detected": "DROP packet + log alert to swarm_state.json alerts array"
+  },
+  "backward_compatibility": {
+    "transition_period": "HP Sentinel accepts BOTH encrypted and plaintext for 7 days after deployment",
+    "detection": "Magic header check. If absent \u2192 treat as legacy plaintext",
+    "deprecation": "After transition period, plaintext packets REJECTED"
+  },
+  "implementation_status": "SPECIFIED. Requires sv4_final.py update on HP.",
+  "deployment_dependency": "Must coordinate with HP Sentinel update (cannot be BB-only)"
+}
