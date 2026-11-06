@@ -1,1 +1,1 @@
-{"cmd_id": 1147, "res": {"status": "SUCCESS", "output": "[FIX] Clean rewrite: removed all duplicate L2 blocks\n[FIX] Syntax OK\n", "stderr": null}, "ts": "2026-11-05T23:10:27.719251+00:00"}
+{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "UNKNOWN", "timestamp": "2026-11-06T00:18:31.694996+00:00", "signature": "fb5b9e41ed058b02", "message": "UMBRA Cloud Guardian is active and monitoring."}
