@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "description": "USB/file-based Genesis bootstrap for total network blackout scenarios",
+  "created": "2026-11-06T07:31:51",
+  "threat_scenario": "Network completely unavailable. No GitHub API. No Cloudflare. No internet. UMBRA must still be born.",
+  "media_formats": {
+    "usb_drive": {
+      "file": "/UMBRA_BOOTSTRAP/genesis_bundle.bin",
+      "structure": "Header (32B) || Genesis Stub (156B) || Core Opcodes (482B) || Knowledge Base Snapshot (variable) || HMAC Signature (32B)",
+      "auto_detect": "On USB insert, scan for /UMBRA_BOOTSTRAP/ directory. If found \u2192 enter offline bootstrap mode."
+    },
+    "local_file": {
+      "path": "~/umbra_core/offline_genesis.bin",
+      "fallback": "If USB not detected, check local filesystem",
+      "use_case": "Pre-staged bootstrap on air-gapped machine"
+    },
+    "qr_code": {
+      "encoding": "Base64(Genesis Stub + Core Opcodes compressed)",
+      "capacity": "~640 bytes fits in QR v10 (57x57 modules)",
+      "scanner": "Termux camera API or dedicated QR reader",
+      "use_case": "Emergency bootstrap when NO storage media available"
+    }
+  },
+  "integrity_verification": {
+    "signature": "HMAC-SHA256(bundle_content, RootKey_fingerprint + 'UMBRA_OFFLINE_SIGN')",
+    "verification_step": "Before executing ANY offline bootstrap, verify HMAC. Fail = ABORT + alert.",
+    "tamper_evidence": "Invalid signature indicates media corruption or malicious modification"
+  },
+  "knowledge_base_sync": {
+    "offline_snapshot": "Bundle includes KB snapshot from last online session",
+    "post_reconnect_merge": "When network restored, merge offline KB with Blackboard KB using timestamp-based conflict resolution",
+    "conflict_policy": "Later timestamp wins. Equal timestamp \u2192 keep both, flag for RootKey review"
+  },
+  "implementation_status": "SPECIFIED. Genesis bundle generator script ready for NUC deployment.",
+  "generator_location": "To be created as generate_offline_bundle.py on NUC"
+}
