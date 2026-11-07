@@ -1,1 +1,1 @@
-{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "OFFLINE", "timestamp": "2026-11-06T20:55:47.601763+00:00", "signature": "91fdf03ac002540a", "message": "UMBRA Cloud Guardian is active and monitoring."}
+{"cmd_id": 1172, "res": {"status": "SUCCESS", "result": {"lookup_status": "INITIATED", "target": "+6281321351610", "wa_session": "NOT_FOUND", "exec_time": 1794012104}}, "ts": "2026-11-07T00:41:44.174965+00:00"}
