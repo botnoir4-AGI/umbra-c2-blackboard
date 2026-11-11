@@ -1,1 +1,1 @@
-{"cmd_id": 1188, "res": {"status": "SUCCESS", "output": "[COG-INTEGRATE] Wired before SYS3\n[COG-INTEGRATE] Syntax OK\n", "stderr": null}, "ts": "2026-11-11T07:30:50.156633+00:00"}
+{"cmd_id": 1189, "res": {"status": "SUCCESS", "bytes": 3812}, "ts": "2026-11-11T07:52:13.637488+00:00"}
