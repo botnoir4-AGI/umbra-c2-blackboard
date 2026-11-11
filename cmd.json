@@ -1,1 +1,1 @@
-{"cmd_id": 1254, "cmd": "file_read", "params": {"path": "C:\\UMBRA_CORE\\SISF\\brain\\precision_report.txt"}, "status": "pending"}
+{"cmd_id": 1255, "cmd": "python_inline", "params": {"code": "import yara,glob;fs=sorted(glob.glob('C:/UMBRA_CORE/countermeasures/curated_yara/*.yar'));print('n=',len(fs));print(open(fs[0]).read());yara.compile(filepath=fs[0]);print('COMPILE OK')"}, "status": "pending"}
