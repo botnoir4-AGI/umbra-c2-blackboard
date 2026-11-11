@@ -1,1 +1,1 @@
-{"cmd_id": 1237, "res": {"status": "SUCCESS", "output": "launched\n", "stderr": null}, "ts": "2026-11-11T13:00:14.380893+00:00"}
+{"cmd_id": 1238, "res": {"status": "SUCCESS", "output": "=== REAL EXECUTION REPORT 2026-11-11T20:00:16.789368 ===\n[YARA] {\"engine\": \"yara\", \"available\": true, \"tp\": 0, \"fp\": 0, \"tested\": 2118}\n[SURICATA] {\"engine\": \"suricata\", \"available\": false}\n[FIREWALL] {\"engine\": \"firewall\", \"available\": true, \"actions\": []}\n", "stderr": null}, "ts": "2026-11-11T13:02:09.599974+00:00"}
