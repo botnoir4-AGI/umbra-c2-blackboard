@@ -1,1 +1,1 @@
-{"cmd_id": 1240, "cmd": "file_read", "params": {"path": "C:\\UMBRA_CORE\\SISF\\brain\\real_exec_report.txt"}, "status": "pending"}
+{"cmd_id": 1241, "cmd": "python_inline", "params": {"code": "import sys;sys.path.insert(0,r'C:\\UMBRA_CORE\\SISF');import real_execute as R;c=R.build_corpus();print('corpus entries:',len(c));print('samples:',[(l,d[:60]) for l,d in c[:4]]);import json;l2=R._load(R.BRAIN/'l2_state.json',{});print('L2 tp/fp/source:',l2.get('true_positives'),l2.get('false_positives'),l2.get('feedback_source'))"}, "status": "pending"}
