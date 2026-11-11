@@ -1,1 +1,1 @@
-{"cmd_id": 1252, "res": {"status": "SUCCESS", "content": "rule nshe_T1078_001_20cdd75a {\n  meta:\n    ttp = +ttp+\n  strings:\n    $a = { 46 61 69 6c 65 64 20 70 61 73 73 77 6f 72 64 20 66 6f 72 20 }\n  condition:\n    $a\n}\n", "size": 169}, "ts": "2026-11-11T13:25:22.775482+00:00"}
+{"cmd_id": 1253, "res": {"status": "SUCCESS", "output": "precision v2 run\n", "stderr": null}, "ts": "2026-11-11T13:26:40.293951+00:00"}
