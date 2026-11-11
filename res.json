@@ -1,1 +1,1 @@
-{"cmd_id": 1251, "res": {"status": "ERROR", "msg": "C:/UMBRA_CORE/countermeasures/curated_yara\\nshe_T1078_001_20cdd75a.yar(3): syntax error, unexpected '+'", "stderr": ""}, "ts": "2026-11-11T13:24:16.153438+00:00"}
+{"cmd_id": 1252, "res": {"status": "SUCCESS", "content": "rule nshe_T1078_001_20cdd75a {\n  meta:\n    ttp = +ttp+\n  strings:\n    $a = { 46 61 69 6c 65 64 20 70 61 73 73 77 6f 72 64 20 66 6f 72 20 }\n  condition:\n    $a\n}\n", "size": 169}, "ts": "2026-11-11T13:25:22.775482+00:00"}
