@@ -1,1 +1,1 @@
-{"cmd_id": 1216, "res": {"status": "SUCCESS", "output": "Cleaned: 11 -> 11\n  deepen_cross_5 -> target: cross type: learn_threat_intel\n  deepen_domain_5 -> target: domain type: learn_threat_intel\n  deepen_report_10 -> target: report type: learn_threat_intel\n", "stderr": null}, "ts": "2026-11-11T08:59:52.172551+00:00"}
+{"cmd_id": 1217, "res": {"status": "SUCCESS", "output": "Written\n", "stderr": null}, "ts": "2026-11-11T09:00:32.079977+00:00"}
