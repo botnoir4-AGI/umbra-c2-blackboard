@@ -1,1 +1,1 @@
-{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "UNKNOWN", "timestamp": "2026-11-11T22:10:22.731768+00:00", "signature": "ec5195d208b6b0f1", "message": "UMBRA Cloud Guardian is active and monitoring."}
+{"cmd_id": 1263, "res": {"status": "SUCCESS", "output": "honeypot_events.json NOT FOUND\n", "stderr": null}, "ts": "2026-11-11T22:11:35.015871+00:00"}
