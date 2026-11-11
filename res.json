@@ -1,1 +1,1 @@
-{"cmd_id": 1263, "res": {"status": "SUCCESS", "output": "honeypot_events.json NOT FOUND\n", "stderr": null}, "ts": "2026-11-11T22:11:35.015871+00:00"}
+{"cmd_id": 1264, "res": {"status": "SUCCESS", "output": "honeypot files: []\nhoneypot.py NOT FOUND\n", "stderr": null}, "ts": "2026-11-11T22:12:04.625043+00:00"}
