@@ -1,1 +1,1 @@
-{"cmd_id": 1221, "cmd": "file_read", "params": {"path": "C:\\UMBRA_CORE\\SISF\\shadow_l3_engine.py"}, "status": "pending"}
+{"cmd_id": 1222, "cmd": "python_inline", "params": {"code": "\nwith open(r\"C:\\UMBRA_CORE\\SISF\\combat_engine.py\", \"r\", encoding=\"utf-8\") as f:\n    lines = f.readlines()\nfor i, line in enumerate(lines):\n    if \"L2\" in line or \"AUTO_APPROVED\" in line or \"stage_artifacts\" in line:\n        print(\"L\" + str(i+1) + \": \" + line.rstrip())\n"}, "status": "pending"}
