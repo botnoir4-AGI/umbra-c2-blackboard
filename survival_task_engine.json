@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "name": "UMBRA_SURVIVAL_TASK_ENGINE",
+  "finalitas_alignment": "Infrastructure capabilities -> RootKey material survival outputs",
+  "task_categories": [
+    "debt_intelligence",
+    "income_reconnaissance",
+    "threat_documentation",
+    "infrastructure_monetization"
+  ],
+  "priority_ordering": [
+    "threat_documentation",
+    "debt_intelligence",
+    "income_reconnaissance",
+    "infrastructure_monetization"
+  ],
+  "ethical_boundaries": {
+    "never_do": [
+      "Hack creditor systems",
+      "Delete debts illegally",
+      "Harass creditors back"
+    ],
+    "always_do": [
+      "Use legal channels OJK/police/legal aid",
+      "Keep evidence chain intact",
+      "Respect RootKey privacy"
+    ]
+  },
+  "first_task_recommendation": "income_reconnaissance - zero sensitive input required",
+  "implementation_status": "SPEC_DEPLOYED"
+}
