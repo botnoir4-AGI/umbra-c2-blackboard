@@ -1,1 +1,1 @@
-{"cmd_id": 1255, "res": {"status": "ERROR", "msg": "C:/UMBRA_CORE/countermeasures/curated_yara\\nshe_T1078_001_20cdd75a.yar(3): syntax error, unexpected '+'", "stderr": ""}, "ts": "2026-11-11T13:27:16.875822+00:00"}
+{"cmd_id": 1256, "res": {"status": "SUCCESS", "output": "fresh v2 run\n", "stderr": null}, "ts": "2026-11-11T13:28:01.981934+00:00"}
