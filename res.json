@@ -1,1 +1,1 @@
-{"cmd_id": 1256, "res": {"status": "SUCCESS", "output": "fresh v2 run\n", "stderr": null}, "ts": "2026-11-11T13:28:01.981934+00:00"}
+{"cmd_id": 1257, "res": {"status": "SUCCESS", "content": "{\"curated\": 11, \"measure\": {\"available\": true, \"tp\": 20, \"fp\": 0, \"fn\": 0, \"precision\": 1.0, \"rules\": 11, \"corpus\": 20}}", "size": 120}, "ts": "2026-11-11T13:28:30.720980+00:00"}
