@@ -1,1 +1,1 @@
-{"cmd_id": 1246, "res": {"status": "ERROR", "msg": "Not found"}, "ts": "2026-11-11T13:21:33.203382+00:00"}
+{"cmd_id": 1247, "res": {"status": "SUCCESS", "output": "precision v2 launched\n", "stderr": null}, "ts": "2026-11-11T13:22:19.052273+00:00"}
