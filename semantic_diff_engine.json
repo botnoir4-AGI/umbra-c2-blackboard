@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "metrics": [
+    "test_pass_rate",
+    "execution_latency",
+    "kb_retrieval_accuracy",
+    "false_positive_rate",
+    "resource_consumption"
+  ],
+  "anti_narrative_guard": "No measurable metric improvement = NARRATIVE_ONLY tag. Does NOT increment self-mod score.",
+  "implementation_status": "SPEC_DEPLOYED"
+}
