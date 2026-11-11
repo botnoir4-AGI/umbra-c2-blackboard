@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "sensor_inputs": [
+    "WiFi SSID fingerprint",
+    "BT beacon proximity",
+    "Time-of-day",
+    "Movement pattern"
+  ],
+  "inferred_states": [
+    "HOME_SAFE",
+    "TRANSIT",
+    "UNKNOWN_LOCATION",
+    "STATIONARY_OUTSIDE"
+  ],
+  "privacy": "All inference LOCAL. Raw data never leaves device.",
+  "implementation_status": "SPEC_DEPLOYED"
+}
