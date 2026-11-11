@@ -1,1 +1,1 @@
-{"cmd_id": 1249, "res": {"status": "SUCCESS", "content": "{\"curated\": 11, \"measure\": {\"available\": true, \"tp\": 0, \"fp\": 0, \"fn\": 20, \"precision\": 0.0, \"rules\": 0, \"corpus\": 20}}", "size": 119}, "ts": "2026-11-11T13:22:45.879186+00:00"}
+{"cmd_id": 1250, "res": {"status": "ERROR", "msg": "invalid syntax (<string>, line 1)", "stderr": ""}, "ts": "2026-11-11T13:23:47.363625+00:00"}
