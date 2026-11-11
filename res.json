@@ -1,1 +1,1 @@
-{"cmd_id": 1245, "res": {"status": "ERROR", "msg": "(unicode error) 'unicodeescape' codec can't decode bytes in position 78-79: truncated \\UXXXXXXXX escape (<string>, line 1)", "stderr": ""}, "ts": "2026-11-11T13:21:09.962299+00:00"}
+{"cmd_id": 1246, "res": {"status": "ERROR", "msg": "Not found"}, "ts": "2026-11-11T13:21:33.203382+00:00"}
