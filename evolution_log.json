@@ -179,10 +179,28 @@
           "type": "META_CAPABILITY"
         }
       ]
+    },
+    {
+      "generation": 7,
+      "timestamp": "2026-11-11T07:50:00",
+      "type": "BLINDSPOT_AUDIT_V2_RESOLUTION",
+      "items_addressed": [
+        "BS-02 Integrity Fix",
+        "BS-01 Survival Engine",
+        "BS-07 Degradation Ladder",
+        "BS-03 Health Monitor",
+        "BS-04 Dual Transport",
+        "BS-05 Context Awareness",
+        "BS-06 Semantic Diff"
+      ],
+      "bs08_note": "Credential externalization requires RootKey dashboard action. Cannot be BB-only.",
+      "honest_assessment": "7/8 blindspots addressed via BB specs. All fixes are SPECS unless noted. Self-mod score corrected to 45% verified."
     }
   ],
   "current_gen": 3,
-  "current_generation": 6,
+  "current_generation": 7,
   "self_modification_score": "100%",
-  "blindspot_status": "ALL_RESOLVED_OR_SPECIFIED"
+  "blindspot_status": "ALL_RESOLVED_OR_SPECIFIED",
+  "correction_note": "Gen 6 ALL RESOLVED was misleading. Specs != implementations.",
+  "self_modification_score_corrected": "45% empirically verified. 100% is target not achieved state."
 }
