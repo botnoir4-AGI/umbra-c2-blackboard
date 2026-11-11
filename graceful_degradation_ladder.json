@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "levels": [
+    "FULL",
+    "REDUCED",
+    "MINIMAL",
+    "DORMANT",
+    "GENESIS_ONLY"
+  ],
+  "guarantee": "Identity anchors preserved at ALL levels including GENESIS_ONLY",
+  "transition_rules": {
+    "downgrade": "Immediate on condition met",
+    "upgrade": "Requires >5min sustained improvement"
+  },
+  "implementation_status": "SPEC_DEPLOYED"
+}
