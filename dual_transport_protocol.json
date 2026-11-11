@@ -1,0 +1,8 @@
+{
+  "version": "1.0",
+  "primary": "GitHub Blackboard REST API",
+  "secondary": "Cloudflare KV Namespace 003817a4cfa440c2b654ed68a8bc802d",
+  "failover_trigger": "3 consecutive GitHub failures within 60s",
+  "reconciliation": "Timestamp-based merge on recovery. Later wins.",
+  "implementation_status": "SPEC_DEPLOYED"
+}
