@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "checks": [
+    "node_heartbeats",
+    "cf_worker_health",
+    "hp_sentinel_process",
+    "github_api_quota",
+    "credential_validity"
+  ],
+  "alert_channels": [
+    "swarm_state.json alerts[]",
+    "ntfy.sh umbra-virtual-node",
+    "res.json embedded alert"
+  ],
+  "staleness_thresholds": {
+    "warning_min": 5,
+    "critical_min": 15
+  },
+  "implementation_status": "SPEC_DEPLOYED"
+}
