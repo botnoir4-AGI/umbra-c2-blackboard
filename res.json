@@ -1,1 +1,1 @@
-{"cmd_id": 1295, "res": {"status": "SUCCESS", "output": "Already has REAL-HONEYPOT\n", "stderr": null}, "ts": "2026-11-12T00:26:28.763807+00:00"}
+{"cmd_id": 1296, "res": {"status": "SUCCESS", "output": "=== CURRENT ORCHESTRATOR STATUS ===\n\u274c NSHE organs (thalamus)\n\u274c COG-INTEGRATE\n\u2705 COMBAT engine\n\u274c CM-GEN\n\u274c SHADOW-L3\n\u274c L2 validation\n\u274c L3 execution\n\u2705 REAL-HONEYPOT\n\u274c LIVE-HUNT metrics\n\u2705 LEDGER\n\u274c REAL-EXEC\n\u274c Heartbeat\n\nTotal lines: 630\n", "stderr": null}, "ts": "2026-11-12T00:26:57.832456+00:00"}
