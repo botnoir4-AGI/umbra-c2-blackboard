@@ -1,1 +1,1 @@
-{"cmd_id": 1295, "res": {"status": "SUCCESS", "output": "\u2705 COMBAT pipeline injected\n", "stderr": null}, "ts": "2026-11-12T00:26:27.733106+00:00"}
+{"cmd_id": 1295, "res": {"status": "SUCCESS", "output": "Already has REAL-HONEYPOT\n", "stderr": null}, "ts": "2026-11-12T00:26:28.763807+00:00"}
