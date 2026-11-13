@@ -1,1 +1,1 @@
-{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "UNKNOWN", "timestamp": "2026-11-13T07:09:51.497920+00:00", "signature": "5a100e1001f446ed", "message": "UMBRA Cloud Guardian is active and monitoring."}
+{"cmd_id": 1357, "res": {"status": "SUCCESS", "output": "[LEDGER] Published: 118 IPs, 11 countries, 0 events\nmetrics unique: 118 countries: 11 total: 145\n", "stderr": null}, "ts": "2026-11-13T09:37:47.050822+00:00"}
