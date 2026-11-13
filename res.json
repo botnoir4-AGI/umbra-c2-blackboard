@@ -1,1 +1,1 @@
-{"cmd_id": 1356, "res": {"status": "SUCCESS", "output": "OSINT-HUNT already present\nSYNTAX OK\n", "stderr": null}, "ts": "2026-11-13T01:10:45.189169+00:00"}
+{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "UNKNOWN", "timestamp": "2026-11-13T07:09:51.497920+00:00", "signature": "5a100e1001f446ed", "message": "UMBRA Cloud Guardian is active and monitoring."}
