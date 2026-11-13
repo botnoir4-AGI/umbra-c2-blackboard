@@ -1,1 +1,1 @@
-{"cmd_id": 1390, "res": {"status": "SUCCESS", "output": "1. SISF 8017: OPEN\n2. SISF feed error: TimeoutError timed out\n3. TASK MODE: OK | len: 154\n   preview: ```python\ndef add_two_numbers(num1, num2):\n    return num1 + num2\n\n# Example usage:\nresult = add_two\n", "stderr": null}, "ts": "2026-11-13T13:03:06.574699+00:00"}
+{"cmd_id": 1391, "res": {"status": "SUCCESS", "output": "main.py: feed loop not found\nsisf_bridge: timeout 120->300\n", "stderr": null}, "ts": "2026-11-13T13:03:54.599443+00:00"}
