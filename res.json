@@ -1,1 +1,1 @@
-{"cmd_id": 1379, "res": {"status": "SUCCESS", "output": "gemini_feeder.py ports: []\nintelligence_layer.py ports: []\nmain.py bind: ['8019']\n8001 OPEN\n8017 closed\n8019 OPEN\n11434 OPEN\n", "stderr": null}, "ts": "2026-11-13T12:22:26.973007+00:00"}
+{"cmd_id": 1380, "res": {"status": "SUCCESS", "output": "ollama_executor.py ports: ['8019']\nvoyager.py ports: ['8019']\ntest_daemon.py ports: ['8001']\nport 8001: error TimeoutError\nport 8019: error TimeoutError\n", "stderr": null}, "ts": "2026-11-13T12:23:17.003104+00:00"}
