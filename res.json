@@ -1,1 +1,1 @@
-{"cmd_id": 1407, "res": {"status": "SUCCESS", "output": "ERROR: Could not find NSHE thalamus print line\n", "stderr": null}, "ts": "2026-11-14T06:41:23.766864+00:00"}
+{"cmd_id": 1408, "res": {"status": "SUCCESS", "output": "=== Search: NSHE organ printing ===\nL411: print(f\"[NSHE] RCI: {float(rci):.4f} | RIM: {float(rim):.4f}\")\nL413: print(f\"[NSHE] Error: {e}\")\nL418: from nshe_organs import get_organ_status\nL419: organs = get_organ_status()\nL421: print(f\"[NSHE] {organ_name}: {status}\")\n", "stderr": null}, "ts": "2026-11-14T06:41:47.600788+00:00"}
