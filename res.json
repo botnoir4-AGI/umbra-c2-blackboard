@@ -1,1 +1,1 @@
-{"cmd_id": 1419, "res": {"status": "ERROR", "msg": "Unknown cmd: send_email. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-11-15T13:57:54.047697+00:00"}
+{"cmd_id": 1419, "res": {"status": "ERROR", "msg": "Unknown cmd: send_email. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-11-15T13:58:08.897298+00:00"}
