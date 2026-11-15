@@ -1,1 +1,1 @@
-{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "UNKNOWN", "timestamp": "2026-11-15T06:09:37.862768+00:00", "signature": "2dacc7436d36fbbe", "message": "UMBRA Cloud Guardian is active and monitoring."}
+{"cmd_id": 1419, "res": {"status": "ERROR", "msg": "Unknown cmd: send_email. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-11-15T13:57:54.047697+00:00"}
