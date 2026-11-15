@@ -1,1 +1,1 @@
-{"cmd_id": 1429, "res": {"status": "SUCCESS", "result": {"status": "SUCCESS", "node_id": "60de7eb60d356afc", "kv_key": "mesh/node_registry/60de7eb60d356afc"}}, "ts": "2026-11-15T14:14:58.066709+00:00"}
+{"cmd_id": 1430, "res": {"status": "SUCCESS", "result": {"status": "SUCCESS", "msg": "Stress test sent via GH Actions VM"}}, "ts": "2026-11-15T14:22:02.754743+00:00"}
