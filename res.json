@@ -1,1 +1,1 @@
-{"cmd_id": 1420, "res": {"status": "SUCCESS", "result": {"status": "ERROR", "msg": "HTTP Error 403: Forbidden"}}, "ts": "2026-11-15T13:58:22.918927+00:00"}
+{"cmd_id": 1421, "res": {"status": "SUCCESS", "result": {"status": "SUCCESS", "msg": "Email sent via SMTP"}}, "ts": "2026-11-15T13:58:48.716491+00:00"}
