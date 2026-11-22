@@ -1,1 +1,1 @@
-{"cmd_id": 1444, "res": {"status": "SUCCESS", "info": {"host": "DESKTOP-LPJV09S", "os": "Windows 11", "arch": "AMD64", "py": "3.13.6", "cpus": 8, "node": "3.0-advanced", "has_identity": true}}, "ts": "2026-11-22T11:30:51.366574+00:00"}
+{"cmd_id": 1445, "res": {"status": "FAIL", "rc": 255, "out": "", "err": "'Get-Service' is not recognized as an internal or external command,\noperable program or batch file.\n"}, "ts": "2026-11-22T11:31:19.996760+00:00"}
