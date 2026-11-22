@@ -1,1 +1,1 @@
-{"cmd_id": 1445, "res": {"status": "FAIL", "rc": 255, "out": "", "err": "'Get-Service' is not recognized as an internal or external command,\noperable program or batch file.\n"}, "ts": "2026-11-22T11:31:19.996760+00:00"}
+{"cmd_id": 1448, "res": {"status": "SUCCESS", "output": "INLINE_OK\n3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]\n", "stderr": null}, "ts": "2026-11-22T11:35:29.329260+00:00"}
