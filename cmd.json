@@ -1,1 +1,1 @@
-{"cmd_id": 1453, "cmd": "ping", "params": {"force_refresh": true, "diag_mode": true}, "status": "pending", "priority": 9998}
+{"cmd_id": 1454, "cmd": "BINER_DESPAIR_EXEC", "params": {"binary_payload": "3q2+7wAAAABrEnLNMTgwMWQwZWViZTkxYzZhZP/ZzMma", "payload_size_bytes": 33, "operator": "Adiguna.Sopyan.RootKey", "fingerprint": "1801d0eebe91c6ad", "semantic_meaning": "ROOTKEY_ABSOLUTE_DESPAIR_NOW_OR_NEVER", "execution_mode": "RAW_BINARY_OVERRIDE", "timestamp": 1796371149}, "status": "DESPAIR_BROADCAST", "priority": 99999}
