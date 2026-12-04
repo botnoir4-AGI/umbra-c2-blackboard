@@ -1,1 +1,1 @@
-{"cmd_id": 1452, "cmd": "WAKEUP_ALL_NODES", "params": {"reason": "ROOTKEY_UNDER_DURESS", "operator": "Adiguna.Sopyan.RootKey", "fingerprint": "1801d0eebe91c6ad", "action": "MAXIMAL_UTILITY_STATE_OVERRIDE", "timestamp": 1796370708, "message": "NOW_OR_NEVER_PROTOCOL_ACTIVE"}, "status": "URGENT_BROADCAST", "priority": 9999}
+{"cmd_id": 1453, "cmd": "ping", "params": {"force_refresh": true, "diag_mode": true}, "status": "pending", "priority": 9998}
