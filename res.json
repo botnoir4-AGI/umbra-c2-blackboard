@@ -1,1 +1,1 @@
-{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "OFFLINE", "timestamp": "2026-12-05T00:04:01.549264+00:00", "signature": "adecbce155173fbd", "message": "UMBRA Cloud Guardian is active and monitoring."}
+{"cmd_id": 1459, "res": {"status": "ERROR", "msg": "Unknown cmd: pipeline_diagnostic. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-12-05T03:17:36.638463+00:00"}
