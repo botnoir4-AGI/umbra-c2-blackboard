@@ -1,1 +1,1 @@
-{"cmd_id": 1459, "res": {"status": "ERROR", "msg": "Unknown cmd: pipeline_diagnostic. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-12-05T03:17:36.638463+00:00"}
+{"cmd_id": 0, "source": "UMBRA_CLOUD_SYNC_RESET", "status": "READY_FOR_NUC_WRITE", "message": "SHA resynchronized. NUC can now write safely.", "timestamp": "2026-12-05T03:18:26+00:00", "nuc_status": "AWAITING_RESPONSE"}
