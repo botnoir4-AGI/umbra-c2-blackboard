@@ -1,1 +1,1 @@
-{"cmd_id": 1468, "res": {"status": "SUCCESS", "result": {"status": "CHANNEL_MIGRATION_CONFIGURED", "new_write_target": "nuc_res.json", "dual_write": true}}, "ts": "2026-12-05T07:11:29.825708+00:00"}
+{"cmd_id": 1469, "res": {"status": "SUCCESS", "result": {"status": "BINARY_ENGINE_INSTALLED", "path": "C:\\UMBRA_CORE\\binary_engine.py", "size_bytes": 2979, "native_mode": true}}, "ts": "2026-12-05T07:27:22.609793+00:00"}
