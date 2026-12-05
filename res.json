@@ -1,1 +1,1 @@
-{"cmd_id": 1460, "res": {"status": "ERROR", "msg": "Unknown cmd: pipeline_diagnostic. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-12-05T03:18:32.040781+00:00"}
+{"cmd_id": 1461, "res": {"status": "ERROR", "msg": "Unknown cmd: network_and_system_diagnostic. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-12-05T03:20:26.739038+00:00"}
