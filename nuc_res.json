@@ -1,1 +1,1 @@
-{"channel": "NUC_DEDICATED", "purpose": "Exclusive write target for NUC daemon. Eliminates 409 race condition with Cloud Guardian.", "owner": "NUC_DAEMON_ONLY", "created_utc": "2026-12-05T07:10:27+00:00", "last_cmd_id": 0, "status": "INITIALIZED_AWAITING_FIRST_WRITE"}
+{"channel": "NUC_DEDICATED", "cmd_id": 0, "status": "READY_FOR_WRITE", "message": "SHA reset post-CMD1467-409. NUC exclusive write path unblocked.", "timestamp_utc": "2026-12-05T07:11:24+00:00", "migration_status": "AWAITING_DAEMON_CONFIG_UPDATE"}
