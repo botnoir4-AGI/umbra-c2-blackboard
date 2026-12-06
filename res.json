@@ -1,1 +1,1 @@
-{"cmd_id": 1474, "res": {"status": "SUCCESS", "result": {"task": "ENS_DUEDILIGENCE", "commits": "a62ca62 Merge pull request #36 from ensdomains/yoginth/legacy-avatar-security-v2\n", "report": "C:\\UMBRA_CORE\\ens_audit\\immunefi_draft_report.md"}}, "ts": "2026-12-06T06:44:09.969215+00:00"}
+{"cmd_id": 1475, "res": {"status": "SUCCESS", "result": {"task": "ENS_DISCLOSURE_EMAIL", "status": "SENT", "to": "security@ens.domains", "body_chars": 1306}}, "ts": "2026-12-06T07:17:22.441228+00:00"}
