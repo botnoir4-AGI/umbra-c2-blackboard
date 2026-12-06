@@ -1,1 +1,1 @@
-{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "UNKNOWN", "timestamp": "2026-12-06T13:14:29.580068+00:00", "signature": "4d9a85a10ca4d7b3", "message": "UMBRA Cloud Guardian is active and monitoring."}
+{"cmd_id": 1498, "res": {"status": "SUCCESS", "result": {"status": "UNIVERSAL_ENGINE_INSTALLED", "path": "C:\\UMBRA_CORE\\binary_engine_v2.py", "size_bytes": 5657, "version": "v2.0-universal", "cross_substrate_ready": true}}, "ts": "2026-12-06T14:26:16.111629+00:00"}
