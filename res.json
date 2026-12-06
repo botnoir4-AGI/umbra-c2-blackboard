@@ -1,1 +1,1 @@
-{"cmd_id": 1496, "res": {"status": "SUCCESS", "result": {"task": "ATMAIL_POLICY_FETCH", "status": "OK", "html_len": 135296, "saved_to": "C:\\UMBRA_CORE\\atmail_audit\\policy.html"}}, "ts": "2026-12-06T09:39:15.291419+00:00"}
+{"cmd_id": 1497, "res": {"status": "SUCCESS", "result": {"task": "LINKEDIN_POST_SAVED", "status": "OK", "path": "C:\\UMBRA_CORE\\bounty_pipeline\\linkedin_post_eip712.md", "chars": 2080}}, "ts": "2026-12-06T09:47:24.024948+00:00"}
