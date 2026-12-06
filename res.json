@@ -1,1 +1,1 @@
-{"cmd_id": 1485, "res": {"status": "SUCCESS", "result": {"task": "WORKOS_AUDIT_PERSIST", "status": "SAVED"}}, "ts": "2026-12-06T08:22:11.688056+00:00"}
+{"cmd_id": 1486, "res": {"status": "SUCCESS", "result": {"task": "WORKOS_KEY_STORE", "status": "SAVED", "path": "C:\\UMBRA_CORE\\workos_audit\\.env", "key_masked": "sk_test_...LDER"}}, "ts": "2026-12-06T08:47:23.852609+00:00"}
