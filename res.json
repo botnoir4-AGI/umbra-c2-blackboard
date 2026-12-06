@@ -1,1 +1,1 @@
-{"cmd_id": 1495, "res": {"status": "SUCCESS", "result": {"task": "SESSION_PERSIST_AND_NEXT", "state_saved": "C:\\UMBRA_CORE\\bounty_pipeline\\session_state.json", "atmail_dir_ready": "C:\\UMBRA_CORE\\atmail_audit", "policy_fetched": false, "policy_error": "name 'urllib' is not defined"}}, "ts": "2026-12-06T09:37:19.576688+00:00"}
+{"cmd_id": 1496, "res": {"status": "SUCCESS", "result": {"task": "ATMAIL_POLICY_FETCH", "status": "OK", "html_len": 135296, "saved_to": "C:\\UMBRA_CORE\\atmail_audit\\policy.html"}}, "ts": "2026-12-06T09:39:12.101679+00:00"}
