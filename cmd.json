@@ -1,1 +1,1 @@
-{"cmd_id": 1502, "cmd": "cmd", "params": {"command": "start /B python C:\\UMBRA_CORE\\agents\\feromon_agent.py > C:\\UMBRA_CORE\\logs\\feromon_agent.log 2>&1"}, "status": "pending"}
+{"cmd_id": 1503, "cmd": "cmd", "params": {"command": "python C:\\UMBRA_CORE\\agents\\feromon_agent.py"}, "status": "pending"}
