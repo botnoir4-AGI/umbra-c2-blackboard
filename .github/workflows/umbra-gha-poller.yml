@@ -1,0 +1,19 @@
+name: UMBRA GHA Node Poller
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Poll and Execute Deferred Commands
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: python3 scripts/gha_poller.py
