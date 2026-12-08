@@ -1,1 +1,1 @@
-{"cmd_id": 1507, "res": {"status": "OK", "rc": 0, "out": "C:\\Windows\\py.exe\n", "err": ""}, "ts": "2026-12-08T06:30:44.025555+00:00"}
+{"cmd_id": 1508, "res": {"status": "SUCCESS", "result": {"agent_id": "ANT_082975B2", "cycle": "single", "status": "SENSE_ERROR", "detail": "HTTP Error 403: Forbidden"}}, "ts": "2026-12-08T06:31:02.116401+00:00"}
