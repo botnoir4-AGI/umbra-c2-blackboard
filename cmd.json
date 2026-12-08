@@ -1,1 +1,1 @@
-{"cmd_id": 1504, "cmd": "file_read", "params": {"path": "C:/UMBRA_CORE/agents/feromon_agent.py"}, "status": "pending"}
+{"cmd_id": 1505, "cmd": "cmd", "params": {"command": "where python"}, "status": "pending"}
