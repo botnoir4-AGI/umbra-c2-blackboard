@@ -1,1 +1,1 @@
-{"cmd_id": 1512, "cmd": "kv_write", "params": {"key": "cloud_node_test", "value": "CLOUD_ALIVE_1796761178"}, "status": "pending"}
+{"cmd_id": 1513, "cmd": "python_inline", "params": {"code": "import platform, json; print(json.dumps({'node':'GHA_VM_TEST','platform':platform.platform(),'alive':True}))"}, "status": "pending"}
