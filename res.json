@@ -1,1 +1,1 @@
-{"cmd_id": 1508, "res": {"status": "SUCCESS", "result": {"agent_id": "ANT_082975B2", "cycle": "single", "status": "SENSE_ERROR", "detail": "HTTP Error 403: Forbidden"}}, "ts": "2026-12-08T06:31:02.116401+00:00"}
+{"cmd_id": 1509, "res": {"status": "SUCCESS", "result": {"agent_id": "ANT_EC6B257A", "status": "IDLE", "ttl": 0, "intensity": 0}}, "ts": "2026-12-08T06:31:25.929861+00:00"}
