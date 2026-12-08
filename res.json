@@ -1,1 +1,1 @@
-{"cmd_id":1512,"res":{"status":"SUCCESS","key":"cloud_node_test"},"ts":"2026-12-08T20:23:10.493Z","node":"CLOUD"}
+{"cmd_id": 1513, "res": {"status": "SUCCESS", "output": "{\"node\": \"GHA_VM_TEST\", \"platform\": \"Linux-7.0.0-1018-aws-x86_64-with-glibc2.43\", \"alive\": true}\n"}, "ts": "2026-12-08T20:28:42Z", "node": "GHA_VM"}
