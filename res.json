@@ -1,1 +1,1 @@
-{"cmd_id": 1509, "res": {"status": "SUCCESS", "result": {"agent_id": "ANT_EC6B257A", "status": "IDLE", "ttl": 0, "intensity": 0}}, "ts": "2026-12-08T06:31:25.929861+00:00"}
+{"cmd_id": 1510, "res": {"status": "SUCCESS", "output": "{'status': 'deposited', 'cell_id': 'swarm_task_queue', 'value': 47}\n", "stderr": null}, "ts": "2026-12-08T06:35:25.860197+00:00"}
