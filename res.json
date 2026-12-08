@@ -1,1 +1,1 @@
-{"cmd_id": 1501, "res": {"status": "SUCCESS", "bytes": 2282}, "ts": "2026-12-08T06:29:20.058351+00:00"}
+{"cmd_id": 1502, "res": {"status": "FAIL", "rc": 1, "out": "", "err": "The process cannot access the file because it is being used by another process.\n"}, "ts": "2026-12-08T06:29:27.707838+00:00"}
