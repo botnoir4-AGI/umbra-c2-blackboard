@@ -2,10 +2,6 @@ name: UMBRA Feromon Swarm
 on:
   workflow_dispatch:
     inputs:
-      agent_count:
-        description: 'Number of agents to spawn'
-        required: true
-        default: '5'
       cell_id:
         description: 'Feromon cell ID'
         required: true
@@ -23,59 +19,60 @@ jobs:
         agent: [0, 1, 2, 3, 4]
       max-parallel: 5
     steps:
+      - name: Create Agent Script
+        run: |
+          cat > /tmp/feromon_agent.py << 'PYEOF'
+          import requests, os, time, json
+
+          BASE = "https://umbra-swarm-portal.umbra-swarm-portal.workers.dev"
+          CELL = os.environ.get("CELL_ID", "swarm_task_queue")
+          IDX = int(os.environ.get("AGENT_INDEX", "0"))
+          CYCLES = int(os.environ.get("CYCLES", "3"))
+          AGENT_ID = f"ANT_GHA_{IDX:02d}"
+          HEADERS = {"User-Agent": "Mozilla/5.0 UMBRA-GHA/1.0", "Content-Type": "application/json"}
+
+          results = []
+          for c in range(CYCLES):
+              try:
+                  r = requests.get(f"{BASE}/feromon/sense?cell_id={CELL}", headers=HEADERS, timeout=10)
+                  sense = r.json()
+              except Exception as e:
+                  results.append({"cycle": c, "status": "SENSE_ERROR", "error": str(e)})
+                  time.sleep(5)
+                  continue
+
+              if sense.get("action"):
+                  time.sleep(0.5)
+                  try:
+                      d = requests.post(f"{BASE}/feromon/deposit",
+                          json={"cell_id": CELL, "value": 47}, headers=HEADERS, timeout=10)
+                      reinforce = d.json()
+                  except:
+                      reinforce = {"error": "deposit_failed"}
+                  results.append({"cycle": c, "status": "TASK_EXECUTED",
+                      "sense_ttl": sense.get("ttl"), "sense_int": sense.get("intensity"),
+                      "reinforce": reinforce.get("status")})
+              else:
+                  results.append({"cycle": c, "status": "IDLE",
+                      "ttl": sense.get("ttl", 0), "intensity": sense.get("intensity", 0)})
+              time.sleep(3)
+
+          output = {"agent_id": AGENT_ID, "cell": CELL, "cycles_run": CYCLES, "results": results}
+          print(json.dumps(output, indent=2))
+
+          summary = os.environ.get("GITHUB_STEP_SUMMARY", "/tmp/summary.md")
+          with open(summary, "a") as f:
+              f.write(f"## {AGENT_ID}\n")
+              f.write("| Cycle | Status | TTL | INT |\n|-------|--------|-----|-----|\n")
+              for r in results:
+                  f.write(f"| {r['cycle']} | {r['status']} | {r.get('ttl','-')} | {r.get('intensity','-')} |\n")
+          PYEOF
+
       - name: Run Feromon Agent
         env:
           AGENT_INDEX: ${{ matrix.agent }}
           CELL_ID: ${{ github.event.inputs.cell_id }}
           CYCLES: ${{ github.event.inputs.cycles }}
         run: |
-          pip install requests >/dev/null 2>&1
-          python3 -c "
-          import requests, os, time, json
-          
-          BASE = 'https://umbra-swarm-portal.umbra-swarm-portal.workers.dev'
-          CELL = os.environ['CELL_ID']
-          IDX = int(os.environ['AGENT_INDEX'])
-          CYCLES = int(os.environ['CYCLES'])
-          AGENT_ID = f'ANT_GHA_{IDX:02d}'
-          HEADERS = {'User-Agent': 'Mozilla/5.0 UMBRA-GHA/1.0', 'Content-Type': 'application/json'}
-          
-          results = []
-          for c in range(CYCLES):
-              # Sense
-              try:
-                  r = requests.get(f'{BASE}/feromon/sense?cell_id={CELL}', headers=HEADERS, timeout=10)
-                  sense = r.json()
-              except Exception as e:
-                  results.append({'cycle': c, 'status': 'SENSE_ERROR', 'error': str(e)})
-                  time.sleep(5)
-                  continue
-              
-              if sense.get('action'):
-                  # Execute task (simulate)
-                  time.sleep(0.5)
-                  # Reinforce
-                  try:
-                      d = requests.post(f'{BASE}/feromon/deposit', 
-                          json={'cell_id': CELL, 'value': 47}, headers=HEADERS, timeout=10)
-                      reinforce = d.json()
-                  except:
-                      reinforce = {'error': 'deposit_failed'}
-                  results.append({'cycle': c, 'status': 'TASK_EXECUTED', 
-                      'sense': sense, 'reinforce': reinforce})
-              else:
-                  results.append({'cycle': c, 'status': 'IDLE', 
-                      'ttl': sense.get('ttl', 0), 'intensity': sense.get('intensity', 0)})
-              
-              time.sleep(3)  # Inter-cycle delay
-          
-          output = {'agent_id': AGENT_ID, 'cell': CELL, 'cycles_run': CYCLES, 'results': results}
-          print(json.dumps(output, indent=2))
-          
-          # Write summary to GITHUB_STEP_SUMMARY
-          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
-              f.write(f'## {AGENT_ID}\n')
-              f.write(f'| Cycle | Status | TTL | INT |\n|-------|--------|-----|-----|\n')
-              for r in results:
-                  f.write(f"| {r['cycle']} | {r['status']} | {r.get('ttl','-')} | {r.get('intensity','-')} |\n")
-          "
+          pip install requests -q
+          python3 /tmp/feromon_agent.py
