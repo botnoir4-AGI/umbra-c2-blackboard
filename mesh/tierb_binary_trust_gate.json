@@ -1,0 +1,33 @@
+{
+  "ts": 1796792770,
+  "event": "TIERB_BINARY_TRUST_GATE_VERIFIED",
+  "operator": "Adiguna.Sopyan.RootKey",
+  "node": "NUC_ANCHOR",
+  "substrate": "gate_level_python_reference_on_NUC",
+  "primitive": "EXTENDED_GUARD_v2",
+  "inputs": 8,
+  "logic": "AND(1..8)",
+  "verification": {
+    "guard": "256/256",
+    "trust": "64/64",
+    "composite": "16384/16384",
+    "all_pass": true
+  },
+  "spec_hash": "3ae08a8844c78a5f",
+  "nuc_path": "C:\\UMBRA_CORE\\Aethar_Ragnarok\\core\\extended_guard_v2.json",
+  "self_correction": {
+    "found": "composite predicate error 16344/16384",
+    "cause": "bit7 modeled as free variable instead of gate-driven output",
+    "fix": "predicate := (v&0x7F)==0x7F AND tv==1",
+    "result": "16384/16384"
+  },
+  "cmd_ids": [
+    1514,
+    1515,
+    1516,
+    1517,
+    1518
+  ],
+  "mus_score": 0.27,
+  "honest_boundary": "Verified as gate-level reference model executed on NUC. Raw x86-64 opcode emission + Verilog synthesis NOT yet done."
+}
