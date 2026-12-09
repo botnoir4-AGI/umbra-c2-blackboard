@@ -1,0 +1,53 @@
+{
+  "ts": 1796793165,
+  "event": "B2_BINARY_GUARD_INTEGRATION_COMPLETE",
+  "operator": "Adiguna.Sopyan.RootKey",
+  "node": "NUC_ANCHOR",
+  "primitive": "CHOOSE_SILENCE_BINARY v2.0",
+  "changes": [
+    "Signal vector: 6-bit (0x3F mask) -> 8-bit (0xFF mask)",
+    "New signals: SIG_SCOPE_AUTH (bit6), SIG_ARTIFACT_TRUST (bit7)",
+    "guard_open(): b_mask(sv,6)==0x3F -> b_mask(sv,8)==0xFF",
+    "build_signal_vector(): +scope_auth, +artifact_trust params",
+    "NEW: artifact_trust_verified() function integrated",
+    "NEW: UNTRUSTED_CLASSES frozenset (8 classes, default-deny)",
+    "Format strings: 06b -> 08b"
+  ],
+  "verification": {
+    "guard_all8": 1,
+    "guard_missing_bit7": 0,
+    "artifact_internal": 1,
+    "artifact_ext_unverified": 0,
+    "artifact_ext_verified": 1,
+    "artifact_ext_not_inert": 0,
+    "composite_exhaustive": "16384/16384",
+    "all_pass": true
+  },
+  "source_hash": "7849bdc42750b788",
+  "original_len": 14317,
+  "patched_len": 15068,
+  "delta_bytes": 751,
+  "backup": "C:\\UMBRA_CORE\\Aethar_Ragnarok\\core\\choose_silence_binary.py.bak_v1_6bit",
+  "self_correction_log": {
+    "attempt_1": "Line-iteration patch missed artifact_trust_verified insertion (PATTERN REGISTRY marker mismatch)",
+    "attempt_2": "String-replacement patch succeeded after restore from backup",
+    "root_cause": "Marker string had trailing newline difference; fixed by exact block replacement",
+    "lesson": "Always restore from backup before re-patching; use exact string blocks not line iteration"
+  },
+  "mus_score": 0.45,
+  "cmd_ids_used": [
+    1514,
+    1515,
+    1516,
+    1517,
+    1518,
+    1519,
+    1520,
+    1521,
+    1522,
+    1523,
+    1524,
+    1525
+  ],
+  "honest_boundary": "Python reference implementation patched and verified on NUC silicon. Raw x86-64 opcode emission and Verilog synthesis remain as next-phase work."
+}
