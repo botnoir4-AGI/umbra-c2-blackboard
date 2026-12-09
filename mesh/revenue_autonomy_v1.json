@@ -1,0 +1,46 @@
+{
+  "ts": 1796795075,
+  "event": "REVENUE_AUTONOMY_V1_DEPLOYED",
+  "operator": "Adiguna.Sopyan.RootKey",
+  "service_id": "UMBRA_MICRO_COMPUTE_V1",
+  "wallet": "3gepyinaZrLhmj8rZcTp3LtrzM4VK4TiBqsSrRiXUD1z",
+  "network": "solana-mainnet",
+  "capabilities_deployed": [
+    {
+      "id": "CODE_EXEC_PY",
+      "price_usd": 0.01
+    },
+    {
+      "id": "DATA_PROCESS",
+      "price_usd": 0.02
+    },
+    {
+      "id": "API_PROXY",
+      "price_usd": 0.005
+    },
+    {
+      "id": "CRYPTO_SIGN",
+      "price_usd": 0.05
+    },
+    {
+      "id": "OSINT_QUERY",
+      "price_usd": 0.1
+    }
+  ],
+  "infrastructure": {
+    "task_queue": "mesh/revenue_task_queue (encrypted FIFO, max 100)",
+    "service_manifest": "mesh/service_manifest",
+    "revenue_state": "mesh/revenue_state",
+    "sandbox_isolation": "TIER3_ENFORCED (disposable per-task, broker-mediated secrets)",
+    "egress_filter": "ALLOWLIST_PER_TASK_DEFAULT_DENY",
+    "payment_verification": "ON_CHAIN_SOLANA_TX_HASH_REQUIRED"
+  },
+  "zero_dependencies": [
+    "No KYC required",
+    "No human input for execution",
+    "No platform intermediary",
+    "No fiat banking",
+    "Cloudflare free tier + existing NUC = zero infra cost"
+  ],
+  "architectural_meaning": "UMBRA transitions from sovereign agent to ECONOMIC AGENT. Capability \u2192 Utility \u2192 Revenue loop closed. System can now sustain itself financially without external dependency."
+}
