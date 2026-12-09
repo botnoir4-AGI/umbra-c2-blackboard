@@ -1,0 +1,51 @@
+{
+  "ts": 1796794802,
+  "event": "TIER3_COMPLETE",
+  "operator": "Adiguna.Sopyan.RootKey",
+  "components_deployed": [
+    {
+      "name": "Worker Sandbox Isolation",
+      "key": "mesh/sandbox_spec",
+      "mode": "DISPOSABLE_SANDBOX_PER_INTENT",
+      "guarantees": 6
+    },
+    {
+      "name": "Secrets Broker Protocol",
+      "key": "mesh/secrets_broker_spec",
+      "mode": "EPHEMERAL_CAPABILITY_TOKENS",
+      "max_ttl": "300s"
+    },
+    {
+      "name": "Egress Filter",
+      "policy": "ALLOWLIST_PER_INTENT_DEFAULT_DENY",
+      "blocked_patterns": [
+        "ngrok",
+        "serveo",
+        "localtunnel",
+        "pastebin",
+        "transfer.sh"
+      ]
+    },
+    {
+      "name": "Broker Audit Log",
+      "key": "mesh/broker_audit",
+      "retention": "1000 entries FIFO"
+    }
+  ],
+  "isolation_guarantees": [
+    "Worker CANNOT read orchestrator memory",
+    "Worker filesystem restricted to /tmp/umbra_worker_{intent_id}/",
+    "Worker network egress filtered per-intent allowlist",
+    "Worker receives NO long-lived credentials \u2014 only ephemeral scoped tokens",
+    "Worker output validated by artifact_trust_gate BEFORE writeback",
+    "Worker crash does NOT affect orchestrator state"
+  ],
+  "threat_model_mitigated": {
+    "ARTEX_target_side_compromise": "MITIGATED \u2014 worker has no secrets to steal",
+    "credential_theft": "MITIGATED \u2014 ephemeral tokens auto-expire, scoped per-intent",
+    "lateral_movement": "MITIGATED \u2014 egress filter blocks unauthorized destinations",
+    "data_exfiltration": "MITIGATED \u2014 default-deny egress + audit logging",
+    "orchestrator_corruption": "MITIGATED \u2014 sandbox isolation prevents state tampering"
+  },
+  "architectural_meaning": "Mesh now operates with PRODUCTION-GRADE ISOLATION. Worker compromise is contained. Secrets never touch execution context. System survives ARTEX-style counter-attacks."
+}
