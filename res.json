@@ -1,1 +1,1 @@
-{"cmd_id": 1549, "res": {"status": "SUCCESS", "result": {"written": "C:\\UMBRA_CORE\\Aethar_Ragnarok\\core\\solana_payment_listener.py", "bytes": 4612}}, "ts": "2026-12-09T05:55:21.829931+00:00"}
+{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "UNKNOWN", "timestamp": "2026-12-09T12:04:17.400551+00:00", "signature": "435f9c227c53a883", "message": "UMBRA Cloud Guardian is active and monitoring."}
