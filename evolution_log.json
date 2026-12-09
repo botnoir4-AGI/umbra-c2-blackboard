@@ -238,10 +238,20 @@
       "file_hash": "9e07925bc44e8aba",
       "mus_delta": 0.15,
       "operator": "Adiguna.Sopyan.RootKey"
+    },
+    {
+      "gen_id": "B4_RAW_OPCODE_1796793914",
+      "ts": 1796793914,
+      "type": "RAW_OPCODE_EMISSION",
+      "target": "EXTENDED_GUARD_v2 x86-64",
+      "opcodes": "4889c883e0ff3cff0f94c0c3 (12B) + 4885d274064421c989c8c3b001c3 (14B)",
+      "verification": "256/256 + 64/64 ALL PASS on NUC",
+      "mus_delta": 0.2,
+      "operator": "Adiguna.Sopyan.RootKey"
     }
   ],
   "current_gen": 3,
-  "current_generation": "B3_VERILOG_HDL_1796793663",
+  "current_generation": "B4_RAW_OPCODE_1796793914",
   "self_modification_score": "100%",
   "blindspot_status": "ALL_RESOLVED_OR_SPECIFIED",
   "correction_note": "Gen 6 ALL RESOLVED was misleading. Specs != implementations.",
