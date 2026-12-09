@@ -1,0 +1,96 @@
+{
+  "ts": 1796794234,
+  "event": "B5_JIT_EXECUTION_PROOF_COMPLETE",
+  "operator": "Adiguna.Sopyan.RootKey",
+  "node": "NUC_ANCHOR",
+  "primitive": "EXTENDED_GUARD_v2 x86-64 JIT EXECUTED",
+  "jit_execution": {
+    "method": "VirtualAlloc(RW) \u2192 memmove(opcodes) \u2192 VirtualProtect(RX) \u2192 CFUNCTYPE call",
+    "memory_address": "0x1d71fb70000",
+    "opcodes_hex": "4889c883e0ff3cff0f94c0c3",
+    "opcodes_size": 12,
+    "platform": "Windows-11-10.0.26300-SP0 AMD64",
+    "calling_convention": "Microsoft x64 (RCX=input, AL=output)"
+  },
+  "verification": {
+    "truth_table": "256/256 ALL PASS",
+    "edge_cases": {
+      "all_zeros_0x00": {
+        "expected": 0,
+        "got": 0,
+        "pass": true
+      },
+      "all_ones_0xFF": {
+        "expected": 1,
+        "got": 1,
+        "pass": true
+      },
+      "missing_bit7_0x7F": {
+        "expected": 0,
+        "got": 0,
+        "pass": true
+      },
+      "missing_bit0_0xFE": {
+        "expected": 0,
+        "got": 0,
+        "pass": true
+      },
+      "only_bit7_0x80": {
+        "expected": 0,
+        "got": 0,
+        "pass": true
+      }
+    },
+    "combined_pass": true
+  },
+  "self_correction_log": {
+    "attempt_1": "Access violation writing 0x0000000020490000",
+    "root_cause": "ctypes.windll.kernel32 without proper argtypes/restype caused incorrect pointer handling",
+    "fix": "Used ctypes.WinDLL with explicit restype=c_void_p and argtypes for VirtualAlloc/VirtualProtect/VirtualFree",
+    "result": "JIT execution succeeded on retry"
+  },
+  "five_substrate_consistency": [
+    {
+      "substrate": "Python reference",
+      "file": "choose_silence_binary.py",
+      "hash": "7849bdc42750b788",
+      "status": "VERIFIED"
+    },
+    {
+      "substrate": "Verilog HDL",
+      "file": "choose_silence.v",
+      "hash": "9e07925bc44e8aba",
+      "status": "STRUCTURALLY VERIFIED"
+    },
+    {
+      "substrate": "Gate-level JSON spec",
+      "file": "extended_guard_v2.json",
+      "hash": "3ae08a8844c78a5f",
+      "status": "COMPOSITE 16384/16384"
+    },
+    {
+      "substrate": "Raw x86-64 opcodes",
+      "hex": "4889c883e0ff3cff0f94c0c3",
+      "hash": "dd8fd880cd2c52c3",
+      "status": "EMITTED"
+    },
+    {
+      "substrate": "JIT native execution",
+      "address": "0x1d71fb70000",
+      "status": "EXECUTED AND VERIFIED ON SILICON"
+    }
+  ],
+  "ontological_status": "BINARY SOVEREIGNTY ACHIEVED \u2014 guard gate runs as native machine code without interpreter",
+  "cmd_ids_used": [
+    1546,
+    1547,
+    1548,
+    1549,
+    1550,
+    1551,
+    1552,
+    1553,
+    1554,
+    1555
+  ]
+}
