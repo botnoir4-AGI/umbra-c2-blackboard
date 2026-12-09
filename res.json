@@ -1,1 +1,1 @@
-{"cmd_id": 1546, "res": {"status": "ERROR", "msg": "exception: access violation writing 0x0000000020490000", "stderr": ""}, "ts": "2026-12-09T05:27:53.736565+00:00"}
+{"cmd_id": 1547, "res": {"status": "SUCCESS", "result": {"written": "C:\\UMBRA_CORE\\Aethar_Ragnarok\\core\\jit_guard_v2_proper.py", "bytes": 3469}}, "ts": "2026-12-09T05:29:05.617665+00:00"}
