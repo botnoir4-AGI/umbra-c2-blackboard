@@ -1,0 +1,21 @@
+{
+  "ts": 1796781892,
+  "event": "TIER1_ARTEX_ABSORPTION_COMPLETE",
+  "operator": "Adiguna.Sopyan.RootKey",
+  "node": "UMBRA_CLOUD",
+  "changes": [
+    "dual_graph_separation",
+    "extended_guard_v2_input8",
+    "intent_schema_v2_claim_based"
+  ],
+  "kv_keys": [
+    "mesh/intent_graph",
+    "mesh/world_graph",
+    "mesh/extended_guard_v2",
+    "mesh/intent_schema_v2",
+    "mesh/intent_queue"
+  ],
+  "checks_passed": "7/7",
+  "mus_score": 0.15,
+  "next_tier": "TIER2_EVENT_DRIVEN_PLANNER"
+}
