@@ -1,1 +1,1 @@
-{"cmd_id": 1530, "res": {"status": "ERROR", "msg": "[Errno 13] Permission denied: 'C:\\\\UMBRA_CORE\\\\Aethar_Ragnarok\\\\core\\\\choose_silence.v'", "stderr": ""}, "ts": "2026-12-09T05:15:46.760592+00:00"}
+{"cmd_id": 1531, "res": {"status": "SUCCESS", "result": {"src_exists": true, "bak_exists": true, "src_size": 18037, "src_writable": true, "bak_size": 17596, "can_open_write": true}}, "ts": "2026-12-09T05:16:15.935751+00:00"}
