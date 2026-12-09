@@ -258,10 +258,19 @@
       "five_substrates": "Python + Verilog + JSON + Opcodes + JIT ALL CONSISTENT",
       "mus_delta": 0.2,
       "operator": "Adiguna.Sopyan.RootKey"
+    },
+    {
+      "gen_id": "TIER2_AUTONOMY_1796794449",
+      "ts": 1796794449,
+      "type": "ARCHITECTURAL_UPGRADE",
+      "upgrade": "Event-driven planner + HUNGER gradient + Reporter first-class agent",
+      "verification": "7/8 checks pass",
+      "mus_delta": 0.15,
+      "operator": "Adiguna.Sopyan.RootKey"
     }
   ],
   "current_gen": 3,
-  "current_generation": "B5_JIT_SOVEREIGNTY_1796794239",
+  "current_generation": "TIER2_AUTONOMY_1796794449",
   "self_modification_score": "100%",
   "blindspot_status": "ALL_RESOLVED_OR_SPECIFIED",
   "correction_note": "Gen 6 ALL RESOLVED was misleading. Specs != implementations.",
