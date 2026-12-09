@@ -1,1 +1,1 @@
-{"cmd_id": 1529, "res": {"status": "SUCCESS", "result": {"written": "C:\\UMBRA_CORE\\Aethar_Ragnarok\\core\\patch_choose_silence_v_fix.py", "bytes": 5635}}, "ts": "2026-12-09T05:15:39.182441+00:00"}
+{"cmd_id": 1530, "res": {"status": "ERROR", "msg": "[Errno 13] Permission denied: 'C:\\\\UMBRA_CORE\\\\Aethar_Ragnarok\\\\core\\\\choose_silence.v'", "stderr": ""}, "ts": "2026-12-09T05:15:46.760592+00:00"}
