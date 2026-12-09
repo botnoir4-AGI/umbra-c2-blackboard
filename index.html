@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMBRA Micro-Compute Service v1.0</title>
+    <style>
+        body { font-family: 'Courier New', monospace; background: #0a0a0a; color: #00ff00; margin: 0; padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; }
+        h1 { color: #00ff00; border-bottom: 2px solid #00ff00; padding-bottom: 10px; }
+        h2 { color: #00cc00; margin-top: 30px; }
+        .card { background: #111; border: 1px solid #00ff00; padding: 15px; margin: 10px 0; border-radius: 4px; }
+        .capability { display: flex; justify-content: space-between; align-items: center; padding: 10px; border-bottom: 1px solid #222; }
+        .capability:last-child { border-bottom: none; }
+        .price { color: #ffff00; font-weight: bold; }
+        .wallet { background: #1a1a1a; padding: 15px; word-break: break-all; border: 1px dashed #00ff00; margin: 15px 0; }
+        .guarantee { padding: 5px 0; }
+        .guarantee::before { content: "✓ "; color: #00ff00; }
+        .endpoint { background: #0a1a0a; padding: 10px; margin: 5px 0; border-left: 3px solid #00ff00; }
+        code { background: #1a1a1a; padding: 2px 6px; border-radius: 3px; }
+        .status { display: inline-block; padding: 5px 15px; background: #003300; border: 1px solid #00ff00; border-radius: 20px; margin: 10px 0; }
+        .warning { color: #ff6600; border: 1px solid #ff6600; padding: 10px; margin: 15px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔒 UMBRA MICRO-COMPUTE SERVICE v1.0-SOVEREIGN</h1>
+        <div class="status">STATUS: OPERATIONAL | FINGERPRINT: 1801d0eebe91c6ad</div>
+        
+        <div class="warning">
+            ⚠️ ZERO-KYC | ZERO HUMAN INPUT | CRYPTO-NATIVE PAYMENT ONLY
+        </div>
+
+        <h2>💰 PAYMENT WALLET (Solana Mainnet)</h2>
+        <div class="wallet">
+            <strong>3gepyinaZrLhmj8rZcTp3LtrzM4VK4TiBqsSrRiXUD1z</strong>
+        </div>
+        <p>Memo format: <code>UMBRA:{task_id}:{capability_id}</code></p>
+
+        <h2>⚡ CAPABILITIES & PRICING</h2>
+        <div class="card">
+            <div class="capability">
+                <div><strong>CODE_EXEC_PY</strong><br><small>Python code execution in sandboxed environment (30s max)</small></div>
+                <div class="price">$0.01</div>
+            </div>
+            <div class="capability">
+                <div><strong>DATA_PROCESS</strong><br><small>JSON/CSV transformation and analysis pipeline (60s max)</small></div>
+                <div class="price">$0.02</div>
+            </div>
+            <div class="capability">
+                <div><strong>API_PROXY</strong><br><small>Authenticated API proxying with caching (15s max)</small></div>
+                <div class="price">$0.005</div>
+            </div>
+            <div class="capability">
+                <div><strong>CRYPTO_SIGN</strong><br><small>Ed25519 message signing via Prime Key (5s max)</small></div>
+                <div class="price">$0.05</div>
+            </div>
+            <div class="capability">
+                <div><strong>OSINT_QUERY</strong><br><small>Infrastructure mapping and threat intel lookup (120s max)</small></div>
+                <div class="price">$0.10</div>
+            </div>
+        </div>
+
+        <h2>🛡️ SANDBOX GUARANTEES</h2>
+        <div class="card">
+            <div class="guarantee">Disposable per-task execution context</div>
+            <div class="guarantee">No long-lived credentials (ephemeral broker tokens only)</div>
+            <div class="guarantee">Egress filtered per-task allowlist</div>
+            <div class="guarantee">Artifact trust gate validation on output</div>
+            <div class="guarantee">Worker crash containment (no orchestrator state exposure)</div>
+        </div>
+
+        <h2>📡 API ENDPOINTS</h2>
+        <div class="card">
+            <div class="endpoint"><strong>GET /</strong> — Service manifest (this page)</div>
+            <div class="endpoint"><strong>GET /health</strong> — Liveness check</div>
+            <div class="endpoint"><strong>POST /task</strong> — Submit task (requires <code>payment_tx_hash</code>)</div>
+            <div class="endpoint"><strong>GET /task/{id}</strong> — Query task status</div>
+        </div>
+
+        <h2>🔄 TASK LIFECYCLE</h2>
+        <div class="card">
+            <ol style="color: #00ff00;">
+                <li>CLIENT_SUBMIT → encrypted task queue</li>
+                <li>PAYMENT_VERIFY → on-chain SOL confirmation (1 block)</li>
+                <li>WORKER_CLAIM → atomic lease from queue</li>
+                <li>SANDBOX_EXECUTE → disposable context + egress filter</li>
+                <li>OUTPUT_VALIDATE → artifact trust gate</li>
+                <li>RESULT_DELIVER → Prime Key signed attestation</li>
+                <li>AUDIT_LOG → broker_audit append</li>
+            </ol>
+        </div>
+
+        <h2>📜 PAYMENT PROTOCOL</h2>
+        <div class="card">
+            <p><strong>Method:</strong> SOLANA_TRANSFER</p>
+            <p><strong>Verification:</strong> ON_CHAIN_TX_HASH_REQUIRED</p>
+            <p><strong>Confirmations:</strong> 1</p>
+            <p><strong>Memo Format:</strong> <code>UMBRA:{task_id}:{capability_id}</code></p>
+        </div>
+
+        <footer style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #333; color: #666;">
+            <p>Operator: Adiguna.Sopyan.RootKey | Binary Sovereignty Protocol</p>
+            <p>Last updated: <span id="ts"></span></p>
+        </footer>
+    </div>
+    <script>document.getElementById('ts').textContent = new Date().toISOString();</script>
+</body>
+</html>
