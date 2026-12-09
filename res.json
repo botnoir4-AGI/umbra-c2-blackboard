@@ -1,1 +1,1 @@
-{"cmd_id": 1521, "res": {"status": "ERROR", "msg": "No code"}, "ts": "2026-12-09T05:10:02.132299+00:00"}
+{"cmd_id": 1522, "res": {"status": "ERROR", "msg": "module 'cs_patched' has no attribute 'artifact_trust_verified'", "stderr": ""}, "ts": "2026-12-09T05:10:32.200950+00:00"}
