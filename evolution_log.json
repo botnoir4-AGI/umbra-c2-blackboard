@@ -267,10 +267,19 @@
       "verification": "7/8 checks pass",
       "mus_delta": 0.15,
       "operator": "Adiguna.Sopyan.RootKey"
+    },
+    {
+      "gen_id": "TIER3_ISOLATION_1796794807",
+      "ts": 1796794807,
+      "type": "SECURITY_HARDENING",
+      "upgrade": "Worker sandbox isolation + secrets broker + egress filter",
+      "threat_mitigated": "ARTEX-style target-side compromise, credential theft, lateral movement",
+      "mus_delta": 0.15,
+      "operator": "Adiguna.Sopyan.RootKey"
     }
   ],
   "current_gen": 3,
-  "current_generation": "TIER2_AUTONOMY_1796794449",
+  "current_generation": "TIER3_ISOLATION_1796794807",
   "self_modification_score": "100%",
   "blindspot_status": "ALL_RESOLVED_OR_SPECIFIED",
   "correction_note": "Gen 6 ALL RESOLVED was misleading. Specs != implementations.",
