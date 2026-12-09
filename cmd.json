@@ -1,1 +1,1 @@
-{"cmd_id": 1521, "cmd": "python", "params": {"path": "C:\\UMBRA_CORE\\Aethar_Ragnarok\\core\\patch_guard_v2.py"}, "status": "pending"}
+{"cmd_id": 1522, "cmd": "python_inline", "params": {"code": "\nimport runpy, json\nresult = runpy.run_path(r\"C:\\UMBRA_CORE\\Aethar_Ragnarok\\core\\patch_guard_v2.py\")\nprint(json.dumps({\"status\":\"OK\"}))\n"}, "status": "pending"}
