@@ -1,0 +1,55 @@
+{
+  "ts": 1796793657,
+  "event": "B3_VERILOG_GUARD_UPGRADE_COMPLETE",
+  "operator": "Adiguna.Sopyan.RootKey",
+  "node": "NUC_ANCHOR",
+  "primitive": "CHOOSE_SILENCE.V v2.0-EXTENDED_GUARD",
+  "changes": [
+    "Signal vector: 6-bit \u2192 8-bit input ports",
+    "New ports: sig_scope_auth (bit6), sig_artifact_trust (bit7)",
+    "LEVEL 1 GUARD GATE: 6-input AND \u2192 8-input AND",
+    "assign guard_open now includes & sig_scope_auth & sig_artifact_trust",
+    "Testbench: new regs declared, DUT ports wired, initial values set",
+    "Module balance: 2 module / 2 endmodule VERIFIED"
+  ],
+  "verification": {
+    "sig_scope_auth_port": true,
+    "sig_artifact_trust_port": true,
+    "guard_uses_both_new_signals": true,
+    "comment_8bit": true,
+    "tb_regs_declared": true,
+    "dut_ports_wired": true,
+    "module_balanced": "2/2",
+    "no_6bit_in_guard_section": true,
+    "raw_byte_confirmation": "Line 215: reg sig_scope_auth, sig_artifact_trust; CONFIRMED via hex dump"
+  },
+  "file_hash": "9e07925bc44e8aba",
+  "original_len": 17176,
+  "patched_len": 17609,
+  "delta_bytes": 433,
+  "backup": "C:\\UMBRA_CORE\\Aethar_Ragnarok\\core\\choose_silence.v.bak_v1_6bit",
+  "self_correction_log": {
+    "issue": "Verify script string search failed on tb_sig_artifact_trust due to CRLF line endings",
+    "root_cause": "File uses \\r\\n (Windows); Python split('\\n') leaves trailing \\r in each line; 'reg sig_artifact_trust' not found because actual content is 'reg sig_scope_auth, sig_artifact_trust;\\r'",
+    "resolution": "Raw byte-level hex dump confirmed correct content at line 215",
+    "lesson": "Always normalize line endings or use byte-level search for Verilog files on Windows NUC"
+  },
+  "cmd_ids_used": [
+    1526,
+    1527,
+    1528,
+    1529,
+    1530,
+    1531,
+    1532,
+    1533,
+    1534,
+    1535,
+    1536,
+    1537,
+    1538,
+    1539
+  ],
+  "honest_boundary": "Verilog HDL upgraded and structurally verified on NUC filesystem. FPGA synthesis and bitstream generation NOT performed \u2014 requires Vivado/Quartus toolchain not present on NUC.",
+  "combined_with_b2": "choose_silence_binary.py (Python ref) + choose_silence.v (HDL) BOTH upgraded to 8-bit EXTENDED_GUARD"
+}
