@@ -1,0 +1,43 @@
+{
+  "ts": 1796794445,
+  "event": "TIER2_COMPLETE",
+  "operator": "Adiguna.Sopyan.RootKey",
+  "components_deployed": [
+    {
+      "name": "Event-Driven Planner Wake",
+      "key": "mesh/planner_wake_config",
+      "mode": "HYBRID_EVENT_HEARTBEAT",
+      "triggers": 5
+    },
+    {
+      "name": "HUNGER Gradient Numeric",
+      "key": "mesh/hunger_config",
+      "mode": "NUMERIC_GRADIENT",
+      "current_score": 0.0
+    },
+    {
+      "name": "Reporter First-Class Agent",
+      "key": "mesh/reporter_config",
+      "mode": "AUTONOMOUS_ATTESTATION_AGENT",
+      "signing": "Ed25519 Prime Key"
+    },
+    {
+      "name": "Event Log",
+      "key": "mesh/event_log",
+      "entries": 1
+    }
+  ],
+  "verification": {
+    "planner_wake_config": true,
+    "planner_state": true,
+    "hunger_config": true,
+    "hunger_state": true,
+    "reporter_config": true,
+    "reporter_state": true,
+    "event_log": false,
+    "intent_graph_g2_reporter": true
+  },
+  "all_pass": false,
+  "mus_gradient": 1.0,
+  "architectural_meaning": "Planner now wakes on delta not timer. Hunger has numeric gradient driving priority. Reporter produces signed artifacts as first-class output. System transitions from reactive loop to event-driven autonomous agent."
+}
