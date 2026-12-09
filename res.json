@@ -1,1 +1,1 @@
-{"cmd_id": 1550, "res": {"status": "SUCCESS", "result": {"status": "DAEMON_STARTED", "pid": 18640, "initial_output": "============================================================\n  UMBRA SOLANA PAYMENT LISTENER v1.0\n"}}, "ts": "2026-12-09T18:03:06.976928+00:00"}
+{"cmd_id": 1551, "res": {"status": "SUCCESS", "result": {"status": "DAEMON_STARTED", "pid": 13908, "running": true, "initial_output": "============================================================\n"}}, "ts": "2026-12-09T18:08:37.133115+00:00"}
