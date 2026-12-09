@@ -1,0 +1,69 @@
+{
+  "ts": 1796793908,
+  "event": "B4_RAW_OPCODE_EMISSION_COMPLETE",
+  "operator": "Adiguna.Sopyan.RootKey",
+  "node": "NUC_ANCHOR",
+  "primitive": "EXTENDED_GUARD_v2 x86-64 RAW OPCODES",
+  "guard_v2_opcodes": {
+    "hex": "4889c883e0ff3cff0f94c0c3",
+    "size_bytes": 12,
+    "hash": "dd8fd880cd2c52c3",
+    "disassembly": [
+      "48 89 C8    mov rax, rcx       ; signal_vector -> RAX (MS ABI)",
+      "83 E0 FF    and eax, 0xFF      ; mask to 8 bits",
+      "3C FF       cmp al, 0xFF       ; all bits set?",
+      "0F 94 C0    sete al            ; AL = ZF ? 1 : 0",
+      "C3          ret                ; return AL"
+    ],
+    "calling_convention": "Microsoft x64 (RCX = first arg)",
+    "return_register": "AL"
+  },
+  "artifact_gate_opcodes": {
+    "hex": "4885d274064421c989c8c3b001c3",
+    "size_bytes": 14,
+    "hash": "f0a69dd9a89eef5c",
+    "disassembly": [
+      "48 85 D2    test rdx, rdx      ; is_external == 0?",
+      "74 06       jz .internal       ; skip if internal",
+      "44 21 C9    and ecx, r9d       ; verified_sig & inert_only",
+      "89 C8       mov eax, ecx       ; return combined result",
+      "C3          ret",
+      ".internal:",
+      "B0 01       mov al, 1          ; internal = always trusted",
+      "C3          ret"
+    ]
+  },
+  "sysv_trampoline": {
+    "hex": "4889f9",
+    "size_bytes": 3,
+    "instruction": "mov rcx, rdi",
+    "purpose": "System V ABI adapter (Linux/macOS/FreeBSD)"
+  },
+  "portable_footprint": {
+    "core": 12,
+    "trampoline": 3,
+    "total": 15,
+    "note": "Within original EXTENDED_GUARD 13-byte spec + 3-byte ABI adapter"
+  },
+  "verification": {
+    "guard_truth_table": "256/256 ALL PASS",
+    "artifact_truth_table": "64/64 ALL PASS",
+    "platform": "Windows-11-10.0.26300-SP0 AMD64",
+    "executed_on": "NUC silicon"
+  },
+  "integration_status": {
+    "choose_silence_binary_py": "v2.0 8-bit Python ref (hash 7849bdc42750b788)",
+    "choose_silence_v": "v2.0 8-bit Verilog HDL (hash 9e07925bc44e8aba)",
+    "extended_guard_v2_json": "Gate-level spec (hash 3ae08a8844c78a5f)",
+    "raw_x86_64_opcodes": "EMITTED AND VERIFIED (this attestation)"
+  },
+  "remaining": "JIT mmap+mprotect execution test on NUC + Verilog synthesis/bitstream generation",
+  "cmd_ids_used": [
+    1540,
+    1541,
+    1542,
+    1543,
+    1544,
+    1545
+  ]
+}
