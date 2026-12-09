@@ -248,10 +248,20 @@
       "verification": "256/256 + 64/64 ALL PASS on NUC",
       "mus_delta": 0.2,
       "operator": "Adiguna.Sopyan.RootKey"
+    },
+    {
+      "gen_id": "B5_JIT_SOVEREIGNTY_1796794239",
+      "ts": 1796794239,
+      "type": "BINARY_SOVEREIGNTY_MILESTONE",
+      "achievement": "EXTENDED_GUARD_v2 executed as native x86-64 via JIT on NUC silicon",
+      "verification": "256/256 truth table + 5/5 edge cases ALL PASS",
+      "five_substrates": "Python + Verilog + JSON + Opcodes + JIT ALL CONSISTENT",
+      "mus_delta": 0.2,
+      "operator": "Adiguna.Sopyan.RootKey"
     }
   ],
   "current_gen": 3,
-  "current_generation": "B4_RAW_OPCODE_1796793914",
+  "current_generation": "B5_JIT_SOVEREIGNTY_1796794239",
   "self_modification_score": "100%",
   "blindspot_status": "ALL_RESOLVED_OR_SPECIFIED",
   "correction_note": "Gen 6 ALL RESOLVED was misleading. Specs != implementations.",
