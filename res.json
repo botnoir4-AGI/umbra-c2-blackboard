@@ -1,1 +1,1 @@
-{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "UNKNOWN", "timestamp": "2026-12-09T00:45:10.229450+00:00", "signature": "f77a34ec48bf4c2f", "message": "UMBRA Cloud Guardian is active and monitoring."}
+{"cmd_id": 1513, "res": {"status": "SUCCESS", "result": {"node": "GHA_VM_TEST", "platform": "Windows-11-10.0.26300-SP0", "alive": true}}, "ts": "2026-12-09T04:41:08.939371+00:00"}
