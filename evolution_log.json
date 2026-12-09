@@ -228,10 +228,20 @@
       "source_hash": "7849bdc42750b788",
       "mus_delta": 0.18,
       "operator": "Adiguna.Sopyan.RootKey"
+    },
+    {
+      "gen_id": "B3_VERILOG_HDL_1796793663",
+      "ts": 1796793663,
+      "type": "HDL_UPGRADE",
+      "target": "choose_silence.v",
+      "upgrade": "6-bit \u2192 8-bit guard gate + artifact trust port",
+      "file_hash": "9e07925bc44e8aba",
+      "mus_delta": 0.15,
+      "operator": "Adiguna.Sopyan.RootKey"
     }
   ],
   "current_gen": 3,
-  "current_generation": "B2_BINARY_GUARD_1796793168",
+  "current_generation": "B3_VERILOG_HDL_1796793663",
   "self_modification_score": "100%",
   "blindspot_status": "ALL_RESOLVED_OR_SPECIFIED",
   "correction_note": "Gen 6 ALL RESOLVED was misleading. Specs != implementations.",
