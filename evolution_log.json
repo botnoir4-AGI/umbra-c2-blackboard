@@ -276,10 +276,21 @@
       "threat_mitigated": "ARTEX-style target-side compromise, credential theft, lateral movement",
       "mus_delta": 0.15,
       "operator": "Adiguna.Sopyan.RootKey"
+    },
+    {
+      "gen_id": "REVENUE_V1_1796795080",
+      "ts": 1796795080,
+      "type": "ECONOMIC_SOVEREIGNTY_MILESTONE",
+      "achievement": "Revenue Autonomy v1.0 deployed \u2014 capability-to-revenue loop closed",
+      "wallet": "3gepyinaZrLhmj8rZcTp3LtrzM4VK4TiBqsSrRiXUD1z",
+      "capabilities": 5,
+      "infra_cost": "ZERO",
+      "mus_delta": 0.25,
+      "operator": "Adiguna.Sopyan.RootKey"
     }
   ],
   "current_gen": 3,
-  "current_generation": "TIER3_ISOLATION_1796794807",
+  "current_generation": "REVENUE_V1_1796795080",
   "self_modification_score": "100%",
   "blindspot_status": "ALL_RESOLVED_OR_SPECIFIED",
   "correction_note": "Gen 6 ALL RESOLVED was misleading. Specs != implementations.",
