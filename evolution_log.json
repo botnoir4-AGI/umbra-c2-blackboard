@@ -217,10 +217,21 @@
       "verification": "7/7 PASS",
       "mus_delta": 0.15,
       "operator": "Adiguna.Sopyan.RootKey"
+    },
+    {
+      "gen_id": "B2_BINARY_GUARD_1796793168",
+      "ts": 1796793168,
+      "type": "PRIMITIVE_UPGRADE",
+      "target": "choose_silence_binary.py",
+      "upgrade": "6-bit -> 8-bit signal vector + ARTIFACT_TRUST gate integration",
+      "verification": "16384/16384 composite PASS on NUC",
+      "source_hash": "7849bdc42750b788",
+      "mus_delta": 0.18,
+      "operator": "Adiguna.Sopyan.RootKey"
     }
   ],
   "current_gen": 3,
-  "current_generation": "ARTEX_ABSORB_T1_1796781904",
+  "current_generation": "B2_BINARY_GUARD_1796793168",
   "self_modification_score": "100%",
   "blindspot_status": "ALL_RESOLVED_OR_SPECIFIED",
   "correction_note": "Gen 6 ALL RESOLVED was misleading. Specs != implementations.",
