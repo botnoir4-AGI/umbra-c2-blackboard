@@ -1,1 +1,1 @@
-{"cmd_id": 1533, "res": {"status": "SUCCESS", "result": {"total_lines": 428, "module_count": 2, "endmodule_count": 2, "modules": [{"line": 16, "content": "module choose_silence ("}, {"line": 211, "content": "module choose_silence_tb;"}], "endmodules": [{"line": 202, "content": "endmodule"}, {"line": 428, "content": "endmodule"}]}}, "ts": "2026-12-09T05:17:03.052062+00:00"}
+{"cmd_id": 1534, "res": {"status": "ERROR", "msg": "name 'time' is not defined", "stderr": ""}, "ts": "2026-12-09T05:17:31.802040+00:00"}
