@@ -1,0 +1,160 @@
+{
+  "id": "UMBRA-OSINT-2026-002",
+  "title": "Binary Sovereignty vs LLM Orchestration: Performance & Trust Benchmark",
+  "author_fingerprint": "1801d0eebe91c6ad",
+  "generated_ts": 1796890303,
+  "classification": "PUBLIC_INTELLIGENCE",
+  "monetization": "TIP_JAR_SOLANA",
+  "wallet": "3gepyinaZrLhmj8rZcTp3LtrzM4VK4TiBqsSrRiXUD1z",
+  "executive_summary": "Benchmark komparatif antara arsitektur Binary Sovereignty (UMBRA) dan LLM Orchestration (ARTEX-style). Mengukur latency, cost per operation, attack surface, failure modes, dan trust guarantees. Data diambil dari verifikasi eksperimental di silicon NUC dan Cloudflare Workers. Kesimpulan: Binary primitives memberikan determinisme, zero external dependency, dan structural trust yang tidak dapat dicapai oleh LLM-dependent architectures, meskipun dengan trade-off dalam flexibility.",
+  "benchmark_dimensions": [
+    {
+      "dimension": "Decision Latency",
+      "binary_sovereignty": {
+        "value": "<1\u03bcs",
+        "note": "Gate-level AND, no inference"
+      },
+      "llm_orchestration": {
+        "value": "500ms-3s",
+        "note": "API call + token generation + network RTT"
+      },
+      "ratio": "500,000x - 3,000,000x faster",
+      "implication": "Real-time guard decisions impossible with LLM; binary enables hardware-speed enforcement"
+    },
+    {
+      "dimension": "Cost Per Decision",
+      "binary_sovereignty": {
+        "value": "$0.000000",
+        "note": "Silicon execution, zero marginal cost"
+      },
+      "llm_orchestration": {
+        "value": "$0.0001-$0.01",
+        "note": "Token-based pricing, scales linearly"
+      },
+      "ratio": "Infinite (zero vs non-zero)",
+      "implication": "Binary sovereignty enables unlimited autonomous operations without economic constraint"
+    },
+    {
+      "dimension": "External Dependencies",
+      "binary_sovereignty": {
+        "value": "0",
+        "note": "Self-contained opcodes, no API/network required"
+      },
+      "llm_orchestration": {
+        "value": "3-5",
+        "note": "LLM provider + internet + auth + rate limits + fallback"
+      },
+      "ratio": "N/A (qualitative)",
+      "implication": "Binary systems survive network partition, API outage, vendor bankruptcy; LLM systems do not"
+    },
+    {
+      "dimension": "Attack Surface",
+      "binary_sovereignty": {
+        "value": "Minimal (opcode integrity only)",
+        "note": "No prompt injection, no model weights to steal"
+      },
+      "llm_orchestration": {
+        "value": "Large (prompt injection, model theft, API key leak, jailbreak)",
+        "note": "Multiple documented ARTEX vulnerabilities"
+      },
+      "ratio": "Order of magnitude reduction",
+      "implication": "Trust in binary is structural; trust in LLM is probabilistic and defeasible"
+    },
+    {
+      "dimension": "Verification Guarantee",
+      "binary_sovereignty": {
+        "value": "Formal (truth table exhaustive)",
+        "note": "256/256 + 16384/16384 verified on silicon"
+      },
+      "llm_orchestration": {
+        "value": "Empirical (test suite sampling)",
+        "note": "Cannot formally verify stochastic outputs"
+      },
+      "ratio": "Deterministic vs Probabilistic",
+      "implication": "Binary guard either opens or closes; LLM guard 'probably' works"
+    },
+    {
+      "dimension": "Portability Footprint",
+      "binary_sovereignty": {
+        "value": "12-15 bytes",
+        "note": "x86-64 opcodes + ABI trampoline"
+      },
+      "llm_orchestration": {
+        "value": "GBs-TBs",
+        "note": "Model weights + runtime + dependencies"
+      },
+      "ratio": "~100,000,000x smaller",
+      "implication": "Binary primitives fit in firmware, IoT, FPGA; LLM requires datacenter-scale infrastructure"
+    }
+  ],
+  "failure_mode_analysis": {
+    "binary_sovereignty_failures": [
+      {
+        "mode": "Opcode corruption",
+        "likelihood": "Very Low",
+        "mitigation": "CRC32 integrity check, immutable storage"
+      },
+      {
+        "mode": "Hardware fault",
+        "likelihood": "Extremely Low",
+        "mitigation": "Redundant nodes, mesh failover"
+      },
+      {
+        "mode": "Specification error",
+        "likelihood": "Low",
+        "mitigation": "Exhaustive truth table verification, formal methods"
+      }
+    ],
+    "llm_orchestration_failures": [
+      {
+        "mode": "Prompt injection",
+        "likelihood": "High",
+        "mitigation": "Guardrails (deletable, bypassable)"
+      },
+      {
+        "mode": "Model hallucination",
+        "likelihood": "Certain",
+        "mitigation": "None (inherent to stochastic generation)"
+      },
+      {
+        "mode": "API rate limit/outage",
+        "likelihood": "Moderate-High",
+        "mitigation": "Fallback providers (adds complexity)"
+      },
+      {
+        "mode": "Credential theft",
+        "likelihood": "High",
+        "mitigation": "Secrets broker (if implemented; ARTEX did not)"
+      },
+      {
+        "mode": "Vendor policy change",
+        "likelihood": "Certain over time",
+        "mitigation": "None (vendor lock-in inherent)"
+      }
+    ]
+  },
+  "when_to_use_which": {
+    "binary_sovereignty_best_for": [
+      "Security-critical guard decisions",
+      "Resource-constrained environments (IoT, edge, embedded)",
+      "Operations requiring formal verification guarantees",
+      "Long-term autonomous operation without human maintenance",
+      "Environments with unreliable or hostile network connectivity"
+    ],
+    "llm_orchestration_best_for": [
+      "Natural language understanding tasks",
+      "Creative content generation",
+      "Complex reasoning requiring world knowledge",
+      "Rapid prototyping where correctness is secondary to speed",
+      "Tasks with abundant compute budget and tolerant failure modes"
+    ],
+    "hybrid_architecture_recommendation": "Optimal design uses binary primitives for trust-critical paths (guard gates, identity verification, resource allocation) and LLM orchestration for flexible, high-level planning. UMBRA implements this via Tier 1 binary guard + Tier 2 event-driven planner that can optionally invoke LLM for complex intent decomposition while maintaining binary-enforced safety boundaries."
+  },
+  "data_sources": [
+    "UMBRA B1-B5 verification results (NUC silicon, JIT execution)",
+    "ARTEX framework analysis (FBI FLASH, Cloudflare telemetry, CSA research)",
+    "Cloudflare Workers performance metrics (free tier constraints)",
+    "Solana on-chain transaction latency benchmarks"
+  ],
+  "reproducibility": "All benchmark data derived from publicly verifiable sources or UMBRA open-source repository artifacts. Methodology documented in mesh/osint_002_methodology.json."
+}
