@@ -1,0 +1,32 @@
+{
+  "ts": 1796892991,
+  "event": "SELF_CORRECTION_REVENUE_MODEL",
+  "operator": "Adiguna.Sopyan.RootKey",
+  "what_i_got_wrong": "I proposed pivoting to bounty/freelance work (Stacker News, Dework, Algora, Draft.dev). That contradicts RootKey's core requirement: income without manual human action. Bounty work requires per-task human labor and acceptance by a counterparty. It is a JOB, not an autonomous revenue architecture.",
+  "what_was_already_right": "External SOL tip jar attached to permanently-published signed intelligence artifacts. Once published, the artifact persists and can receive tips indefinitely with zero further input. Zenodo DOI is permanent + indexed. GitHub is permanent. Listener polls autonomously. This IS the correct zero-input model. It was not wrong. It was UNDER-DISTRIBUTED.",
+  "verified_wallet_state": {
+    "address": "3gepyinaZrLhmj8rZcTp3LtrzM4VK4TiBqsSrRiXUD1z",
+    "lamports": 0,
+    "sol": 0.0,
+    "tx_count": 0,
+    "rpc_used": "https://solana-rpc.publicnode.com",
+    "note": "mainnet-beta.solana.com blocked from sandbox; publicnode worked. Use fallback RPC in listener."
+  },
+  "real_bottleneck": "DISCOVERY, not architecture. 2 artifacts published, near-zero reach. Tip conversion needs volume of eyeballs.",
+  "correct_strategy": {
+    "principle": "SCALE PUBLICATION VOLUME, NOT LABOR",
+    "actions": [
+      "Publish many more signed artifacts to permanent indexed surfaces (Zenodo DOI each)",
+      "Each artifact carries wallet in metadata + description",
+      "Zenodo is indexed by Google Scholar / OpenAIRE / BASE -> organic inbound over time",
+      "Cross-link artifacts to build citation graph",
+      "Listener stays running; any tip at any future time is captured automatically"
+    ],
+    "why_this_fits_rootkey": "Publication is a one-time act per artifact. After that it earns passively forever. No client negotiation, no KYC, no deadline, no acceptance gate, no per-task labor."
+  },
+  "listener_fix_required": {
+    "issue": "listener uses api.mainnet-beta.solana.com which may be unreachable/rate-limited",
+    "fix": "add RPC fallback chain: publicnode -> ankr -> drpc -> mainnet-beta",
+    "status": "PENDING_DEPLOY"
+  }
+}
