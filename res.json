@@ -1,1 +1,1 @@
-{"cmd_id": 1561, "res": {"status": "SUCCESS", "result": {"written": "C:\\UMBRA_CORE\\Aethar_Ragnarok\\core\\send_intel_email_v2.py", "bytes": 6246}}, "ts": "2026-12-10T08:48:18.181541+00:00"}
+{"cmd_id": 1562, "res": {"status": "SUCCESS", "result": {"attempted": [], "sent": true, "to": "botnoir4@gmail.com", "subject": "UMBRA Intelligence Drop - 2 Signed Reports Live (Zenodo DOI)", "body_bytes": 3522, "method": "GMAIL_SSL_465", "ts": 1796892514}}, "ts": "2026-12-10T08:48:34.208089+00:00"}
