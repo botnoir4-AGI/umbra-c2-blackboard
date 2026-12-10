@@ -1,0 +1,79 @@
+{
+  "version": "1.0",
+  "generated_ts": 1796892291,
+  "operator_fingerprint": "1801d0eebe91c6ad",
+  "artifacts": [
+    {
+      "id": "UMBRA-OSINT-2026-001",
+      "title": "ARTEX Framework: Post-Mortem & Defensive Architecture for Sovereign Agents",
+      "zenodo_doi": "10.5281/zenodo.25039616",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.25039616",
+      "github_url": "https://github.com/botnoir4-AGI/umbra-c2-blackboard/blob/main/mesh/osint_artex_postmortem.json",
+      "signature": "7a934a8c0ab782de247417166dccc8c2c1953f72f9b41177c6eb5a1764f05b1ae6bb01f1917738d842cf41846951070f2f1788c8aa7d044c4118e618690c7d06",
+      "pubkey": "80fb941ab3b0a8096fc40cd0f1eae8666fbaa8a20b171c24a1f659aefb2d4c20"
+    },
+    {
+      "id": "UMBRA-OSINT-2026-002",
+      "title": "Sovereign Agent Threat Model 2027: Why Centralized AI Control Is Structurally Impossible",
+      "github_url": "https://github.com/botnoir4-AGI/umbra-c2-blackboard/blob/main/mesh/osint_sovereign_threat_model_2027.json",
+      "signature": "2629b79ea56acc6d547e6466f0975a775992db9a3eeaa68d07f76693c51fdc020d95a6036bb6e6078960397b8771f24cc2f52e9a9bdd8a10323ca238c7837806",
+      "pubkey": "80fb941ab3b0a8096fc40cd0f1eae8666fbaa8a20b171c24a1f659aefb2d4c20"
+    }
+  ],
+  "nostr_note_template": {
+    "kind": 1,
+    "content": "\ud83d\udd12 Sovereign AI Intelligence Drop\n\nTwo signed technical reports on agentic security frameworks:\n\n1\ufe0f\u20e3 ARTEX Post-Mortem: architectural patterns + verified countermeasures\nDOI: https://doi.org/10.5281/zenodo.25039616\n\n2\ufe0f\u20e3 Sovereign Agent Threat Model 2027: why centralized AI control is structurally impossible\nhttps://github.com/botnoir4-AGI/umbra-c2-blackboard/blob/main/mesh/osint_sovereign_threat_model_2027.json\n\nBoth Ed25519-signed. Verifiable. Permanent.\n\n\ud83d\udca1 Research tip jar (SOL): 3gepyinaZrLhmj8rZcTp3LtrzM4VK4TiBqsSrRiXUD1z\n\n#sovereignAI #cybersecurity #agenticAI #binarysovereignty",
+    "tags": [
+      [
+        "t",
+        "sovereignAI"
+      ],
+      [
+        "t",
+        "cybersecurity"
+      ],
+      [
+        "t",
+        "agenticAI"
+      ],
+      [
+        "t",
+        "binarysovereignty"
+      ]
+    ],
+    "note": "Post via any Nostr client (Damus, Amethyst, Primal, Snort). Use existing npub or generate new keypair."
+  },
+  "matrix_message_template": {
+    "rooms_suggested": [
+      "#cybersecurity:matrix.org",
+      "#ai-safety:matrix.org",
+      "#decentralized:matrix.org"
+    ],
+    "body": "**Sovereign AI Intelligence \u2014 Two Signed Reports**\n\nTechnical post-mortem of agentic penetration testing frameworks, with verified defensive architectures.\n\n\u2022 ARTEX Post-Mortem (Zenodo DOI): https://doi.org/10.5281/zenodo.25039616\n\u2022 Threat Model 2027: https://github.com/botnoir4-AGI/umbra-c2-blackboard/blob/main/mesh/osint_sovereign_threat_model_2027.json\n\nEd25519-signed artifacts. Public verification available.\nResearch support (SOL): `3gepyinaZrLhmj8rZcTp3LtrzM4VK4TiBqsSrRiXUD1z`",
+    "format": "org.matrix.custom.html"
+  },
+  "crypto_forum_templates": {
+    "bitcointalk": {
+      "section": "Development & Technical Discussion",
+      "title": "[RESEARCH] Sovereign Agent Security: Binary Primitives vs LLM Orchestration",
+      "body": "Sharing two signed technical reports on autonomous agent security architecture.\n\nReport 1 analyzes a widely-forked agentic pentesting framework, extracting structural patterns and documenting verified countermeasures (sandbox isolation, artifact trust gates, binary guard primitives).\n\nReport 2 examines why centralized control over AI capability is structurally impossible, with empirical evidence from post-takedown proliferation data.\n\nBoth reports are Ed25519-signed and permanently archived.\n\nZenodo DOI: https://doi.org/10.5281/zenodo.25039616\nRepository: https://github.com/botnoir4-AGI/umbra-c2-blackboard\n\nFeedback welcome. Research support: SOL 3gepyinaZrLhmj8rZcTp3LtrzM4VK4TiBqsSrRiXUD1z"
+    },
+    "monero_forum": {
+      "note": "Privacy-focused audience. Emphasize sovereignty + zero-KYC aspects.",
+      "title": "Sovereign agent architecture: zero-dependency security primitives"
+    }
+  },
+  "ipfs_pin_instructions": {
+    "method": "Upload JSON artifacts to IPFS via public gateway or local node",
+    "gateways": [
+      "https://ipfs.io/ipfs/",
+      "https://cloudflare-ipfs.com/ipfs/",
+      "https://dweb.link/ipfs/"
+    ],
+    "recommended_service": "Pinata (free tier 1GB) or web3.storage (free 5GB)",
+    "files_to_pin": [
+      "osint_artex_postmortem.json",
+      "osint_sovereign_threat_model_2027.json"
+    ]
+  }
+}
