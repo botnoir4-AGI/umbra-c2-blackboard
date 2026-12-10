@@ -1,0 +1,22 @@
+{
+  "ts": 1796890395,
+  "event": "OSINT_PRODUCT_002_PUBLISHED",
+  "artifact_id": "UMBRA-OSINT-2026-002",
+  "title": "Binary Sovereignty vs LLM Orchestration: Performance & Trust Benchmark",
+  "signed_by": "Prime Key (1801d0eebe91c6ad)",
+  "signing_method": "PyNaCl_Ed25519",
+  "signature": "0d13c63b731756e1f845579778490cd27e451a948ca8449fe94fa01f9e80cb0fb02b1768a90011a3f51e11d7cc7557bfdc453a29933038a8fd07521373c03707",
+  "distribution_channels": {
+    "github": {
+      "status": "LIVE",
+      "url": "https://github.com/botnoir4-AGI/umbra-c2-blackboard/blob/main/mesh/osint_binary_vs_llm_benchmark.json"
+    },
+    "cf_kv": {
+      "status": "LIVE",
+      "key": "mesh/osint_product_002"
+    }
+  },
+  "monetization_wallet": "3gepyinaZrLhmj8rZcTp3LtrzM4VK4TiBqsSrRiXUD1z",
+  "operator_fingerprint": "1801d0eebe91c6ad",
+  "portfolio_status": "2 PRODUCTS LIVE (001 ARTEX Post-Mortem + 002 Binary vs LLM Benchmark)"
+}
