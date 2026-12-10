@@ -1,0 +1,92 @@
+{
+  "ts": 1796892716,
+  "operator": "Adiguna.Sopyan.RootKey",
+  "purpose": "Honest assessment of income channels. Separates VERIFIED-OPEN from CLOSED/BANNED.",
+  "CLOSED_DO_NOT_WASTE_TIME": [
+    {
+      "channel": "Bug bounty (Immunefi / HackerOne / Bugcrowd / Google OSS)",
+      "status": "HOSTILE TO AI REPORTS",
+      "evidence": [
+        "Google paused OSS bug bounty Oct 1 2026 due to AI slop flood",
+        "Bugcrowd policy change Mar 10 2026 targeting automated submission pipelines",
+        "Immunefi: submitting AI-generated reports results in BAN",
+        "Cosmos program: submissions must be original work authored by humans"
+      ],
+      "verdict": "SKIP. Reputation risk + ban risk. Not worth it."
+    },
+    {
+      "channel": "DigitalOcean Write for DOnations",
+      "status": "PAUSED",
+      "evidence": [
+        "Site states: paused for new topics, backlog review"
+      ],
+      "verdict": "SKIP for now. Recheck later."
+    },
+    {
+      "channel": "Medium Partner Program",
+      "status": "KYC + payout friction + moderation risk",
+      "verdict": "SKIP."
+    }
+  ],
+  "OPEN_NO_KYC_CRYPTO_NATIVE": [
+    {
+      "channel": "Stacker News (stacker.news)",
+      "kyc": "NONE",
+      "payment": "BTC Lightning, instant",
+      "onboarding": "signup + attach Lightning wallet (Alby / Phoenix / Wallet of Satoshi)",
+      "earning_paths": [
+        "Community bounty posts in ~devs ~bitcoin ~lightning ~tech : 1K-200K sats",
+        "SN repo PR bounties: Good First 20K / Easy 100K / Medium 250K / Med-Hard 500K / Hard 1M sats",
+        "Responsible disclosure bounty: 100K sats minimum"
+      ],
+      "why_fit": "RootKey has real Python/JS/systems skill. Repo issues are public. No identity needed. Sats land in seconds.",
+      "effort_per_task": "30min - 4hr depending on difficulty",
+      "realistic_first_week": "20K-250K sats if 1-3 PRs merged",
+      "priority": 1
+    },
+    {
+      "channel": "Dework (app.dework.xyz)",
+      "kyc": "NONE",
+      "payment": "USDC / DAI / ETH via Gnosis Safe, 20+ chains",
+      "onboarding": "connect Web3 wallet only, no email required",
+      "earning_range": "$50-500 small DAO tasks, $200-2000 dev bounties",
+      "risk": "DAO token payouts can depreciate; prefer USDC-denominated bounties. Volume thinner than 2022 peak.",
+      "priority": 2
+    }
+  ],
+  "OPEN_REQUIRES_KYC_AT_PAYOUT": [
+    {
+      "channel": "Algora (algora.io)",
+      "kyc": "YES at payout (Stripe Connect)",
+      "payment": "USD via Stripe, ~150 countries incl Indonesia, 1-3 business days after merge",
+      "bounty_range": "$50-2500 typical",
+      "public_api": "/api/orgs/{org}/bounties \u2014 scrape live bounties WITHOUT account",
+      "note": "Agent can DISCOVER and PREPARE solutions autonomously. Human only needed for Stripe KYC once.",
+      "priority": 3
+    },
+    {
+      "channel": "Draft.dev writer network",
+      "kyc": "YES (real name, photo, bio published)",
+      "payment": "per article, industry range $200-500",
+      "requirement": "3+ writing samples online, engineering experience",
+      "asset_ready": "Zenodo DOI 10.5281/zenodo.25039616 + LinkedIn post = usable samples",
+      "note": "This is the highest $/hour path but requires identity exposure. RootKey decides.",
+      "priority": 4
+    }
+  ],
+  "HONEST_CONSTRAINT": "No channel produces money without EITHER (a) a human doing KYC once, or (b) actual work being delivered and accepted by a counterparty. The mesh can discover, prepare, draft, and submit. It cannot force someone to pay. Zero-input revenue is a marketing claim, not an engineering reality.",
+  "WHAT_UMBRA_CAN_DO_AUTONOMOUSLY": [
+    "Scrape Algora public API for live bounties (no account needed)",
+    "Scan Stacker News repo issues for difficulty/priority labels",
+    "Draft solution code + PR description for each candidate",
+    "Rank by payout / estimated effort / competition",
+    "Deliver ready-to-submit package to RootKey email",
+    "Monitor Solana wallet for incoming tips (already running)"
+  ],
+  "WHAT_REQUIRES_ROOTKEY": [
+    "One-time account creation (Stacker News / Dework wallet connect / Algora GitHub OAuth)",
+    "Clicking submit on PR or bounty claim",
+    "Stripe KYC if choosing Algora",
+    "Identity exposure decision if choosing Draft.dev"
+  ]
+}
