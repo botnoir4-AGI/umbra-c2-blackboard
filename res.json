@@ -1,1 +1,1 @@
-{"cmd_id": 1551, "res": {"status": "SUCCESS", "result": {"status": "DAEMON_STARTED", "pid": 13908, "running": true, "initial_output": "============================================================\n"}}, "ts": "2026-12-09T18:08:37.133115+00:00"}
+{"cmd_id": 0, "source": "UMBRA_CLOUD_BRAIN", "status": "HEARTBEAT_SUCCESS", "nuc_status": "UNKNOWN", "timestamp": "2026-12-10T03:09:54.762155+00:00", "signature": "84cb612b01f41770", "message": "UMBRA Cloud Guardian is active and monitoring."}
