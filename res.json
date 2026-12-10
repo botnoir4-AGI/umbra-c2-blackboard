@@ -1,1 +1,1 @@
-{"cmd_id": 1562, "res": {"status": "SUCCESS", "result": {"attempted": [], "sent": true, "to": "botnoir4@gmail.com", "subject": "UMBRA Intelligence Drop - 2 Signed Reports Live (Zenodo DOI)", "body_bytes": 3522, "method": "GMAIL_SSL_465", "ts": 1796892514}}, "ts": "2026-12-10T08:48:34.208089+00:00"}
+{"cmd_id": 1563, "res": {"status": "SUCCESS", "result": {"written": "C:\\UMBRA_CORE\\Aethar_Ragnarok\\core\\check_wallet_now.py", "bytes": 1612}}, "ts": "2026-12-10T08:56:07.904799+00:00"}
