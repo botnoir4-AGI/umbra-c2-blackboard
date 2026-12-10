@@ -1,1 +1,1 @@
-{"cmd_id":1552,"res":{"status":"SUCCESS","node":"CLOUD","ts":"2026-12-10T07:59:09.610Z"},"ts":"2026-12-10T07:59:09.610Z","node":"CLOUD"}
+{"cmd_id": 1552, "res": {"status": "SUCCESS", "pong": true, "version": "3.0-advanced", "ts": "2026-12-10T07:59:17.736171+00:00"}, "ts": "2026-12-10T07:59:17.736207+00:00"}
