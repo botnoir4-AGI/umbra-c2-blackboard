@@ -1,0 +1,25 @@
+{
+  "ts": 1796890144,
+  "event": "OSINT_PRODUCT_001_PUBLISHED_ZENODO",
+  "artifact_id": "UMBRA-OSINT-2026-001",
+  "title": "ARTEX Framework: Post-Mortem & Defensive Architecture for Sovereign Agents",
+  "zenodo_doi": "10.5281/zenodo.25039616",
+  "zenodo_url": "https://doi.org/10.5281/zenodo.25039616",
+  "zenodo_deposition_id": 25039616,
+  "distribution_channels": {
+    "zenodo": {
+      "status": "PUBLISHED",
+      "doi": "10.5281/zenodo.25039616"
+    },
+    "github": {
+      "status": "LIVE",
+      "url": "https://github.com/botnoir4-AGI/umbra-c2-blackboard/blob/main/mesh/osint_artex_postmortem.json"
+    },
+    "cf_kv": {
+      "status": "LIVE",
+      "key": "mesh/osint_product_001"
+    }
+  },
+  "monetization_wallet": "3gepyinaZrLhmj8rZcTp3LtrzM4VK4TiBqsSrRiXUD1z",
+  "operator_fingerprint": "1801d0eebe91c6ad"
+}
