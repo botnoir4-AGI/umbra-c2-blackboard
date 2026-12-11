@@ -1,0 +1,24 @@
+{
+  "ts": 1796974464,
+  "event": "OSINT_PRODUCT_003_PUBLISHED_ZENODO",
+  "artifact_id": "UMBRA-OSINT-2026-003",
+  "title": "Binary Stigmergy vs Apache Kafka: Measured Coordination Latency on Commodity Sovereign Hardware",
+  "zenodo_doi": "10.5281/zenodo.25082100",
+  "zenodo_url": "https://doi.org/10.5281/zenodo.25082100",
+  "deposition_id": 25082100,
+  "license": "CC-BY-NC-SA-4.0",
+  "signature": "d25aed931193a68fc85c6d6ec5be46350040dfa09d6159859b387d42d03adc6b000936f088a45cf2afd58691c26607dc01654c25e2fad3c170b9b5c5a07c1c0d",
+  "public_key": "80fb941ab3b0a8096fc40cd0f1eae8666fbaa8a20b171c24a1f659aefb2d4c20",
+  "ip_protection": {
+    "published": "measurement data + methodology + architectural analysis",
+    "withheld": "production impl, platform tuning, failure recovery, full artifact-trust taxonomy",
+    "license_rationale": "CC-BY-NC-SA blocks commercial reuse without permission; attribution required; derivatives must share alike",
+    "priority_claim": "DOI timestamp is permanent, non-backdatable proof of authorship"
+  },
+  "methodology_limitations_disclosed": true,
+  "wallet": "3gepyinaZrLhmj8rZcTp3LtrzM4VK4TiBqsSrRiXUD1z",
+  "portfolio": {
+    "001": "10.5281/zenodo.25039616",
+    "003": "10.5281/zenodo.25082100"
+  }
+}
