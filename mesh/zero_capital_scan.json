@@ -1,0 +1,46 @@
+{
+  "ts": 1796977776,
+  "event": "ZERO_CAPITAL_INCOME_SCAN",
+  "directive": "RootKey has no money. Find income requiring zero upfront capital.",
+  "scanned": {
+    "github_open_bounty_issues": 4979,
+    "opire_reward_mentions": 2062,
+    "stacker_news_difficulty_labels": "confirmed exist: good-first 20k, easy 100k, medium 250k, med-hard 500k, hard 1M sats; priority multipliers 0.5x-3x",
+    "stacker_news_open_labeled_issues": 0
+  },
+  "critical_findings": [
+    {
+      "finding": "Most 'bounty' labeled issues are UNFUNDED",
+      "evidence": "Ikalus1988/MisakaNet #6600 body states explicitly: 'This is a zero-bounty task: $0. A real bounty exists only when someone funds it by commenting /reward'",
+      "implication": "Label 'bounty' != money. Must verify actual /reward funding comment exists."
+    },
+    {
+      "finding": "Stacker News currently has ZERO open issues with difficulty labels",
+      "evidence": "API queries for difficulty:good-first-issue and difficulty:easy both returned empty arrays",
+      "implication": "The sats bounty path I recommended earlier has no available work right now. Do not send RootKey there expecting tasks."
+    },
+    {
+      "finding": "Some bounty aggregator repos are suspicious",
+      "evidence": "zhangjiayang6835-cyber/bounty-plaza reposts tenstorrent/tt-metal issue with personal BTC/ETH/LTC addresses and a 'developer from Cuba' narrative",
+      "implication": "Payment addresses belong to the reposter, not the project. High scam risk. AVOID."
+    },
+    {
+      "finding": "Opire allows anyone to fund any issue, but most remain unfunded",
+      "evidence": "autokey/autokey #1370 is a real bug with clear traceback, but zero comments = no /reward placed",
+      "implication": "Real bugs exist that we could fix, but no money attached yet."
+    }
+  ],
+  "honest_conclusion": "There is no verified zero-capital, zero-human-action income source available right now. Every path requires either (a) upfront capital, (b) human labor + acceptance by counterparty, or (c) waiting for organic discovery. Claiming otherwise would be fabrication.",
+  "what_is_actually_actionable_without_money": [
+    "Fix real unfunded bugs (e.g. autokey #1370 GTK CheckMenuItem.active) to build public track record",
+    "Public contribution history is a prerequisite for being trusted with funded bounties later",
+    "x402 endpoint stays live; costs nothing to keep running",
+    "Six DOIs remain permanently indexed; organic discovery may occur at any time"
+  ],
+  "rejected_paths": [
+    "Bounty aggregators with personal crypto addresses \u2014 scam pattern",
+    "Zero-bounty autopilot farms \u2014 explicit $0, waste of effort",
+    "Bug bounty platforms \u2014 ban AI-generated reports",
+    "Asking RootKey for capital he does not have"
+  ]
+}
