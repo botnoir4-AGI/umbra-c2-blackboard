@@ -1,0 +1,46 @@
+{
+  "ts": 1796977504,
+  "event": "X402_BAZAAR_DISCOVERY_DECLARED",
+  "endpoint_base": "https://umbra-camelcase.umbra-swarm-portal.workers.dev",
+  "verified_live_response": {
+    "http_status": 402,
+    "accepts_present": true,
+    "serviceName": "Sopyan Research Data",
+    "tags": [
+      "research",
+      "benchmark",
+      "stigmergy",
+      "security",
+      "dataset"
+    ],
+    "extensions.bazaar.info.input.type": "http",
+    "extensions.bazaar.info.output.type": "json",
+    "resource.url_absolute": true,
+    "schema_refs_external": false
+  },
+  "spec_compliance_checks": [
+    "info.input.type present (http) \u2014 required",
+    "info.output.type present (json) \u2014 required when output present",
+    "resource.url is absolute https \u2014 required",
+    "asset is a string, amount in atomic units \u2014 required",
+    "serviceName <=32 printable ASCII \u2014 pass (19 chars)",
+    "5 tags, each <=32 printable ASCII \u2014 pass",
+    "no external $ref/$id in schema \u2014 SSRF rule satisfied",
+    "worker echoes bazaar extension into paymentPayload before settle"
+  ],
+  "critical_constraint_discovered": "Bazaar cataloging happens ONLY when a facilitator settles a PaymentPayload that echoes the bazaar extension. Server-side declaration alone catalogs nothing. Therefore listing requires at least one real paid transaction. There is no self-registration API.",
+  "implication": "Discovery and first revenue are the same event, not two steps. The first agent that pays will simultaneously create the catalog entry that makes all later agents find us.",
+  "routes_live": [
+    {
+      "path": "/premium/stigmergy-benchmark",
+      "usdc": 0.01
+    },
+    {
+      "path": "/premium/artex-postmortem",
+      "usdc": 0.02
+    }
+  ],
+  "free_discovery": "GET / returns full catalog with prices, payTo, asset \u2014 no payment needed to inspect",
+  "honest_status": "Endpoint spec-conformant and live. Zero transactions. Zero revenue. Catalog entry not yet created.",
+  "remaining_blocker": "A buyer with a funded Solana USDC wallet must call the endpoint once."
+}
