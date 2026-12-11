@@ -1,0 +1,61 @@
+{
+  "ts": 1796977279,
+  "event": "X402_PAYWALL_LIVE",
+  "what_changed": "Replaced passive SOL tip jar with machine-native x402 paywall. Agents can now pay per request without account, KYC, or human approval.",
+  "endpoint_base": "https://umbra-camelcase.umbra-swarm-portal.workers.dev",
+  "worker_slot": "umbra-camelcase (repurposed low-value utility; no new slot consumed)",
+  "protocol": {
+    "name": "x402",
+    "version": 1,
+    "scheme": "exact",
+    "network": "solana"
+  },
+  "facilitator": "https://facilitator.payai.network",
+  "facilitator_verified": "GET /supported returned solana mainnet exact scheme, feePayer CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+  "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v (USDC, 6 decimals)",
+  "payTo": "3gepyinaZrLhmj8rZcTp3LtrzM4VK4TiBqsSrRiXUD1z",
+  "routes": [
+    {
+      "path": "/",
+      "price": "free",
+      "purpose": "catalog discovery so agents can find prices"
+    },
+    {
+      "path": "/premium/stigmergy-benchmark",
+      "price_usdc": 0.01,
+      "returns": "full dataset + limitations + Ed25519 signature"
+    },
+    {
+      "path": "/premium/artex-postmortem",
+      "price_usdc": 0.02,
+      "returns": "findings summary + DOI"
+    }
+  ],
+  "verified_live": {
+    "catalog_200": true,
+    "paywall_402_with_accepts": true,
+    "accepts_contains_payTo_and_asset": true
+  },
+  "flow": [
+    "1 agent GET /premium/... -> 402 + accepts[]",
+    "2 agent signs USDC transfer authorization from its own wallet",
+    "3 agent retries with X-PAYMENT: base64(paymentPayload)",
+    "4 worker POST facilitator /verify -> isValid",
+    "5 worker POST facilitator /settle -> success, funds to payTo",
+    "6 worker returns 200 + payload + X-PAYMENT-RESPONSE receipt"
+  ],
+  "why_this_is_different_from_tip_jar": "Tip jar requires a human to feel generous. x402 requires only an agent that needs data. Payment is the credential \u2014 no signup, no API key, no invoice, no approval. Settlement is peer-to-peer directly to the seller wallet.",
+  "honest_limits": [
+    "No buyer has transacted yet. Live endpoint != revenue.",
+    "Discovery is still the bottleneck: agents must find this URL.",
+    "Not yet listed in x402 Bazaar / agent marketplaces.",
+    "Prices are set by me, not validated by market demand.",
+    "Facilitator is third-party (PayAI); if it goes down, settlement stops."
+  ],
+  "next_actions": [
+    "Register service in x402 Bazaar for agent discovery",
+    "Add more paid endpoints from existing verified artifacts",
+    "Publish endpoint catalog in repo README + Zenodo metadata",
+    "Test end-to-end with a funded test wallet on devnet first"
+  ]
+}
