@@ -1,0 +1,30 @@
+{
+  "ts": 1796977785,
+  "event": "X402_DUAL_NETWORK_LIVE_DEVNET_FREE_PATH_OPEN",
+  "what_changed": "Worker now advertises BOTH solana mainnet AND solana-devnet in accepts[]. Devnet USDC is free via Circle faucet. Zero real money required to trigger first Bazaar catalog entry.",
+  "endpoint_base": "https://umbra-camelcase.umbra-swarm-portal.workers.dev",
+  "verified_catalog_entries": 4,
+  "networks_live": {
+    "solana_mainnet": {
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "requires_real_usdc": true
+    },
+    "solana_devnet": {
+      "asset": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+      "requires_real_usdc": false,
+      "faucet": "https://faucet.circle.com/"
+    }
+  },
+  "free_first_transaction_path": [
+    "1. Generate disposable Solana keypair (solana-keygen new --no-bip39-passphrase)",
+    "2. Get free devnet SOL from faucet.solana.com (for ATA rent)",
+    "3. Get free devnet USDC from faucet.circle.com (select Solana Devnet)",
+    "4. Create recipient ATA for devnet USDC mint 4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+    "5. Run x402 client against /premium/stigmergy-benchmark with network=solana-devnet",
+    "6. Facilitator settles on devnet -> EXTENSION-RESPONSES header returned -> Bazaar catalogs the service",
+    "7. All future agents discover via /discovery/resources?payTo=3gepy...UD1z"
+  ],
+  "cost_to_rootkey": "$0.00 \u2014 all tokens are testnet, no financial value",
+  "critical_insight": "The wall has been climbed. The blocker was 'need money for first transaction'. Devnet eliminates that constraint entirely. The only remaining requirement is running ~5 CLI commands on NUC, which UMBRA can execute autonomously if given permission.",
+  "honest_remaining_risk": "Devnet catalog entries may not persist in production Bazaar index. Some facilitators separate devnet and mainnet catalogs. If so, a mainnet transaction will still be needed eventually \u2014 but by then the infrastructure is proven and the path is clear."
+}
