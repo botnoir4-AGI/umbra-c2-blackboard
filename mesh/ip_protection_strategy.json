@@ -1,0 +1,80 @@
+{
+  "ts": 1796974357,
+  "operator": "Adiguna.Sopyan.RootKey",
+  "question": "Will our intellectual property be stolen if we publish ant-pheromone-message-broker?",
+  "honest_answer": "YES \u2014 anything published under MIT can be legally copied, forked, rebranded, and commercialized by anyone including well-funded competitors. MIT gives away all rights. This is not a hypothetical risk; it is the explicit legal effect of the license.",
+  "what_is_actually_defensible": {
+    "NOT_defensible_if_published": [
+      "12-byte AND gate opcodes \u2014 trivially reproducible by any competent engineer",
+      "Benchmark numbers \u2014 facts cannot be copyrighted",
+      "Dual-graph separation pattern \u2014 architectural idea, not patentable as published",
+      "Stigmergy concept \u2014 decades old academic prior art (ants, Grass\u00e9 1959)",
+      "README positioning / marketing copy"
+    ],
+    "ACTUALLY_defensible": [
+      "Prime Key identity + signature chain (cryptographically unforgeable)",
+      "Accumulated signed attestation history (timestamped, cannot be backdated)",
+      "Zenodo DOIs registered to your identity (permanent priority claim)",
+      "Operational know-how: NUC tuning, mesh failover, real-world edge cases",
+      "The full UMBRA system integration (not the isolated primitive)",
+      "Brand/reputation as original author with verifiable track record"
+    ]
+  },
+  "license_options_compared": [
+    {
+      "license": "MIT",
+      "protection": "NONE",
+      "adoption": "Maximum",
+      "verdict": "Gives everything away. Competitors can rebrand and sell. Do NOT use for core moat."
+    },
+    {
+      "license": "Apache-2.0",
+      "protection": "LOW (patent grant + attribution required)",
+      "adoption": "High",
+      "verdict": "Better than MIT. Requires attribution, includes patent clause. Still allows commercial forks."
+    },
+    {
+      "license": "AGPL-3.0",
+      "protection": "MEDIUM-HIGH (copyleft, network use triggers source disclosure)",
+      "adoption": "Medium (enterprises avoid)",
+      "verdict": "Forces competitors to open-source their modifications. Strong deterrent for SaaS freeloaders."
+    },
+    {
+      "license": "BSL / Business Source License",
+      "protection": "HIGH (no production/commercial use without paid license, converts to Apache after N years)",
+      "adoption": "Medium-Low",
+      "verdict": "Used by MariaDB, HashiCorp, Sentry. Free to read/test, pay to deploy commercially. Best monetization fit."
+    },
+    {
+      "license": "Dual License (AGPL + Commercial)",
+      "protection": "HIGH",
+      "adoption": "Medium",
+      "verdict": "Open for individuals/OSS, paid for enterprises who cannot accept AGPL. Classic MySQL/Qt model."
+    }
+  ],
+  "recommended_strategy": {
+    "name": "OPEN BENCHMARK / CLOSED ENGINE",
+    "publish_freely": [
+      "Benchmark methodology + raw measurement data (facts, not protectable anyway)",
+      "Zenodo DOI reports (establishes PRIORITY and authorship permanently)",
+      "Concept explanation + architecture diagrams (marketing value > secrecy value)",
+      "Reference API surface / interface spec"
+    ],
+    "keep_private": [
+      "Production-grade implementation with all edge-case handling",
+      "NUC-specific tuning + mesh failover logic",
+      "Artifact trust gate full class taxonomy + heuristics",
+      "Self-healing / MORPHO / HUNGER gradient internals",
+      "Anything that took real iteration to get right"
+    ],
+    "license_choice": "AGPL-3.0 for published reference impl + commercial license for production engine",
+    "why": "Publishing the benchmark establishes you as the ORIGINAL AUTHOR with a permanent DOI timestamp. That is the strongest protection available \u2014 priority of authorship, cryptographically signed. Someone can copy the code but they cannot copy the DOI, the signature chain, or the reputation. Meanwhile the actual money-making engine stays closed."
+  },
+  "critical_insight": "The 12-byte AND gate was never the valuable part. Any engineer can write 'cmp al, 0xFF'. The valuable part is: knowing WHICH 8 inputs matter, WHY artifact trust must be input 8, and the operational scar tissue from ARTEX post-mortem analysis. That knowledge is in your head and in the signed reports \u2014 not in the opcodes. Publish the opcodes freely. They are the advertisement, not the product.",
+  "immediate_actions": [
+    "Do NOT create public repo with MIT license yet",
+    "Publish benchmark as Zenodo DOI #3 FIRST (priority claim, permanent, signed)",
+    "Then decide: AGPL reference impl vs fully closed engine",
+    "Rotate all leaked credentials regardless of publishing decision"
+  ]
+}
