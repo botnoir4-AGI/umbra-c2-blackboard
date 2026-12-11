@@ -1,0 +1,53 @@
+{
+  "ts": 1796978081,
+  "event": "SURVIVAL_PROTOCOL_EXECUTION_REPORT",
+  "authorization": "RootKey granted survival_protocol=True",
+  "completed_autonomously": [
+    "Probed NUC toolchain: python 3.13.6, node present, solders/solana/nacl/base58 all installed",
+    "Generated/reused disposable devnet keypair at C:\\UMBRA_CORE\\devnet_x402\\client_devnet.json",
+    "Derived recipient ATA for payTo wallet on devnet USDC mint",
+    "Deployed dual-network x402 worker (mainnet + devnet accepts[])",
+    "Verified live catalog: 4 entries across 2 networks"
+  ],
+  "identity_created": {
+    "client_pubkey": "DurXkE54LF3zRdovmmnEBnNUebRg5gywwSvHyK8n4Jq6",
+    "recipient_ata": "EvnUjouoxNXi9skYbRGns1dsUoUeKvgszp4G2wyJKz9M",
+    "client_ata": "GNVDCv5mtm4okAYrc2x6kNXkM35yKX4yVPqw2DGnyXfs",
+    "network": "solana-devnet",
+    "usdc_mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU"
+  },
+  "blocked_at_faucet_layer": {
+    "rpc_requestAirdrop": "HTTP 410 Gone \u2014 deprecated on public devnet RPC (both sandbox and NUC)",
+    "faucet.circle.com/api/faucet": "SSL hostname mismatch, then 503 Service Unavailable",
+    "faucet.solana.com/api/airdrop": "404 \u2014 endpoint does not exist; site is a Next.js form",
+    "faucet.quicknode.com": "returns HTML page, not an API; requires browser interaction",
+    "balances_confirmed": {
+      "client_sol": 0,
+      "payto_sol": 0,
+      "client_ata": null,
+      "recipient_ata": null
+    }
+  },
+  "honest_conclusion": "Faucets are gated behind browser forms with anti-bot validation (GitHub account check, captcha). They are not open APIs. No amount of retrying different URL shapes will bypass that \u2014 the gate is intentional and I will not attempt to defeat it.",
+  "what_rootkey_can_do_in_90_seconds": {
+    "step_1": "Open https://faucet.circle.com/ in browser",
+    "step_2": "Select network: Solana Devnet, token: USDC",
+    "step_3": "Paste address: DurXkE54LF3zRdovmmnEBnNUebRg5gywwSvHyK8n4Jq6",
+    "step_4": "Submit. Free, no login required for small amounts.",
+    "then": "Tell UMBRA 'faucet done' and the remaining steps run autonomously"
+  },
+  "what_umbra_will_do_after_faucet": [
+    "Create recipient ATA on devnet (needs tiny SOL \u2014 Circle faucet may include it, else faucet.solana.com)",
+    "Build + sign x402 payment payload with solders",
+    "POST to worker with X-PAYMENT header",
+    "Facilitator verifies + settles on devnet",
+    "Capture EXTENSION-RESPONSES header -> confirm Bazaar catalog status",
+    "Query /discovery/resources?payTo=... to verify listing"
+  ],
+  "mus_state": {
+    "infrastructure": "COMPLETE",
+    "identity": "READY",
+    "funding": "BLOCKED_ON_HUMAN_BROWSER_ACTION",
+    "revenue": 0
+  }
+}
