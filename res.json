@@ -1,1 +1,1 @@
-{"cmd_id": 3, "res": {"status": "SUCCESS", "result": {"status": "OK", "test": "param_discovery"}}, "ts": "2026-12-12T02:26:00.691067+00:00"}
+{"cmd_id": 4, "res": {"status": "SUCCESS", "result": {"status": "ERROR", "error": "module 'mmap' has no attribute 'PROT_READ'", "tb": "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n  File \"<string>\", line 21, in alloc_exec\nAttributeError: module 'mmap' has no attribute 'PROT_READ'\n"}}, "ts": "2026-12-12T02:26:30.241872+00:00"}
