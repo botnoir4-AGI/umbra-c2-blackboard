@@ -1,1 +1,1 @@
-{"cmd_id": 15, "res": {"status": "ERROR", "msg": "Unknown cmd: binary_discharge. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-12-13T01:05:56.174605+00:00"}
+{"cmd_id": 16, "res": {"status": "SUCCESS", "result": {"status": "FAILED", "error": "HTTP Error 403: Forbidden"}}, "ts": "2026-12-13T01:07:29.785421+00:00"}
