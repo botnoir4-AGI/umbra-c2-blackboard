@@ -1,1 +1,1 @@
-{"cmd_id": 22, "res": {"status": "SUCCESS", "result": {"phase": "2_EXECUTION", "hits": 30}}, "ts": "2026-12-13T02:37:41.444587+00:00"}
+{"cmd_id": 23, "res": {"status": "ERROR", "msg": "Unknown cmd: polymorphic_dispatch. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-12-13T02:40:20.110718+00:00"}
