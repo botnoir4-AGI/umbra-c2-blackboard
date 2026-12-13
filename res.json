@@ -1,1 +1,1 @@
-{"cmd_id": 24, "res": {"status": "ERROR", "msg": "Unknown cmd: target_database_update. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-12-13T02:58:30.276042+00:00"}
+{"cmd_id": 25, "res": {"status": "ERROR", "msg": "Unknown cmd: polymorphic_adaptation_deploy. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-12-13T02:59:47.566926+00:00"}
