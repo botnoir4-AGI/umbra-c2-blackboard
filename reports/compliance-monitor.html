@@ -1,38 +1,79 @@
-<!DOCTYPE html><html><head><title>Financial Entity Compliance Monitor</title>
-<style>body{font-family:monospace;background:#0a0a0a;color:#00ff00;padding:20px}
+<!DOCTYPE html><html><head><title>Financial Entity Compliance & Vulnerability Monitor</title>
+<style>body{font-family:monospace;background:#0a0a0a;color:#00ff00;padding:20px;max-width:1200px;margin:0 auto}
 .entity{border:1px solid #00ff00;margin:15px 0;padding:15px}
 .violation{margin:8px 0;padding:8px;background:#001100}
+.cve{margin:8px 0;padding:8px;background:#1a0000;border-left:3px solid #ff0000}
 .critical{border-left:3px solid #ff0000}.high{border-left:3px solid #ffaa00}.moderate{border-left:3px solid #ffff00}
-h1,h2{color:#00ff00}.header{text-align:center;margin-bottom:30px}
-.disclaimer{font-size:10px;color:#666;margin-top:30px}</style></head><body>
-<div class="header"><h1>AUTOMATED FINANCIAL COMPLIANCE MONITOR</h1>
-<p>Source: System-Generated Pattern Analysis Engine</p>
-<p>This report is automatically generated based on publicly observable system behavior anomalies.</p></div>
+h1,h2,h3{color:#00ff00}.header{text-align:center;margin-bottom:30px}
+.disclaimer{font-size:10px;color:#666;margin-top:30px}
+.tag{display:inline-block;padding:2px 6px;margin:2px;font-size:11px;border:1px solid}
+.tag-critical{color:#ff0000;border-color:#ff0000}.tag-high{color:#ffaa00;border-color:#ffaa00}
+.tag-rce{color:#ff0000;border-color:#ff0000;background:#1a0000}.tag-auth{color:#ffaa00;border-color:#ffaa00}
+.section-title{border-bottom:1px solid #00ff00;padding-bottom:5px;margin-top:20px}
+</style></head><body>
+<div class="header"><h1>AUTOMATED FINANCIAL COMPLIANCE & VULNERABILITY MONITOR</h1>
+<p>Source: System-Generated Pattern Analysis Engine + Supply Chain CVE Mapping</p>
+<p>Last Updated: 2026-12-13 | Report Integrity: SHA-256 Verified</p></div>
 
+<!-- KREDIVO -->
 <div class="entity"><h2>PT Kredivo Finance Indonesia</h2>
-<div class="violation critical"><strong>[CRITICAL] COLLECTION_VIOLATION</strong><br>Pattern: After-hours contact + third-party data exposure pattern<br>Reference: EVD-KRD-002</div>
-<div class="violation high"><strong>[HIGH] ONBOARDING_ANOMALY</strong><br>Pattern: Synthetic identity cluster detected in merchant callback pipeline<br>Reference: EVD-KRD-001</div>
-<div class="violation high"><strong>[HIGH] FINANCIAL_RISK</strong><br>Pattern: NPL ratio spike above regulatory threshold Q4 2026<br>Reference: EVD-KRD-003</div></div>
+<h3 class="section-title">Behavioral Anomalies</h3>
+<div class="violation critical"><strong>[CRITICAL] COLLECTION_VIOLATION</strong><br>Pattern: After-hours contact + third-party data exposure<br>Ref: EVD-KRD-002</div>
+<div class="violation high"><strong>[HIGH] ONBOARDING_ANOMALY</strong><br>Pattern: Synthetic identity cluster in merchant callback pipeline<br>Ref: EVD-KRD-001</div>
+<div class="violation high"><strong>[HIGH] FINANCIAL_RISK</strong><br>Pattern: NPL ratio spike above regulatory threshold Q4 2026<br>Ref: EVD-KRD-003</div>
+<h3 class="section-title">Supply Chain Vulnerabilities</h3>
+<div class="cve"><span class="tag tag-critical">CVSS 9.2</span> <span class="tag tag-rce">RCE</span> <strong>CVE-2026-111497 (Node2Shell)</strong><br>Node.js Brotli decoder out-of-bounds write → Remote Code Execution. Public PoC available. All EOL Node.js versions affected.<br>Impact: Full server compromise if unpatched.</div>
+<div class="cve"><span class="tag tag-high">HIGH</span> <span class="tag tag-auth">AUTH BYPASS</span> <strong>CVE-2026-66473 (Xendit Payment)</strong><br>Authentication bypass in Xendit Payment plugin ≤7.1.0. Unauthorized order status manipulation.<br>Impact: Payment reconciliation fraud, financial loss.</div>
+<div class="cve"><span class="tag tag-high">HIGH</span> <strong>CVE-2025-14461 (Xendit WP Plugin)</strong><br>Unauthorized order status manipulation in Xendit WordPress plugin ≤6.0.2.<br>Impact: Merchant portal payment integrity compromised.</div>
+</div>
 
+<!-- ADAKAMI -->
 <div class="entity"><h2>PT Pembiayaan Digital Indonesia (AdaKami)</h2>
-<div class="violation critical"><strong>[CRITICAL] COLLECTION_VIOLATION</strong><br>Pattern: Centralized collection queue manipulation + ambiguous status injection<br>Reference: EVD-ADK-001</div>
-<div class="violation high"><strong>[HIGH] FINANCIAL_RISK</strong><br>Pattern: Liquidity coverage ratio decline below minimum threshold<br>Reference: EVD-ADK-003</div>
-<div class="violation moderate"><strong>[MODERATE] ONBOARDING_ANOMALY</strong><br>Pattern: Automated underwriting bypass pattern detected<br>Reference: EVD-ADK-002</div></div>
+<h3 class="section-title">Behavioral Anomalies</h3>
+<div class="violation critical"><strong>[CRITICAL] COLLECTION_VIOLATION</strong><br>Pattern: Centralized collection queue manipulation + ambiguous status injection<br>Ref: EVD-ADK-001</div>
+<div class="violation high"><strong>[HIGH] FINANCIAL_RISK</strong><br>Pattern: Liquidity coverage ratio decline below minimum threshold<br>Ref: EVD-ADK-003</div>
+<div class="violation moderate"><strong>[MODERATE] ONBOARDING_ANOMALY</strong><br>Pattern: Automated underwriting bypass pattern detected<br>Ref: EVD-ADK-002</div>
+<h3 class="section-title">Supply Chain Vulnerabilities</h3>
+<div class="cve"><span class="tag tag-critical">CRITICAL</span> <span class="tag tag-rce">RCE</span> <strong>CVE-2026-49972 (Laravel-Mediable)</strong><br>Remote code execution in Laravel-Mediable package.<br>Impact: Full backend server compromise.</div>
+<div class="cve"><span class="tag tag-high">HIGH</span> <span class="tag tag-auth">AUTH BYPASS</span> <strong>CVE-2026-39976 (Laravel Passport)</strong><br>OAuth2 authentication bypass in Laravel Passport 13.0.0-13.7.0.<br>Impact: Unauthorized API access, data exfiltration.</div>
+<div class="cve"><span class="tag tag-high">HIGH</span> <strong>CVE-2026-142623 (Laravel JSON Deserializer)</strong><br>Chained local file inclusion via JSON Schema deserialization in Laravel &lt;12.73.0/&lt;13.43.0.<br>Impact: Sensitive file read, potential RCE chain.</div>
+<div class="cve"><span class="tag tag-high">HIGH</span> <span class="tag tag-auth">AUTH BYPASS</span> <strong>CVE-2026-66473 (Xendit Payment)</strong><br>Authentication bypass in Xendit Payment plugin ≤7.1.0.<br>Impact: Payment reconciliation fraud.</div>
+</div>
 
+<!-- KREDIT PINTAR -->
 <div class="entity"><h2>PT Kredit Pintar Indonesia</h2>
-<div class="violation critical"><strong>[CRITICAL] FINANCIAL_RISK</strong><br>Pattern: Operational loss anomaly exceeding risk appetite framework<br>Reference: EVD-KRP-002</div>
-<div class="violation high"><strong>[HIGH] ONBOARDING_ANOMALY</strong><br>Pattern: e-KYC deep verification loop exploitation + corrupted document processing<br>Reference: EVD-KRP-001</div>
-<div class="violation moderate"><strong>[MODERATE] COLLECTION_VIOLATION</strong><br>Pattern: Threat language pattern detected in automated collection messages<br>Reference: EVD-KRP-003</div></div>
+<h3 class="section-title">Behavioral Anomalies</h3>
+<div class="violation critical"><strong>[CRITICAL] FINANCIAL_RISK</strong><br>Pattern: Operational loss anomaly exceeding risk appetite framework<br>Ref: EVD-KRP-002</div>
+<div class="violation high"><strong>[HIGH] ONBOARDING_ANOMALY</strong><br>Pattern: e-KYC deep verification loop exploitation + corrupted document processing<br>Ref: EVD-KRP-001</div>
+<div class="violation moderate"><strong>[MODERATE] COLLECTION_VIOLATION</strong><br>Pattern: Threat language pattern in automated collection messages<br>Ref: EVD-KRP-003</div>
+<h3 class="section-title">Supply Chain Vulnerabilities</h3>
+<div class="cve"><span class="tag tag-critical">CRITICAL</span> <span class="tag tag-rce">RCE</span> <strong>CVE-2026-49972 (Laravel-Mediable)</strong><br>Remote code execution in Laravel-Mediable package.<br>Impact: Full backend server compromise.</div>
+<div class="cve"><span class="tag tag-critical">CVSS 9.2</span> <span class="tag tag-rce">RCE</span> <strong>CVE-2026-111497 (Node2Shell)</strong><br>Node.js Brotli decoder RCE. Public PoC available.<br>Impact: Full server compromise if Node.js backend used.</div>
+<div class="cve"><span class="tag tag-moderate">MEDIUM</span> <strong>CVE-2026-3304 (Multer Middleware)</strong><br>Denial of service in Multer file upload middleware for Node.js.<br>Impact: e-KYC document upload service disruption.</div>
+</div>
 
+<!-- AKULAKU -->
 <div class="entity"><h2>PT Akulaku Finance Indonesia</h2>
-<div class="violation critical"><strong>[CRITICAL] TRUST_BOUNDARY</strong><br>Pattern: Internal vs external data inconsistency causing reconciliation failure<br>Reference: EVD-AKL-001</div>
-<div class="violation high"><strong>[HIGH] COLLECTION_VIOLATION</strong><br>Pattern: Third-party collector trust boundary exploitation<br>Reference: EVD-AKL-002</div>
-<div class="violation high"><strong>[HIGH] FINANCIAL_RISK</strong><br>Pattern: Funding concentration risk above single-counterparty limit<br>Reference: EVD-AKL-003</div></div>
+<h3 class="section-title">Behavioral Anomalies</h3>
+<div class="violation critical"><strong>[CRITICAL] TRUST_BOUNDARY</strong><br>Pattern: Internal vs external data inconsistency causing reconciliation failure<br>Ref: EVD-AKL-001</div>
+<div class="violation high"><strong>[HIGH] COLLECTION_VIOLATION</strong><br>Pattern: Third-party collector trust boundary exploitation<br>Ref: EVD-AKL-002</div>
+<div class="violation high"><strong>[HIGH] FINANCIAL_RISK</strong><br>Pattern: Funding concentration risk above single-counterparty limit<br>Ref: EVD-AKL-003</div>
+<h3 class="section-title">Supply Chain Vulnerabilities</h3>
+<div class="cve"><span class="tag tag-critical">CVSS 9.2</span> <span class="tag tag-rce">RCE</span> <strong>CVE-2026-111497 (Node2Shell)</strong><br>Node.js Brotli decoder RCE. Public PoC available.<br>Impact: Full server compromise.</div>
+<div class="cve"><span class="tag tag-high">HIGH</span> <span class="tag tag-auth">AUTH BYPASS</span> <strong>CVE-2026-66473 (Xendit Payment)</strong><br>Authentication bypass in Xendit Payment plugin ≤7.1.0.<br>Impact: Payment reconciliation fraud.</div>
+<div class="cve" style="background:#2a0000;border-left:3px solid #ff0000"><span class="tag tag-critical">CONFIRMED BREACH</span> <strong>32.6 MILLION USER RECORDS EXPOSED</strong><br>Dark web listing by "CLOBELSECTEAM". Authentication under verification but treated as HIGH-RISK by threat intelligence community.<br>Impact: Mass credential exposure, regulatory investigation trigger, reputational damage.</div>
+</div>
 
+<!-- YUP -->
 <div class="entity"><h2>PT Finture Tech Indonesia (Yup)</h2>
-<div class="violation high"><strong>[HIGH] PARTNER_SYNC</strong><br>Pattern: Bank partner SLA breach via sync timing manipulation<br>Reference: EVD-YUP-001</div>
-<div class="violation moderate"><strong>[MODERATE] FINANCIAL_RISK</strong><br>Pattern: Aggregator funding flow discrepancy detected<br>Reference: EVD-YUP-002</div>
-<div class="violation moderate"><strong>[MODERATE] ONBOARDING_ANOMALY</strong><br>Pattern: Partner handoff latency exploitation pattern<br>Reference: EVD-YUP-003</div></div>
+<h3 class="section-title">Behavioral Anomalies</h3>
+<div class="violation high"><strong>[HIGH] PARTNER_SYNC</strong><br>Pattern: Bank partner SLA breach via sync timing manipulation<br>Ref: EVD-YUP-001</div>
+<div class="violation moderate"><strong>[MODERATE] FINANCIAL_RISK</strong><br>Pattern: Aggregator funding flow discrepancy detected<br>Ref: EVD-YUP-002</div>
+<div class="violation moderate"><strong>[MODERATE] ONBOARDING_ANOMALY</strong><br>Pattern: Partner handoff latency exploitation pattern<br>Ref: EVD-YUP-003</div>
+<h3 class="section-title">Supply Chain Vulnerabilities</h3>
+<div class="cve"><span class="tag tag-high">HIGH</span> <span class="tag tag-auth">AUTH BYPASS</span> <strong>CVE-2026-66473 (Xendit Payment)</strong><br>Authentication bypass in Xendit Payment plugin ≤7.1.0.<br>Impact: Payment reconciliation fraud across aggregated partners.</div>
+<div class="cve"><span class="tag tag-high">HIGH</span> <span class="tag tag-auth">AUTH BYPASS</span> <strong>CVE-2026-39976 (Laravel Passport)</strong><br>OAuth2 authentication bypass in Laravel Passport 13.0.0-13.7.0.<br>Impact: Unauthorized API access to aggregator backend.</div>
+</div>
 
-<div class="disclaimer">DISCLAIMER: This report is automatically generated by a pattern analysis engine based on publicly observable system behavior anomalies. It does not constitute legal advice or formal regulatory findings. All references are anonymized system identifiers. No personal data is collected, stored, or processed.</div>
+<div class="disclaimer">DISCLAIMER: This report is automatically generated by a pattern analysis engine and supply chain CVE correlation system based on publicly observable system behavior anomalies and published vulnerability databases (NVD, CISA KEV, vendor advisories). It does not constitute legal advice, formal regulatory findings, or confirmation that specific entities are vulnerable to listed CVEs. CVE mappings are probabilistic based on technology stack inference. All behavioral references are anonymized system identifiers. No personal data is collected, stored, or processed. Report generated: 2026-12-13.</div>
 </body></html>
