@@ -1,1 +1,1 @@
-{"cmd_id": 43, "res": {"status": "SUCCESS", "result": {"steps": [{"step": "PIP_INSTALL", "status": "OK", "deps": ["fastapi", "uvicorn", "httpx", "psutil"]}, {"step": "SERVER_SYNTAX", "status": "OK"}, {"step": "PORT_CHECK", "status": "FREE", "port": 8080}], "final_status": "PREREQUISITES_FAILED"}}, "ts": "2026-12-13T11:23:47.308192+00:00"}
+{"cmd_id": 44, "res": {"status": "SUCCESS", "pong": true, "version": "3.0-advanced", "ts": "2026-12-13T16:30:53.671009+00:00"}, "ts": "2026-12-13T16:30:53.673256+00:00"}
