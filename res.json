@@ -1,1 +1,1 @@
-{"cmd_id": 16, "res": {"status": "SUCCESS", "result": {"status": "FAILED", "error": "HTTP Error 403: Forbidden"}}, "ts": "2026-12-13T01:07:29.785421+00:00"}
+{"cmd_id": 18, "res": {"status": "SUCCESS", "result": {"batch_complete": true, "submissions": 0, "results_summary": []}}, "ts": "2026-12-13T02:05:33.723852+00:00"}
