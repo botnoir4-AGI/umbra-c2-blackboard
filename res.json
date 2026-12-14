@@ -1,1 +1,14 @@
-{"cmd_id": 47, "res": {"status": "SUCCESS", "result": {"list_keys": {"status": 401, "body": "{\"result\":null,\"success\":false,\"errors\":[{\"code\":10000,\"message\":\"Authentication error\"}],\"messages\":[]}"}, "write": {"status": 401, "body": "{\"result\":null,\"success\":false,\"errors\":[{\"code\":10000,\"message\":\"Authentication error\"}],\"messages\":[]}"}, "token_verify": {"status": 401, "body": "{\"success\":false,\"errors\":[{\"code\":1000,\"message\":\"Invalid API Token\"}],\"messages\":[],\"result\":null}"}}}, "ts": "2026-12-14T05:45:38.743809+00:00"}
+{
+  "cmd_id": 47,
+  "cmd": "python_inline",
+  "status": "completed",
+  "executed_at_utc": "2026-12-14T05:57:45.740873+00:00",
+  "authority": "Adiguna.Sopyan.RootKey",
+  "fingerprint": "1801d0eebe91c6ad",
+  "result": {
+    "ok": true,
+    "stdout": "{\"list_keys\": {\"status\": 401, \"body\": \"{\\\"result\\\":null,\\\"success\\\":false,\\\"errors\\\":[{\\\"code\\\":10000,\\\"message\\\":\\\"Authentication error\\\"}],\\\"messages\\\":[]}\"}, \"write\": {\"status\": 401, \"body\": \"{\\\"result\\\":null,\\\"success\\\":false,\\\"errors\\\":[{\\\"code\\\":10000,\\\"message\\\":\\\"Authentication error\\\"}],\\\"messages\\\":[]}\"}, \"token_verify\": {\"status\": 401, \"body\": \"{\\\"success\\\":false,\\\"errors\\\":[{\\\"code\\\":1000,\\\"message\\\":\\\"Invalid API Token\\\"}],\\\"messages\\\":[],\\\"result\\\":null}\"}}\n",
+    "stderr": "",
+    "latency_ms": 2556.89
+  }
+}
