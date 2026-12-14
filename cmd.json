@@ -4,8 +4,9 @@
   "params": {
     "code": "import os; print(os.listdir('C:/UMBRA_CORE'))"
   },
-  "status": "pending",
+  "status": "completed",
   "issued_at": 1797228286,
   "authority": "Adiguna.Sopyan.RootKey",
-  "fingerprint": "1801d0eebe91c6ad"
+  "fingerprint": "1801d0eebe91c6ad",
+  "completed_at": "2026-12-14T06:07:44.740623+00:00"
 }
