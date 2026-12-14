@@ -1,12 +1,1 @@
-{
-  "cmd_id": 51,
-  "res": {
-    "status": "ERROR",
-    "output": "",
-    "stderr": "Unknown cmd: .\\cmd_52.json",
-    "duration_ms": 0.01
-  },
-  "ts": "2026-12-14T06:07:44.740623+00:00",
-  "authority": "Adiguna.Sopyan.RootKey",
-  "fingerprint": "1801d0eebe91c6ad"
-}
+{"cmd_id": 52, "res": {"status": "ERROR", "msg": "invalid syntax (<string>, line 1)", "stderr": ""}, "ts": "2026-12-14T06:11:47.722131+00:00"}
