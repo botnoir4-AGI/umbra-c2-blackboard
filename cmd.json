@@ -1,9 +1,11 @@
 {
-  "cmd_id": 48,
-  "cmd": "system_info",
-  "params": {},
+  "cmd_id": 49,
+  "cmd": "python_inline",
+  "params": {
+    "code": "import platform; print(platform.node(), platform.python_version())"
+  },
   "status": "pending",
-  "issued_at": 1797227991,
+  "issued_at": 1797228059,
   "authority": "Adiguna.Sopyan.RootKey",
   "fingerprint": "1801d0eebe91c6ad"
 }
