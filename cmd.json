@@ -1,1 +1,1 @@
-{"cmd_id": 44, "cmd": "ping", "params": {}, "status": "pending", "ts": 1797179451}
+{"cmd_id": 45, "cmd": "kv_test", "params": {"action": "ping", "namespace": "umbra-sovereign-memory"}, "status": "pending", "timestamp": 1797226457}
