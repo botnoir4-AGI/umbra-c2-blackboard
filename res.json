@@ -1,1 +1,1 @@
-{"cmd_id": 48, "res": {"status": "SUCCESS", "info": {"host": "DESKTOP-LPJV09S", "os": "Windows 11", "arch": "AMD64", "py": "3.13.6", "cpus": 8, "node": "3.0-advanced", "has_identity": true}}, "ts": "2026-12-14T05:59:55.376089+00:00"}
+{"cmd_id": 49, "res": {"status": "SUCCESS", "output": "DESKTOP-LPJV09S 3.13.6\n", "stderr": null}, "ts": "2026-12-14T06:01:02.776056+00:00"}
