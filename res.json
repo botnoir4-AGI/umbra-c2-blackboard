@@ -1,1 +1,1 @@
-{"cmd_id": 54, "res": {"status": "ERROR", "msg": "Unknown cmd: mesh_dispatch. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-12-14T07:27:18.579686+00:00"}
+{"cmd_id": 55, "res": {"status": "SUCCESS", "output": "SUCCESS: Email dispatched via NUC SMTP\n", "stderr": null}, "ts": "2026-12-14T07:30:04.921634+00:00"}
