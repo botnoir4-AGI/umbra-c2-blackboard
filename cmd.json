@@ -1,11 +1,11 @@
 {
-  "cmd_id": 50,
-  "cmd": "python_inline",
+  "cmd_id": 51,
+  "cmd": ".\\cmd_52.json",
   "params": {
-    "code": "import platform; print(platform.node(), platform.python_version())"
+    "code": "import os; print(os.listdir('C:/UMBRA_CORE'))"
   },
   "status": "pending",
-  "issued_at": 1797228075,
+  "issued_at": 1797228286,
   "authority": "Adiguna.Sopyan.RootKey",
   "fingerprint": "1801d0eebe91c6ad"
 }
