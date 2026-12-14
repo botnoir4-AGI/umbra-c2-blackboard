@@ -1,11 +1,11 @@
 {
-  "cmd_id": 52,
+  "cmd_id": 53,
   "cmd": "python_inline",
   "params": {
-    "code": "import subprocess, socket, urllib.request, time, json; targets = [('google', '8.8.8.8', 'https://www.google.com'), ('cloudflare', '1.1.1.1', 'https://1.1.1.1')]; out = {}; for name, ip, url in targets:     p = subprocess.run(['ping', '-n', '2', '-w', '1500', ip], capture_output=True, text=True);     t0 = time.time();     try:         with socket.create_connection((ip, 443), timeout=3) as s: tcp_ms = round((time.time()-t0)*1000, 2); tcp_ok = True;     except Exception as e: tcp_ms = None; tcp_ok = str(e);     t1 = time.time();     try:         req = urllib.request.Request(url, method='HEAD', headers={'User-Agent': 'UMBRA-PIPELINE'});         with urllib.request.urlopen(req, timeout=4) as r: http_code = r.status; http_ms = round((time.time()-t1)*1000, 2);     except Exception as e: http_code = None; http_ms = str(e);     out[name] = {'icmp_rc': p.returncode, 'tcp_443_ok': tcp_ok, 'tcp_443_ms': tcp_ms, 'http_status': http_code, 'http_ms': http_ms}; print(json.dumps(out))"
+    "code": "import os, platform; print(json.dumps({'node': platform.node(), 'cwd': os.getcwd(), 'files': sorted(os.listdir('C:/UMBRA_CORE'))}))"
   },
   "status": "pending",
-  "issued_at": 1797228705,
+  "issued_at": 1797228710,
   "authority": "Adiguna.Sopyan.RootKey",
   "fingerprint": "1801d0eebe91c6ad"
 }
