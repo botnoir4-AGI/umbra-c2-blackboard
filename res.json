@@ -1,1 +1,1 @@
-{"cmd_id": 75, "res": {"status": "SUCCESS", "output": "BOM check: b'# -' (should NOT be ef bb bf)\nSYNTAX OK\nSize: 3333 bytes\nServer started PID=36860\nServer process ALIVE\nHEALTH: OPERATIONAL | v3.0-APEX | Model: llama3.2:1b\nDashboard: HTTP 200 (9987 bytes)\nDONE\n", "stderr": null}, "ts": "2026-12-17T02:26:32.742467+00:00"}
+{"cmd_id": 76, "res": {"status": "SUCCESS", "output": "TOOL ALIAS ADDED (alt method) + SYNTAX OK\nSize: 7179 bytes\n", "stderr": null}, "ts": "2026-12-17T02:30:54.672857+00:00"}
