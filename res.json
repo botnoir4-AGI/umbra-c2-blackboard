@@ -1,1 +1,1 @@
-{"cmd_id": 90, "res": {"status": "ERROR", "msg": "invalid syntax (<string>, line 12)", "stderr": ""}, "ts": "2026-12-17T02:57:40.063425+00:00"}
+{"cmd_id": 91, "res": {"status": "SUCCESS", "output": "No changes needed or already applied\nSize: 12222 bytes\n", "stderr": null}, "ts": "2026-12-17T02:58:58.006578+00:00"}
