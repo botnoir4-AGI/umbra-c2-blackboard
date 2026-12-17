@@ -1,1 +1,1 @@
-{"cmd_id": 60, "res": {"status": "ERROR", "msg": "[WinError 10061] No connection could be made because the target machine actively refused it", "stderr": ""}, "ts": "2026-12-17T00:31:14.896716+00:00"}
+{"cmd_id": 61, "res": {"status": "SUCCESS", "output": "_wallet_check_async already exists\nHandler already replaced\nFile saved\nSYNTAX OK\n", "stderr": null}, "ts": "2026-12-17T00:31:50.053299+00:00"}
