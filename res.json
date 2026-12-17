@@ -1,1 +1,1 @@
-{"cmd_id": 108, "res": {"status": "ERROR", "msg": "unexpected character after line continuation character (<string>, line 1)", "stderr": ""}, "ts": "2026-12-17T03:54:53.892173+00:00"}
+{"cmd_id": 109, "res": {"status": "SUCCESS", "output": "[1] ATO Module Written.\n[WARN] Could not find insertion point.\n", "stderr": null}, "ts": "2026-12-17T04:29:59.842751+00:00"}
