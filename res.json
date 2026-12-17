@@ -1,1 +1,1 @@
-{"cmd_id": 113, "res": {"status": "SUCCESS", "output": "[OK] Model switched to qwen2.5:3b\nServer PID=39396\nHEALTH: OPERATIONAL | Model: llama3.2:1b\nDONE\n", "stderr": null}, "ts": "2026-12-17T04:38:19.014837+00:00"}
+{"cmd_id": 114, "res": {"status": "SUCCESS", "output": "[INFO] Already using qwen2.5:3b\nKilled PID 49444\nServer PID=47264\nHEALTH: OPERATIONAL | Model: llama3.2:1b\nDONE\n", "stderr": null}, "ts": "2026-12-17T04:38:52.211461+00:00"}
