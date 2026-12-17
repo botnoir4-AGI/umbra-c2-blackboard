@@ -1,1 +1,1 @@
-{"cmd_id": 79, "res": {"status": "ERROR", "msg": "unexpected indent (tnn.py, line 2)", "stderr": ""}, "ts": "2026-12-17T02:40:47.002776+00:00"}
+{"cmd_id": 80, "res": {"status": "SUCCESS", "output": "TNN OK: 3285 bytes\n", "stderr": null}, "ts": "2026-12-17T02:41:28.459284+00:00"}
