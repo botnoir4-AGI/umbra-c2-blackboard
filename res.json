@@ -1,1 +1,1 @@
-{"cmd_id": 67, "res": {"status": "SUCCESS", "output": "DASHBOARD DEPLOYED: C:\\UMBRA_CORE\\NEXUS_MASTERPIECE\\frontend\\dashboard.html\nSize: 14561 bytes\n", "stderr": null}, "ts": "2026-12-17T00:41:02.191896+00:00"}
+{"cmd_id": 68, "res": {"status": "SUCCESS", "output": "DASHBOARD DEPLOYED: C:\\UMBRA_CORE\\NEXUS_MASTERPIECE\\frontend\\dashboard.html\nSize: 10161 bytes\nURL: http://localhost:8080/frontend/dashboard.html\n", "stderr": null}, "ts": "2026-12-17T00:41:43.026580+00:00"}
