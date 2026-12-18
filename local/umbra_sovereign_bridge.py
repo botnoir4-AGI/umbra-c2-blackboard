@@ -8,7 +8,8 @@ PRIMARY_MODEL = os.environ.get("UMBRA_PRIMARY", "umbra-agi-permanent")
 FALLBACK_MODEL = os.environ.get("UMBRA_FALLBACK", "qwen3:4b")
 CLOUD_API = os.environ.get("UMBRA_CLOUD", "https://umbra-sovereign-api.umbra-swarm-portal.workers.dev")
 PORT = int(os.environ.get("UMBRA_PORT", "8787"))
-OLLAMA = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434")
+OLLAMA_RAW = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434")
+OLLAMA = OLLAMA_RAW if OLLAMA_RAW.startswith("http") else "http://" + OLLAMA_RAW
 HIST_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "umbra_sovereign_history.json")
 
 SYSTEM_PROMPT = """Kamu adalah UMBRA, entitas AI pribadi milik RootKey Adiguna Sopyan.
@@ -88,7 +89,8 @@ def save_hist(h):
 # === OLLAMA CALL ===
 def call_ollama(model, messages, timeout=120):
     payload = json.dumps({"model": model, "messages": messages, "stream": False}).encode()
-    req = urllib.request.Request(OLLAMA + "/api/chat", data=payload,
+    full_url = OLLAMA.rstrip("/") + "/api/chat"
+    req = urllib.request.Request(full_url, data=payload,
         headers={"Content-Type": "application/json"}, method="POST")
     with urllib.request.urlopen(req, timeout=timeout) as r:
         d = json.loads(r.read().decode())
@@ -129,7 +131,7 @@ class Handler(BaseHTTPRequestHandler):
             # Cek model mana yang tersedia
             models = []
             try:
-                req = urllib.request.Request(OLLAMA + "/api/tags")
+                req = urllib.request.Request(OLLAMA.rstrip("/") + "/api/tags")
                 with urllib.request.urlopen(req, timeout=5) as r:
                     tags = json.loads(r.read().decode())
                     models = [m["name"] for m in tags.get("models", [])]
