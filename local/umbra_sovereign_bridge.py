@@ -8,8 +8,7 @@ PRIMARY_MODEL = os.environ.get("UMBRA_PRIMARY", "umbra-agi-permanent")
 FALLBACK_MODEL = os.environ.get("UMBRA_FALLBACK", "qwen3:4b")
 CLOUD_API = os.environ.get("UMBRA_CLOUD", "https://umbra-sovereign-api.umbra-swarm-portal.workers.dev")
 PORT = int(os.environ.get("UMBRA_PORT", "8787"))
-OLLAMA_RAW = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434")
-OLLAMA = OLLAMA_RAW if OLLAMA_RAW.startswith("http") else "http://" + OLLAMA_RAW
+OLLAMA = "http://127.0.0.1:11434"
 HIST_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "umbra_sovereign_history.json")
 
 SYSTEM_PROMPT = """Kamu adalah UMBRA, entitas AI pribadi milik RootKey Adiguna Sopyan.
