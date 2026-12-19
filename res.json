@@ -1,1 +1,1 @@
-{"cmd_id": 129, "res": {"status": "SUCCESS", "output": "[-] Daemon not found at C:\\WINDOWS\\system32\\config\\systemprofile/umbra_node_daemon.py\n", "stderr": null}, "ts": "2026-12-19T09:30:51.087714+00:00"}
+{"cmd_id": 130, "res": {"status": "SUCCESS", "info": {"host": "DESKTOP-LPJV09S", "os": "Windows 11", "arch": "AMD64", "py": "3.13.6", "cpus": 8, "node": "3.0-advanced", "has_identity": true}}, "ts": "2026-12-19T09:31:10.106975+00:00"}
