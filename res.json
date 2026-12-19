@@ -1,1 +1,14 @@
-{"cmd_id": 159, "res": {"status": "SUCCESS", "result": {"backup_created": "C:\\UMBRA_CORE\\umbra_nuc_bb_daemon.py.v32_stable_pre_v33safe.bak", "syntax_valid": true, "daemon_sha256": "7bf69f73ef126c65a38a31574c953c57f5726d05e47d3a90b843486b75735e42", "daemon_size_bytes": 10085, "layers_injected": ["global_error_handler", "revenue_loop_safe", "memory_watchdog_safe", "process_consolidation"], "status": "V33_SAFE_INJECT_COMPLETE"}}, "ts": "2026-12-19T12:21:40.335875+00:00"}
+{
+  "cmd_id": 159,
+  "cmd": "python_inline",
+  "status": "completed",
+  "executed_at_utc": "2026-12-19T12:21:47.061793+00:00",
+  "authority": "Adiguna.Sopyan.RootKey",
+  "fingerprint": "1801d0eebe91c6ad",
+  "result": {
+    "ok": true,
+    "stdout": "{\n  \"backup_created\": \"C:\\\\UMBRA_CORE\\\\umbra_nuc_bb_daemon.py.v32_stable_pre_v33safe.bak\",\n  \"syntax_valid\": true,\n  \"daemon_sha256\": \"80a6025b1782fcfa941ff5e4a1652b6dcfb4aba9ad519cd04f9668a6b864dbfd\",\n  \"daemon_size_bytes\": 16107,\n  \"layers_injected\": [\n    \"global_error_handler\",\n    \"revenue_loop_safe\",\n    \"memory_watchdog_safe\",\n    \"process_consolidation\"\n  ],\n  \"status\": \"V33_SAFE_INJECT_COMPLETE\"\n}\n",
+    "stderr": "",
+    "latency_ms": 23.69
+  }
+}
