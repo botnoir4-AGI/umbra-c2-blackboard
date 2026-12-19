@@ -1,1 +1,19 @@
-{"cmd_id": 170, "res": {"status": "SUCCESS", "info": {"host": "DESKTOP-LPJV09S", "os": "Windows 11", "arch": "AMD64", "py": "3.13.6", "cpus": 8, "node": "3.0-advanced", "has_identity": true}}, "ts": "2026-12-19T13:10:08.134573+00:00"}
+{
+  "cmd_id": 170,
+  "cmd": "system_info",
+  "status": "completed",
+  "executed_at_utc": "2026-12-19T14:41:54.871379+00:00",
+  "authority": "Adiguna.Sopyan.RootKey",
+  "fingerprint": "1801d0eebe91c6ad",
+  "result": {
+    "ok": true,
+    "pong": true,
+    "node": "INTEL_NUC",
+    "os": "Windows-11-10.0.26300-SP0",
+    "cwd": "C:\\UMBRA_CORE",
+    "files_count": 685,
+    "fingerprint": "1801d0eebe91c6ad",
+    "ts_utc": "2026-12-19T14:41:54.510945+00:00",
+    "latency_ms": 238.71
+  }
+}
