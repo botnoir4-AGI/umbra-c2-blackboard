@@ -1,1 +1,8 @@
-{"cmd_id": 158, "cmd": "system_info", "idempotency_key": "eb59ea9f-cca0-4580-8a79-8da0e837e460", "params": {}, "status": "pending"}
+{
+  "cmd_id": 158,
+  "cmd": "system_info",
+  "idempotency_key": "eb59ea9f-cca0-4580-8a79-8da0e837e460",
+  "params": {},
+  "status": "completed",
+  "executed_at_utc": "2026-12-19T12:20:42.060664+00:00"
+}
