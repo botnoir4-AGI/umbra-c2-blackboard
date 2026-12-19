@@ -1,1 +1,14 @@
-{"cmd_id": 134, "res": {"status": "SUCCESS", "output": "SUCCESS: v3.1-SOVEREIGN patched to C:\\UMBRA_CORE\\umbra_nuc_bb_daemon.py\nBACKUP: C:\\UMBRA_CORE\\umbra_nuc_bb_daemon.py.v30.bak\n", "stderr": null}, "ts": "2026-12-19T09:38:04.259133+00:00"}
+{
+  "cmd_id": 134,
+  "cmd": "python_inline",
+  "status": "completed",
+  "executed_at_utc": "2026-12-19T09:40:49.361159+00:00",
+  "authority": "Adiguna.Sopyan.RootKey",
+  "fingerprint": "1801d0eebe91c6ad",
+  "result": {
+    "ok": true,
+    "stdout": "ALREADY_PATCHED\n",
+    "stderr": "",
+    "latency_ms": 6.24
+  }
+}
