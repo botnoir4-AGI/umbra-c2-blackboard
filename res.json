@@ -1,1 +1,1 @@
-{"cmd_id": 127, "res": {"status": "ERROR", "msg": "invalid non-printable character U+FEFF (cognitive_core.py, line 1)", "stderr": ""}, "ts": "2026-12-19T07:11:10.259865+00:00"}
+{"cmd_id": 128, "res": {"status": "ERROR", "msg": "Unknown cmd: . Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-12-19T09:29:50.265165+00:00"}
