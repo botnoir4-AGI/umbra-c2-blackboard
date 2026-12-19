@@ -1,1 +1,1 @@
-{"cmd_id": 123, "res": {"status": "ERROR", "msg": "Unknown cmd: deploy_sovereign. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-12-19T05:52:48.408668+00:00"}
+{"cmd_id": 123, "res": {"status": "ERROR", "msg": "Unknown cmd: deploy_sovereign. Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-12-19T05:52:52.342356+00:00"}
