@@ -1,1 +1,14 @@
-{"cmd_id": 165, "res": {"status": "SUCCESS", "result": {"daemon_found": "C:\\UMBRA_CORE\\umbra_nuc_bb_daemon.py", "daemon_size": 16486, "batch_wrapper": "C:\\UMBRA_CORE\\start_umbra_daemon.bat", "scheduled_task": "CREATED", "task_name": "UMBRA_NUC_Daemon", "trigger": "AtLogOn (Adiguna)", "run_level": "Highest", "auto_restart": "3x with 1min interval", "task_verification": {"TaskName": "UMBRA_NUC_Daemon", "State": 3, "Description": "UMBRA NUC Blackboard Daemon v3.3-SAFE Auto-Start"}}}, "ts": "2026-12-19T12:42:20.551676+00:00"}
+{
+  "cmd_id": 165,
+  "cmd": "python_inline",
+  "status": "completed",
+  "executed_at_utc": "2026-12-19T12:43:10.554666+00:00",
+  "authority": "Adiguna.Sopyan.RootKey",
+  "fingerprint": "1801d0eebe91c6ad",
+  "result": {
+    "ok": true,
+    "stdout": "{\n  \"daemon_found\": \"C:\\\\UMBRA_CORE\\\\umbra_nuc_bb_daemon.py\",\n  \"daemon_size\": 16486,\n  \"batch_wrapper\": \"C:\\\\UMBRA_CORE\\\\start_umbra_daemon.bat\",\n  \"scheduled_task\": \"FAILED\",\n  \"task_error\": \"Register-ScheduledTask : Cannot create a file when that file already exists.\\nAt line:1 char:439\\n+ ... nteractive; Register-ScheduledTask -TaskName \\\"UMBRA_NUC_Daemon\\\" -Acti ...\\n+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\\n    + CategoryInfo          : ResourceExists: (PS_ScheduledTask:Root/Microsoft/...S_ScheduledTask) [Register-Scheduled \\n   Task], CimException\\n    + FullyQualifiedErrorId : HRESULT 0x800700b7,Register-ScheduledTask\\n \\n\",\n  \"task_verification\": {\n    \"TaskName\": \"UMBRA_NUC_Daemon\",\n    \"State\": 4,\n    \"Description\": \"UMBRA NUC Blackboard Daemon v3.3-SAFE Auto-Start\"\n  }\n}\n",
+    "stderr": "",
+    "latency_ms": 5922.93
+  }
+}
