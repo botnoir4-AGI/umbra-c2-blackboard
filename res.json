@@ -1,1 +1,1 @@
-{"cmd_id": 128, "res": {"status": "ERROR", "msg": "Unknown cmd: . Available: ['ping', 'cmd', 'python_inline', 'python', 'generate_identity', 'sign_message', 'file_read', 'file_write', 'system_info']"}, "ts": "2026-12-19T09:29:50.265165+00:00"}
+{"cmd_id": 129, "res": {"status": "SUCCESS", "output": "[-] Daemon not found at C:\\WINDOWS\\system32\\config\\systemprofile/umbra_node_daemon.py\n", "stderr": null}, "ts": "2026-12-19T09:30:51.087714+00:00"}
