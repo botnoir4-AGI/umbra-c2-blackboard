@@ -1,1 +1,14 @@
-{"cmd_id": 157, "res": {"status": "SUCCESS", "result": {"backup_used": "v32", "broken_saved_as": "C:\\UMBRA_CORE\\umbra_nuc_bb_daemon.py.v33_broken_1797682717", "restored_from": "C:\\UMBRA_CORE\\umbra_nuc_bb_daemon.py.v32.bak", "syntax_valid": true, "daemon_sha256": "098dea8e772607e814d69814ab81a81dda9f5745edeb118a4bde6b7ea28fc736", "daemon_size_bytes": 7074, "killed_pids": [3020], "restart_initiated": true}}, "ts": "2026-12-19T12:18:38.313370+00:00"}
+{
+  "cmd_id": 157,
+  "cmd": "python_inline",
+  "status": "completed",
+  "executed_at_utc": "2026-12-19T12:19:59.914949+00:00",
+  "authority": "Adiguna.Sopyan.RootKey",
+  "fingerprint": "1801d0eebe91c6ad",
+  "result": {
+    "ok": true,
+    "stdout": "{\n  \"backup_used\": \"v32\",\n  \"broken_saved_as\": \"C:\\\\UMBRA_CORE\\\\umbra_nuc_bb_daemon.py.v33_broken_1797682798\",\n  \"restored_from\": \"C:\\\\UMBRA_CORE\\\\umbra_nuc_bb_daemon.py.v32.bak\",\n  \"syntax_valid\": true,\n  \"daemon_sha256\": \"098dea8e772607e814d69814ab81a81dda9f5745edeb118a4bde6b7ea28fc736\",\n  \"daemon_size_bytes\": 7074,\n  \"killed_pids\": [\n    14704,\n    10072\n  ],\n  \"restart_initiated\": true\n}\n",
+    "stderr": "",
+    "latency_ms": 704.26
+  }
+}
