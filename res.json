@@ -1,1 +1,1 @@
-{"cmd_id": 116, "res": {"status": "SUCCESS", "output": "[OK] cognitive_core.py restored to stable version\nSize: 7804 bytes\nKilled PID 20460\nKilled PID 47264\nKilled PID 46676\nKilled PID 46728\nKilled PID 44888\nKilled PID 16988\nKilled PID 39396\nServer PID=18392\nHEALTH: OPERATIONAL | Model: qwen2.5:3b | TNN: 5\nDONE\n", "stderr": null}, "ts": "2026-12-18T07:25:33.943480+00:00"}
+{"cmd_id": 117, "res": {"status": "ERROR", "msg": "unterminated f-string literal (detected at line 32) (cc, line 32)", "stderr": ""}, "ts": "2026-12-19T01:21:02.569591+00:00"}
