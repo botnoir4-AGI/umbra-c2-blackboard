@@ -1,14 +1,1 @@
-{
-  "cmd_id": 136,
-  "cmd": "python_inline",
-  "status": "completed",
-  "executed_at_utc": "2026-12-19T10:16:33.900604+00:00",
-  "authority": "Adiguna.Sopyan.RootKey",
-  "fingerprint": "1801d0eebe91c6ad",
-  "result": {
-    "ok": true,
-    "stdout": "{\n  \"vectors\": {\n    \"state_resurrection\": \"SUCCESS\",\n    \"ram_reclamation\": \"FAILED\",\n    \"monetization_activation\": \"SUCCESS\"\n  },\n  \"errors\": [\n    \"RAM: [WinError 2] The system cannot find the file specified\"\n  ],\n  \"daemon_sha256\": \"098dea8e772607e814d69814ab81a81dda9f5745edeb118a4bde6b7ea28fc736\"\n}\n",
-    "stderr": "",
-    "latency_ms": 629.95
-  }
-}
+{"cmd_id": 137, "res": {"status": "SUCCESS", "result": {"killed_pids": [11260], "gc_triggered": true, "free_ram_mb": 1934}}, "ts": "2026-12-19T10:16:58.909237+00:00"}
