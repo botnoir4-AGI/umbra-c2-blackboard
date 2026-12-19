@@ -1,14 +1,1 @@
-{
-  "cmd_id": 162,
-  "cmd": "python_inline",
-  "status": "completed",
-  "executed_at_utc": "2026-12-19T12:37:01.057370+00:00",
-  "authority": "Adiguna.Sopyan.RootKey",
-  "fingerprint": "1801d0eebe91c6ad",
-  "result": {
-    "ok": true,
-    "stdout": "{\n  \"where_python\": \"\",\n  \"found_paths\": [\n    \"C:\\\\Users\\\\Adiguna\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe\"\n  ],\n  \"py_launcher\": \"C:\\\\Users\\\\Adiguna\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe\"\n}\n",
-    "stderr": "",
-    "latency_ms": 213.7
-  }
-}
+{"cmd_id": 163, "res": {"status": "SUCCESS", "output": "PATH_UPDATED_SUCCESSFULLY\nAdded: C:\\Users\\Adiguna\\AppData\\Local\\Programs\\Python\\Python313\nAdded: C:\\Users\\Adiguna\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\n", "stderr": null}, "ts": "2026-12-19T12:38:10.972144+00:00"}
